@@ -1,0 +1,263 @@
+# The program's one data file.  Edit it here: the weeks on the program page,
+# the public overview PDF and the syllabus PDF sent by email all follow.
+#   syllabus, capstone   the weeks, English and German, as the page lays them out
+#   overview             the public short overview (overview.pdf, overview-de.pdf);
+#                        {{ weeks }} is filled in from the weeks above
+#   de                   the German of the page's own sections, for the syllabus PDF
+program: ai-engineering
+last_updated: '2026-11-28'
+syllabus:
+- title:
+    en: Retrieval
+    de: Retrieval
+  modules:
+  - week: 1
+    title:
+      en: Set up coding agents and a Python service on an LLM API.
+      de: Coding Agents und einen Python-Dienst auf einer LLM-API einrichten.
+    produce:
+      en: A working coding-agent setup (day 1) and a small API that returns validated, structured answers.
+      de: Ein funktionierendes Coding-Agent-Setup (Tag 1) und eine kleine API, die validierte, strukturierte Antworten liefert.
+  - week: 2
+    title:
+      en: Process, index and retrieve documents.
+      de: Dokumente verarbeiten, indexieren und abrufen.
+    produce:
+      en: A one-command ingestion pipeline you can rerun safely and a knowledge assistant with sources.
+      de: Eine Ingestion-Pipeline mit einem Befehl, die Sie sicher wiederholen können, und ein Wissensassistent mit Quellen.
+  - week: 3
+    title:
+      en: Compare vector and hybrid search.
+      de: Vektor- und Hybridsuche vergleichen.
+    produce:
+      en: Three retrieval variants, with examples of where each fails.
+      de: Drei Retrieval-Varianten, mit Beispielen, wo jede scheitert.
+  - week: 4
+    title:
+      en: Evaluate retrieval.
+      de: Retrieval bewerten.
+    produce:
+      en: A first evaluation dataset, a retrieval evaluation and a justified configuration.
+      de: Ein erster Bewertungsdatensatz, eine Retrieval-Bewertung und eine begründete Konfiguration.
+- title:
+    en: Agents
+    de: Agents
+  modules:
+  - week: 5
+    title:
+      en: Run the agentic engineering workflow and the agent loop.
+      de: Den Agentic-Engineering-Workflow und die Agent-Schleife ausführen.
+    produce:
+      en: The full agent workflow on your project repo (spec to tasks, tests, diff review, CI) and an assistant that calls an API through a tool.
+      de: Der vollständige Agent-Workflow im Repository Ihres Projekts (Spezifikation zu Aufgaben, Tests, Diff-Review, CI) und ein Assistent, der über ein Werkzeug eine API aufruft.
+  - week: 6
+    title:
+      en: Use agent frameworks, MCP and context.
+      de: Agent-Frameworks, MCP und Kontext nutzen.
+    produce:
+      en: The assistant rebuilt on a framework, with one MCP tool.
+      de: Der Assistent, neu aufgebaut auf einem Framework, mit einem MCP-Werkzeug.
+  - week: 7
+    title:
+      en: Serve and deploy to the cloud.
+      de: Bereitstellen und in der Cloud deployen.
+    produce:
+      en: A deployed assistant with cited answers and one tool (midterm).
+      de: Ein deployter Assistent mit belegten Antworten und einem Werkzeug (Zwischenprojekt).
+  - week: 7
+    title:
+      en: Add human approval to agentic workflows.
+      de: Menschliche Freigabe in Agent-Workflows einbauen.
+    produce:
+      en: A workflow action that waits for approval and handles refusal.
+      de: Eine Workflow-Aktion, die auf Freigabe wartet und eine Ablehnung behandelt.
+- title:
+    en: Quality and Production
+    de: Qualität und Produktion
+  modules:
+  - week: 8
+    title:
+      en: Keep data fresh and build evaluation datasets.
+      de: Daten aktuell halten und Bewertungsdatensätze bauen.
+    produce:
+      en: A pipeline that keeps your assistant's index up to date, with a freshness report, and a versioned evaluation dataset for your project.
+      de: Eine Pipeline, die den Index Ihres Assistenten aktuell hält, mit einem Aktualitätsbericht, und ein versionierter Bewertungsdatensatz für Ihr Projekt.
+  - week: 8
+    title:
+      en: Test and evaluate answers and agents.
+      de: Antworten und Agenten testen und bewerten.
+    produce:
+      en: A regression suite running in CI and an evaluation report comparing two configurations.
+      de: Eine Regressionstest-Suite in der CI und ein Bewertungsbericht, der zwei Konfigurationen vergleicht.
+  - week: 9
+    title:
+      en: Trace, monitor and control cost and latency.
+      de: Aufrufe nachverfolgen, überwachen sowie Kosten und Latenz steuern.
+    produce:
+      en: Traces, dashboards that include data freshness, and a cost and latency report with a measured improvement.
+      de: Traces, Dashboards mit Datenaktualität und ein Kosten- und Latenzbericht mit einer gemessenen Verbesserung.
+  - week: 9
+    title:
+      en: Add guardrails, injection defenses and compliance.
+      de: Guardrails, Schutz vor Prompt Injection und Compliance einbauen.
+    produce:
+      en: Tested guardrails and a short compliance checklist.
+      de: Getestete Guardrails und eine kurze Compliance-Checkliste.
+capstone:
+  heading:
+    en: The Final Project
+    de: Das Abschlussprojekt
+  modules:
+  - week: 10
+    title:
+      en: Build the core of your assistant.
+      de: Den Kern Ihres Assistenten bauen.
+    produce:
+      en: The 60-hour core of your final project, tested on real questions.
+      de: Der 60-Stunden-Kern Ihres Abschlussprojekts, getestet an echten Fragen.
+  - week: 11
+    title:
+      en: Deploy and defend it.
+      de: Deployen und verteidigen.
+    produce:
+      en: The deployed assistant with evaluation evidence, and its defense.
+      de: Der deployte Assistent mit Bewertungsnachweisen und seine Verteidigung.
+  - week: 12
+    title:
+      en: Polish the deployed assistant and rehearse the project talk.
+      de: Den deployten Assistenten nachschärfen und den Projektvortrag üben.
+    produce:
+      en: An improved deployed assistant, a checkpoint demo, and a first project talk.
+      de: Ein verbesserter deployter Assistent, eine Zwischen-Demo und ein erster Projektvortrag.
+  - week: 13
+    title:
+      en: Hold the final defense on demo day, and sit a mock interview.
+      de: Die abschließende Verteidigung am Demo Day halten und ein Probe-Interview führen.
+    produce:
+      en: The final defense of the assistant on demo day, a short portfolio write-up of the project, and a mock interview.
+      de: Die abschließende Verteidigung des Assistenten am Demo Day, eine kurze Portfolio-Darstellung des Projekts und ein Probe-Interview.
+overview:
+  en: |-
+    # AI Engineering
+
+    Last updated on 28 November 2026.
+
+    In particular, I cover:
+
+    - The facts of the program
+    - Who it is for
+    - The prerequisites
+    - The funding status
+
+    On 28 November 2026, on the [AI Engineering program page](https://datatalks.club/academy/ai-engineering/) I list:
+
+    - Length: 3 months ({{ weeks }} weeks)
+    - Language: English
+    - Format: Full-time, Monday to Friday 09:00 to 16:30 Berlin time, live, in Berlin or online
+    - Entry Level: Developers with 2+ years of experience
+    - Group: 15 seats
+    - Start: April 2027
+    - Teacher: Alexey Grigorev
+    - Work named on the page: chatbots, search over company documents, and agents
+
+    ## Who it is for
+
+    On the same page I list:
+
+    - You program today, ideally in Python, and can use APIs and work in a repository
+    - You live in Germany and can study full-time
+
+    On the [German voucher page](https://datatalks.club/academy/bildungsgutschein/) I list who it is not for:
+
+    - People who want the classes in German
+    - People who have no experience in software development yet
+
+    ## Prerequisites
+
+    On the program page I list:
+
+    - Comfortable programming, preferably in Python
+    - Command line, Git and basic Docker
+    - A laptop with internet access
+
+    You don't need a machine-learning background. You also don't need advanced mathematics or a GPU.
+
+    ## Bildungsgutschein
+
+    On 28 November 2026 the program page states: "The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon."
+
+    The case worker at the Agentur für Arbeit decides in a personal appointment whether a voucher is granted, before the course starts.
+
+    The week-by-week syllabus is on the program page. I can also send it by email if you leave your address there.
+  de: |-
+    # AI Engineering
+
+    Stand: 28. November 2026.
+
+    Im Einzelnen gehe ich auf Folgendes ein:
+
+    - Die Fakten zum Programm
+    - Für wen es gedacht ist
+    - Die Voraussetzungen
+    - Den Stand der Förderung
+
+    Auf der [Programmseite AI Engineering](https://datatalks.club/academy/ai-engineering/) liste ich am 28. November 2026 auf:
+
+    - Dauer: 3 Monate ({{ weeks }} Wochen)
+    - Sprache: Englisch
+    - Format: Vollzeit, montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit, live, in Berlin oder online
+    - Zugang: Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung
+    - Gruppe: 15 Plätze
+    - Start: April 2027
+    - Dozent: Alexey Grigorev
+    - Auf der Seite genannte Arbeit: Chatbots, Suche über Firmendokumente und Agenten
+
+    ## Für wen es gedacht ist
+
+    Auf derselben Seite liste ich auf:
+
+    - Sie programmieren heute, am liebsten in Python, und können APIs nutzen und in einem Repository arbeiten
+    - Sie leben in Deutschland und können Vollzeit lernen
+
+    Auf der [deutschen Seite zum Bildungsgutschein](https://datatalks.club/academy/bildungsgutschein/) liste ich auf, für wen es nicht gedacht ist:
+
+    - Personen, die den Unterricht auf Deutsch haben möchten
+    - Personen, die noch keine Berufserfahrung in der Softwareentwicklung haben
+
+    ## Voraussetzungen
+
+    Auf der Programmseite liste ich auf:
+
+    - Sicheres Programmieren, am liebsten in Python
+    - Kommandozeile, Git und grundlegendes Docker
+    - Ein Laptop mit Internetzugang
+
+    Sie brauchen keinen Machine-Learning-Hintergrund. Sie brauchen auch keine höhere Mathematik und keine GPU.
+
+    ## Bildungsgutschein
+
+    Am 28. November 2026 steht auf der Programmseite dieser Satz: "Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze."
+
+    Die Beraterin oder der Berater bei der Agentur für Arbeit entscheidet im persönlichen Gespräch, ob ein Bildungsgutschein bewilligt wird, und zwar bevor der Kurs beginnt.
+
+    Der Lehrplan Woche für Woche steht auf der Programmseite. Ich kann ihn auch per E-Mail schicken, wenn Sie dort Ihre Adresse hinterlassen.
+de:
+  title: 'AI Engineering: LLM-Anwendungen bauen und bewerten'
+  intro: AI Engineering ist ein 3-monatiges Vollzeitprogramm, live und auf Englisch, für Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung in Deutschland. Sie lernen, Produkte zu bauen und zu bewerten, die LLMs nutzen, zum Beispiel Chatbots, Suche über Firmendokumente und Agenten.
+  highlights:
+  - LLM-Assistenten mit Suche und Werkzeugen bauen.
+  - Antworten bewerten und Rückschritte erkennen.
+  - In Produktion deployen, nachverfolgen und überwachen.
+  prerequisites: Sie programmieren sicher, am liebsten in Python, und können die Kommandozeile, Git und grundlegendes Docker benutzen. Sie brauchen keinen Machine-Learning-Hintergrund, keine höhere Mathematik und keine GPU. Ein Laptop mit Internetzugang genügt.
+  project: Sie bauen und deployen einen KI-Assistenten für einen konkreten Anwendungsfall in einem Unternehmen, zum Beispiel einen, der Fragen aus unübersichtlichen, sich ständig ändernden internen Dokumenten mit Quellenangaben beantwortet und nach menschlicher Freigabe Aktionen ausführt. Sie zeigen, wo er funktioniert, wo er scheitert und wie Sie das gemessen haben.
+  outcomes:
+  - Einen Assistenten in Python auf einer LLM-API bauen.
+  - Retrieval-Augmented Generation (RAG) und Dokumentenverarbeitung über Firmendaten einsetzen und den Index aktuell halten, wenn sich Dokumente ändern.
+  - Dem Assistenten Werkzeuge, Function Calling und MCP-Verbindungen geben, damit er Informationen nachschlägt oder eine API aufruft.
+  - Festlegen, was er allein tun darf und wann er eine menschliche Freigabe braucht.
+  - Bewertungsdatensätze aus realistischen Aufgaben bauen, Antworten und Werkzeugnutzung bewerten, Prompts und Modelle vergleichen und Rückschritte erkennen.
+  - Die Anwendung in der Cloud deployen und ihre Modell- und Werkzeugaufrufe nachverfolgen.
+  - Qualität, Latenz und Kosten verfolgen und Fehler mit Guardrails sicher behandeln.
+  - Agentic Engineering in Ihrer eigenen AI-Engineering-Arbeit einsetzen.
+  - Lokale Modelle auf in der Cloud gemieteten GPUs betreiben. Das Programm widmet lokalen Modellen mindestens eine Woche.
+  - Netzwerken, Projekte zum Lösen finden und Portfolio-Projekte bauen, mit Probe-Interviews.

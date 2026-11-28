@@ -42,58 +42,6 @@ overview:
 project: You build and deploy an AI assistant for a concrete company use case, for example one that answers questions from messy internal documents that keep changing, with sources and carries out actions after human approval. You show where it works, where it fails, and how you measured that.
 fit_first: You program today, ideally in Python, and can use APIs and work in a repository.
 prerequisites: You are comfortable programming, preferably in Python, and you can use the command line, Git and basic Docker. You don't need a machine-learning background, advanced mathematics or a GPU. A laptop with internet access is enough.
-syllabus:
-- title: Retrieval
-  modules:
-  - week: 1
-    title: Set up coding agents and a Python service on an LLM API.
-    produce: A working coding-agent setup (day 1) and a small API that returns validated, structured answers.
-  - week: 2
-    title: Process, index and retrieve documents.
-    produce: A one-command ingestion pipeline you can rerun safely and a knowledge assistant with sources.
-  - week: 3
-    title: Compare vector and hybrid search.
-    produce: Three retrieval variants, with examples of where each fails.
-  - week: 4
-    title: Evaluate retrieval.
-    produce: A first evaluation dataset, a retrieval evaluation and a justified configuration.
-- title: Agents
-  modules:
-  - week: 5
-    title: Run the agentic engineering workflow and the agent loop.
-    produce: The full agent workflow on your project repo (spec to tasks, tests, diff review, CI) and an assistant that calls an API through a tool.
-  - week: 6
-    title: Use agent frameworks, MCP and context.
-    produce: The assistant rebuilt on a framework, with one MCP tool.
-  - week: 7
-    title: Serve and deploy to the cloud.
-    produce: A deployed assistant with cited answers and one tool (midterm).
-  - week: 7
-    title: Add human approval to agentic workflows.
-    produce: A workflow action that waits for approval and handles refusal.
-- title: Quality and Production
-  modules:
-  - week: 8
-    title: Keep data fresh and build evaluation datasets.
-    produce: A pipeline that keeps your assistant's index up to date, with a freshness report, and a versioned evaluation dataset for your project.
-  - week: 8
-    title: Test and evaluate answers and agents.
-    produce: A regression suite running in CI and an evaluation report comparing two configurations.
-  - week: 9
-    title: Trace, monitor and control cost and latency.
-    produce: Traces, dashboards that include data freshness, and a cost and latency report with a measured improvement.
-  - week: 9
-    title: Add guardrails, injection defenses and compliance.
-    produce: Tested guardrails and a short compliance checklist.
-capstone:
-  heading: The Final Project
-  modules:
-  - week: 10
-    title: Build the core of your assistant.
-    produce: The 60-hour core of your final project, tested on real questions.
-  - week: 11
-    title: Deploy and defend it.
-    produce: The deployed assistant with evaluation evidence, and its defense.
 related:
   heading: Read next
   links:
