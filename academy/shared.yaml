@@ -179,3 +179,95 @@ signup:
     survey_text: I use the survey answers to shape the syllabus.
     survey_button: Take the survey
     survey_url: https://docs.google.com/forms/d/e/1FAIpQLSdl4f48ZsEV_9VBjUD8dHTHm9qMddnW75_2P7Uj5B6hC1IInQ/viewform?usp=pp_url
+# The program pages' downloads: the public short overview PDF beside the
+# week-by-week syllabus, which comes by email only.  The form's copy is the
+# same shape in both languages; a request stores the source
+# syllabus-<program> and the chosen language.
+downloads:
+  overview:
+    label:
+      en: Short overview (PDF)
+      de: Kurzer Überblick (PDF)
+  syllabus_form:
+    en:
+      heading: Get the Syllabus by Email
+      text: Leave your email and I'll send you the syllabus as a PDF.
+      language_label: Language
+      languages:
+      - value: en
+        label: English
+      - value: de
+        label: Deutsch
+      email_label: Email address
+      email_placeholder: you@example.com
+      email_error: Please enter a valid email address.
+      button: Send me the syllabus
+      busy: Sending…
+      success: Almost done. Please confirm your email with the link I just sent, then the syllabus comes to your inbox.
+      failed: That did not go through. Please try again, or write to [alexey@datatalks.club](mailto:alexey@datatalks.club).
+      noscript: Sending the syllabus needs JavaScript. Or write to [alexey@datatalks.club](mailto:alexey@datatalks.club) and I'll send it to you.
+      micro: I'll use your email only to send the syllabus. You can unsubscribe any time.
+      privacy_label: Privacy
+    de:
+      heading: Lehrplan per E-Mail erhalten
+      text: Tragen Sie Ihre E-Mail-Adresse ein, und ich schicke Ihnen den Lehrplan als PDF.
+      language_label: Sprache
+      languages:
+      - value: en
+        label: Englisch
+      - value: de
+        label: Deutsch
+      email_label: E-Mail-Adresse
+      email_placeholder: sie@example.com
+      email_error: Bitte geben Sie eine gültige E-Mail-Adresse ein.
+      button: Lehrplan senden
+      busy: Wird gesendet…
+      success: Fast geschafft. Bitte bestätigen Sie Ihre E-Mail-Adresse über den Link, den ich Ihnen gerade geschickt habe. Danach kommt der Lehrplan als PDF in Ihr Postfach.
+      failed: Das hat nicht geklappt. Bitte versuchen Sie es noch einmal oder schreiben Sie an [alexey@datatalks.club](mailto:alexey@datatalks.club).
+      noscript: Das Senden braucht JavaScript. Oder schreiben Sie an [alexey@datatalks.club](mailto:alexey@datatalks.club), dann schicke ich Ihnen den Lehrplan.
+      micro: Ich verwende Ihre E-Mail-Adresse nur, um Ihnen den Lehrplan zu schicken. Sie können sich jederzeit abmelden.
+      privacy_label: Datenschutz
+# The full syllabus PDF sent by email: the lines both programs share.  The
+# weeks, the sections of the page itself and the overview texts are each
+# program's own file (academy/<program>-syllabus.yaml).
+syllabus_pdf:
+  cover:
+    en: 'DataTalks.Club Academy: Syllabus'
+    de: 'DataTalks.Club Academy: Lehrplan'
+  facts:
+    en: 3 months, full-time, live, in English, Berlin or online, 15 seats, start April 2027
+    de: '3 Monate, Vollzeit, live, auf Englisch, in Berlin oder live online, 15 Plätze, Start: April 2027.'
+  hours:
+    en: Class Monday to Friday, 09:00 to 16:30 Berlin time.
+    de: Unterricht montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit.
+  funding:
+    en: The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
+    de: Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze.
+  outcomes_heading:
+    en: What You Can Do by the End
+    de: Was Sie am Ende können
+  weeks_heading:
+    en: Syllabus, Week by Week
+    de: Lehrplan Woche für Woche
+  prerequisites_heading:
+    en: Prerequisites
+    de: Voraussetzungen
+  table:
+    week:
+      en: Week
+      de: Woche
+    topic:
+      en: Topic
+      de: Thema
+    result:
+      en: Result
+      de: Ergebnis
+  teacher:
+    en: Alexey Grigorev teaches every session and reviews every project.
+    de: Alexey Grigorev unterrichtet selbst und prüft jedes Projekt.
+  page_label:
+    en: Program page
+    de: Programmseite
+  footer:
+    en: 'Last updated: {date}, Version {version}. More information: {link}'
+    de: 'Stand: {date}, Version {version}. Mehr Informationen: {link}'

@@ -1,0 +1,267 @@
+# The program's one data file.  Edit it here: the weeks on the program page,
+# the public overview PDF and the syllabus PDF sent by email all follow.
+#   syllabus, capstone   the weeks, English and German, as the page lays them out
+#   overview             the public short overview (overview.pdf, overview-de.pdf);
+#                        {{ weeks }} is filled in from the weeks above
+#   de                   the German of the page's own sections, for the syllabus PDF
+program: agentic-engineering
+last_updated: '2026-11-28'
+syllabus:
+- title:
+    en: Foundations
+    de: Grundlagen
+  modules:
+  - week: 1
+    title:
+      en: Set up your AI development tools.
+      de: Ihre KI-Entwicklungswerkzeuge einrichten.
+    produce:
+      en: A working environment and your first agent-made commit.
+      de: Eine funktionierende Umgebung und Ihr erster von einem Agenten erstellter Commit.
+  - week: 2
+    title:
+      en: Work in a session and in an existing codebase.
+      de: In einer Sitzung und in einer bestehenden Codebasis arbeiten.
+    produce:
+      en: A verified pull request in a repository you didn't write.
+      de: Ein geprüfter Pull Request in einem Repository, das Sie nicht geschrieben haben.
+  - week: 3
+    title:
+      en: Turn an idea into a spec, a backlog and a full-stack foundation.
+      de: Aus einer Idee eine Spezifikation, ein Backlog und ein Full-Stack-Fundament machen.
+    produce:
+      en: A product brief, a groomed backlog and a minimal full-stack scaffold with passing backend tests.
+      de: Ein Produkt-Brief, ein gepflegtes Backlog und ein minimales Full-Stack-Gerüst mit bestandenen Backend-Tests.
+  - week: 4
+    title:
+      en: Build your first AI application.
+      de: Ihre erste KI-Anwendung bauen.
+    produce:
+      en: An LLM API app with a chatbot, RAG over documents and a simple tool-calling agent, built with coding agents.
+      de: Eine LLM-API-Anwendung mit Chatbot, RAG über Dokumente und einem einfachen Agenten mit Werkzeugaufrufen, gebaut mit Coding Agents.
+- title:
+    en: Build and Verify
+    de: Bauen und Prüfen
+  modules:
+  - week: 5
+    title:
+      en: Test, verify and debug.
+      de: Testen, prüfen und Fehler suchen.
+    produce:
+      en: A test suite, and a seeded bug reproduced, fixed and covered.
+      de: Eine Test-Suite sowie ein eingebauter Fehler, der reproduziert, behoben und durch Tests abgedeckt wird.
+  - week: 6
+    title:
+      en: Review agent-generated changes.
+      de: Von Agenten erzeugte Änderungen prüfen.
+    produce:
+      en: A review record, a reviewer workflow and two automatic checks.
+      de: Ein Review-Protokoll, ein Reviewer-Workflow und zwei automatische Prüfungen.
+  - week: 7
+    title:
+      en: Containerize, deploy and run CI/CD.
+      de: Containerisieren, deployen und CI/CD betreiben.
+    produce:
+      en: Your first version deployed through CI (midterm).
+      de: Ihre erste Version, deployt über die CI (Zwischenprojekt).
+  - week: 7
+    title:
+      en: Set permissions, sandboxing and guardrails.
+      de: Berechtigungen, Sandboxing und Guardrails festlegen.
+    produce:
+      en: A threat sketch and guardrails for your product.
+      de: Eine Bedrohungsskizze und Guardrails für Ihr Produkt.
+- title:
+    en: Operate and Automate
+    de: Betreiben und Automatisieren
+  modules:
+  - week: 8
+    title:
+      en: Monitor environments and run an on-call agent.
+      de: Umgebungen überwachen und einen Bereitschafts-Agenten betreiben.
+    produce:
+      en: Dashboards, one alert, and a failure investigated from telemetry.
+      de: Dashboards, ein Alarm und ein Fehler, der anhand der Telemetrie untersucht wird.
+  - week: 8
+    title:
+      en: 'Package reusable workflows: skills, subagents and hooks.'
+      de: 'Wiederverwendbare Workflows bündeln: Skills, Subagenten und Hooks.'
+    produce:
+      en: Packaged implementation and code-review workflows.
+      de: Gebündelte Workflows für Implementierung und Code-Review.
+  - week: 9
+    title:
+      en: Connect agents to tools through MCP.
+      de: Agenten über MCP mit Werkzeugen verbinden.
+    produce:
+      en: Your product's tools exposed through MCP and used by the agent.
+      de: Die Werkzeuge Ihres Produkts, über MCP bereitgestellt und vom Agenten genutzt.
+  - week: 9
+    title:
+      en: Run agent teams, loops and parallel runs.
+      de: Agententeams, Schleifen und parallele Läufe betreiben.
+    produce:
+      en: An agent-team backlog batch, an automated workflow setup and an operating guide.
+      de: Ein Backlog-Stapel, von einem Agententeam bearbeitet, ein automatisiertes Workflow-Setup und eine Betriebsanleitung.
+capstone:
+  heading:
+    en: The Final Project
+    de: Das Abschlussprojekt
+  modules:
+  - week: 10
+    title:
+      en: Build the core of your product.
+      de: Den Kern Ihres Produkts bauen.
+    produce:
+      en: The 60-hour core of your final project, tested with real users.
+      de: Der 60-Stunden-Kern Ihres Abschlussprojekts, getestet mit echten Nutzern.
+  - week: 11
+    title:
+      en: Release and defend it.
+      de: Veröffentlichen und verteidigen.
+    produce:
+      en: The launched product with user-tested improvements, and its defense.
+      de: Das gestartete Produkt mit nutzergetesteten Verbesserungen und seine Verteidigung.
+  - week: 12
+    title:
+      en: Improve the released product from user feedback, and rehearse the project talk.
+      de: Das veröffentlichte Produkt nach Nutzerfeedback verbessern und den Projektvortrag üben.
+    produce:
+      en: An improved release with notes on what users found, a checkpoint demo, and a first project talk.
+      de: Eine verbesserte Veröffentlichung mit Notizen zu dem, was Nutzer gefunden haben, eine Zwischen-Demo und ein erster Projektvortrag.
+  - week: 13
+    title:
+      en: Hold the final defense on demo day, and sit a mock interview.
+      de: Die abschließende Verteidigung am Demo Day halten und ein Probe-Interview führen.
+    produce:
+      en: The final defense of the product on demo day, a short portfolio write-up of the project, and a mock interview.
+      de: Die abschließende Verteidigung des Produkts am Demo Day, eine kurze Portfolio-Darstellung des Projekts und ein Probe-Interview.
+overview:
+  en: |-
+    # Agentic Engineering
+
+    Last updated on 28 November 2026.
+
+    In particular, I cover:
+
+    - The facts of the program
+    - Who it is for
+    - The prerequisites
+    - The funding status
+
+    On 28 November 2026, on the [Agentic Engineering program page](https://datatalks.club/academy/agentic-engineering/) I list:
+
+    - Length: 3 months ({{ weeks }} weeks)
+    - Language: English
+    - Format: Full-time, Monday to Friday 09:00 to 16:30 Berlin time, live, in Berlin or online
+    - Entry Level: Developers with 2+ years of experience
+    - Group: 15 seats
+    - Start: April 2027
+    - Teacher: Alexey Grigorev
+    - Tools named on the page: Claude Code and Cursor
+
+    ## Who it is for
+
+    On the same page I list:
+
+    - You write code today, ideally in Python, JavaScript, TypeScript or a similar language
+    - You live in Germany and can study full-time
+
+    On the [German voucher page](https://datatalks.club/academy/bildungsgutschein/) I list who it is not for:
+
+    - People who want the classes in German
+    - People who have no experience in software development yet
+
+    ## Prerequisites
+
+    On the program page I list:
+
+    - Comfortable writing basic code, preferably in Python, JavaScript, TypeScript or a similar language
+    - Command line and Git
+    - You can read and explain a short function, and run a simple test
+    - A laptop with internet access
+
+    You don't need any experience with coding agents.
+
+    ## Bildungsgutschein
+
+    On 28 November 2026 the program page states: "The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon."
+
+    The case worker at the Agentur für Arbeit decides in a personal appointment whether a voucher is granted, before the course starts.
+
+    The week-by-week syllabus is on the program page. I can also send it by email if you leave your address there.
+  de: |-
+    # Agentic Engineering
+
+    Stand: 28. November 2026.
+
+    Im Einzelnen gehe ich auf Folgendes ein:
+
+    - Die Fakten zum Programm
+    - Für wen es gedacht ist
+    - Die Voraussetzungen
+    - Den Stand der Förderung
+
+    Auf der [Programmseite Agentic Engineering](https://datatalks.club/academy/agentic-engineering/) liste ich am 28. November 2026 auf:
+
+    - Dauer: 3 Monate ({{ weeks }} Wochen)
+    - Sprache: Englisch
+    - Format: Vollzeit, montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit, live, in Berlin oder online
+    - Zugang: Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung
+    - Gruppe: 15 Plätze
+    - Start: April 2027
+    - Dozent: Alexey Grigorev
+    - Auf der Seite genannte Werkzeuge: Claude Code und Cursor
+
+    ## Für wen es gedacht ist
+
+    Auf derselben Seite liste ich auf:
+
+    - Sie schreiben heute Code, am liebsten in Python, JavaScript, TypeScript oder einer ähnlichen Sprache
+    - Sie leben in Deutschland und können Vollzeit lernen
+
+    Auf der [deutschen Seite zum Bildungsgutschein](https://datatalks.club/academy/bildungsgutschein/) liste ich auf, für wen es nicht gedacht ist:
+
+    - Personen, die den Unterricht auf Deutsch haben möchten
+    - Personen, die noch keine Berufserfahrung in der Softwareentwicklung haben
+
+    ## Voraussetzungen
+
+    Auf der Programmseite liste ich auf:
+
+    - Sie können einfachen Code in Python, JavaScript, TypeScript oder einer ähnlichen Sprache schreiben
+    - Kommandozeile und Git
+    - Sie können eine kurze Funktion lesen und erklären und einen einfachen Test ausführen
+    - Ein Laptop mit Internetzugang
+
+    Sie brauchen keine Erfahrung mit Coding Agents.
+
+    ## Bildungsgutschein
+
+    Am 28. November 2026 steht auf der Programmseite dieser Satz: "Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze."
+
+    Die Beraterin oder der Berater bei der Agentur für Arbeit entscheidet im persönlichen Gespräch, ob ein Bildungsgutschein bewilligt wird, und zwar bevor der Kurs beginnt.
+
+    Der Lehrplan Woche für Woche steht auf der Programmseite. Ich kann ihn auch per E-Mail schicken, wenn Sie dort Ihre Adresse hinterlassen.
+de:
+  title: 'Agentic Engineering: Software mit Coding Agents ausliefern'
+  intro: Agentic Engineering ist ein 3-monatiges Vollzeitprogramm, live und auf Englisch, für Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung in Deutschland. Sie lernen, Coding Agents wie Claude Code oder Cursor einzusetzen, die den größten Teil des Codes schreiben, während Sie entscheiden, was gebaut wird, und das Ergebnis prüfen.
+  highlights:
+  - Produktideen in Spezifikationen und Aufgaben übersetzen.
+  - Features mit Agenten bauen und prüfen.
+  - Mit Agenten deployen, überwachen und Fehler beheben.
+  prerequisites: Sie können einfachen Code in Python, JavaScript, TypeScript oder einer ähnlichen Sprache schreiben, die Kommandozeile und Git benutzen, eine kurze Funktion lesen und erklären und einen einfachen Test ausführen. Sie brauchen keine Erfahrung mit Coding Agents. Ein Laptop mit Internetzugang genügt.
+  project: Sie liefern eine funktionierende Webanwendung für eine echte Nutzeraufgabe aus. Menschen probieren sie aus, Sie verbessern sie anhand ihres Feedbacks, und Sie zeigen, wie Sie jede Änderung getestet und veröffentlicht haben.
+  outcomes:
+  - Aus einer Produktidee eine Spezifikation und eine Reihe kleiner Aufgaben machen.
+  - Ein Full-Stack-Feature über Oberfläche, API und Datenbank bauen.
+  - 'In einer bestehenden Codebasis arbeiten: sie debuggen und von Agenten erzeugte Änderungen prüfen.'
+  - Tests und Releases mit CI/CD automatisieren.
+  - Ihre Anwendung deployen und mit Logs und Metriken Fehler untersuchen.
+  - Agenten über MCP mit Werkzeugen verbinden und wiederverwendbare Workflows für Implementierung und Code-Review bauen.
+  - Mehrere Coding Agents parallel an einem Backlog mit automatischen Prüfungen arbeiten lassen.
+  - Mit spezifikationsgetriebener Entwicklung, Loop Engineering und Graph Engineering arbeiten.
+  - 'Eine Idee in Produktion bringen: Spezifikationen, eine lokale Version, Deployment, CI/CD, Produktionsreife und Monitoring.'
+  - Einen Agenten einrichten, der Fehler live behebt, wenn etwas kaputtgeht.
+  - Agentenrollen wie Product Manager, Software Engineer und QA Engineer und den Prozess zwischen ihnen festlegen.
+  - Netzwerken, Projekte zum Lösen finden und Ihr Portfolio aufbauen, mit Probe-Interviews.
