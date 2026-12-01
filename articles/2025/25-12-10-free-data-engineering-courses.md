@@ -29,7 +29,7 @@ Finding the right data engineering course can be overwhelming with hundreds of o
 
 This blog post compares 15 free data engineering courses and 5 paid options, detailing platforms, certificates, tech stacks, prerequisites, and durations so you can choose the course that fits your goals and budget.
 
-Free or paid? Coursera and edX courses are free to watch, but grades and certificates cost money. [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is free all the way, certificate included if you take it with a live cohort. We also keep a list of [free machine learning courses](/blog/free-machine-learning-courses.html).
+Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is free all the way, certificate included if you take it with a live cohort. On most Coursera and edX courses below you can audit for free and pay only for the certificate. We also keep a list of [free machine learning courses](/blog/free-machine-learning-courses.html).
 
 ## Online Data Engineering Courses Summary Table
 
