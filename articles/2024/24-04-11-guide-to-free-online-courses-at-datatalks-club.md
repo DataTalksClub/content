@@ -202,7 +202,7 @@ The learning materials are identical across formats, but the experience differs:
 </tbody>
 </table>
 
-[Machine Learning Zoomcamp](/blog/machine-learning-zoomcamp.html) is a [free machine learning course](/blog/ultimate-list-of-20-free-online-courses-on-machine-learning.html) that teaches you to build and deploy machine learning models in production environments. It bridges the gap between training models in notebooks and running them in real-world applications.
+[Machine Learning Zoomcamp](/blog/machine-learning-zoomcamp.html) is a [free machine learning course](/blog/free-machine-learning-courses.html) and a free alternative to a machine learning bootcamp that teaches you to build and deploy machine learning models in production environments. It bridges the gap between training models in notebooks and running them in real-world applications.
 
 You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and PyTorch, and complete two portfolio-ready projects that demonstrate your ability to build, deploy, and operate production ML systems.
 

@@ -1,9 +1,8 @@
 ---
 title: 'Data Engineering Zoomcamp: Free Data Engineering Course and Certification'
 subtitle: 'Become a Data Engineer: Master Modern Data Engineering with Hands-On Training'
-description: Free data engineering course. Build production-grade data pipelines with
-  Python, SQL, Docker, Terraform, BigQuery, dbt, Spark, and Kafka. Self-paced anytime;
-  certificates in live cohorts.
+description: 'Free data engineering course with certificate, a free alternative to a
+  data engineering bootcamp: build pipelines with Docker, BigQuery, dbt, and Spark.'
 image: images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png
 cover: images/posts/2023-11-18-data-engineering-zoomcamp/cover-illustration.png
 authors:
@@ -63,7 +62,7 @@ faq:
 
 Breaking into data engineering takes real, hands-on experience with production tools, but most courses stop at theory.
 
-The Data Engineering Zoomcamp changes that. It's a free data engineering course where you build production-grade data pipelines from start to finish with Docker, Terraform, BigQuery, dbt, Spark, and Kafka. You finish with a portfolio project, and live-cohort learners can earn a certificate.
+The Data Engineering Zoomcamp is a free alternative to a data engineering bootcamp. Unlike most [free data engineering courses](/blog/free-data-engineering-courses.html) that stop at theory, this free data engineering course takes you from SQL and Docker to Terraform, BigQuery, dbt, Spark, and Kafka. You finish with a portfolio project, and live-cohort learners can earn a certificate.
 
 <figure>
 <img src="/images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png" alt="Free Data Engineering Zoomcamp 2026 course curriculum - 9-week program covering Docker, Terraform, BigQuery, dbt, Spark, and Kafka for building production data pipelines" title="Data Engineering Zoomcamp Course Curriculum Overview" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -85,11 +84,11 @@ Unlike most courses, DE Zoomcamp helps you build your public portfolio, share yo
 ## Table of Contents
 - [What is the Data Engineering Zoomcamp?](#what-is-the-data-engineering-zoomcamp)
 - [Why Learn Data Engineering?](#why-learn-data-engineering)
+- [Zoomcamp vs. Bootcamp](#zoomcamp-vs-bootcamp-whats-the-difference)
 - [Who Can Learn Data Engineering?](#who-can-learn-data-engineering-and-what-roles-it-leads-to)
 - [Course Prerequisites](#course-prerequisites)
 - [Course Curriculum: What You'll Learn](#course-curriculum-what-youll-learn-in-the-data-engineering-zoomcamp)
 - [How the Data Engineering Zoomcamp Works](#how-the-data-engineering-zoomcamp-works)
-- [Zoomcamp vs. Bootcamp](#zoomcamp-vs-bootcamp-whats-the-difference)
 - [How to Get Started](#how-to-get-started-with-the-data-engineering-zoomcamp)
 - [Testimonials](#testimonials)
 - [Frequently Asked Questions](#frequently-asked-questions)
@@ -124,6 +123,79 @@ But why would you want to become one? Here are some of the main reasons that mak
 2. You increase your earning potential by joining a smaller, high-value pool of professionals.
 3. You develop transferable skills that are valuable across industries and provide long-term career flexibility. These skills are also foundational for roles in [machine learning](/blog/machine-learning-zoomcamp.html) and [MLOps](/blog/mlops-zoomcamp.html).
 4. You future-proof your career by building a mindset that will stay essential even as tools change and processes get automated.
+
+## Zoomcamp vs. Bootcamp: What's the Difference?
+
+We often get asked what the difference is between the Data Engineering Zoomcamp and paid bootcamps.
+
+Below, we list the key features of the Data Engineering Zoomcamp and how they compare to paid bootcamps.
+
+<table style="width: 100%; border-collapse: collapse;">
+<thead>
+<tr style="background-color: #f8f9fa;">
+<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Feature</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">DE Zoomcamp (Cohort)</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">DE Zoomcamp (Self-paced)</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Paid Bootcamps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Cost</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Free</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Free</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">$2,000–$10,000+</td>
+</tr>
+<tr style="background-color: #f8f9fa;">
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Format</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">9-week cohort with fixed schedule</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Learn anytime at your own pace</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Fixed schedule, instructor-led</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Homework</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Weekly scored assignments</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Available but no scoring</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Weekly with instructor feedback</td>
+</tr>
+<tr style="background-color: #f8f9fa;">
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Projects</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Capstone project with peer review and scoring</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Build on your own, no evaluation and scoring</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Instructor-reviewed projects</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Yes, after completing project + peer reviews</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">No certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Certificate of completion</td>
+</tr>
+<tr style="background-color: #f8f9fa;">
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Community Support</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Active Slack + optional live Q&A sessions</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Slack community only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Instructor-led, 1:1 or group mentorship</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Learning in Public</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Encouraged with bonus points</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Optional</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Rarely emphasized</td>
+</tr>
+<tr style="background-color: #f8f9fa;">
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Timeline</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Live cohort schedule (announced per edition)</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Flexible, self-paced</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Typically 12–24 weeks</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Best For</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Career switchers or experienced data engineers wanting community and accountability</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Self-motivated learners exploring data engineering</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Those needing intensive structured mentorship and guidance</td>
+</tr>
+</tbody>
+</table>
 
 ## Who Can Learn Data Engineering (and What Roles It Leads To)
 
@@ -351,79 +423,6 @@ Beyond peer support, there are two ways to get help: our [FAQ repository](/faq/d
 <img src="/images/posts/2023-11-18-data-engineering-zoomcamp/zoomcamp-qabot.png" alt="Data Engineering Zoomcamp QA Bot on Slack - automated assistant answering course questions about data pipelines, homework, and technical issues" title="Zoomcamp QA Bot - Instant Course Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>DataTalks.Club Zoomcamp QABot in Slack providing quick answers when you need them</p></figcaption>
 </figure>
-
-## Zoomcamp vs. Bootcamp: What's the Difference?
-
-We often get asked what the difference is between the Data Engineering Zoomcamp and paid bootcamps.
-
-Below, we list the key features of the Data Engineering Zoomcamp and how they compare to paid bootcamps.
-
-<table style="width: 100%; border-collapse: collapse;">
-<thead>
-<tr style="background-color: #f8f9fa;">
-<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Feature</th>
-<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">DE Zoomcamp (Cohort)</th>
-<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">DE Zoomcamp (Self-paced)</th>
-<th style="padding: 12px; text-align: left; border: 1px solid #dee2e6;">Paid Bootcamps</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Cost</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Free</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Free</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">$2,000–$10,000+</td>
-</tr>
-<tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Format</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">9-week cohort with fixed schedule</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Learn anytime at your own pace</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Fixed schedule, instructor-led</td>
-</tr>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Homework</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Weekly scored assignments</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Available but no scoring</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Weekly with instructor feedback</td>
-</tr>
-<tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Projects</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Capstone project with peer review and scoring</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Build on your own, no evaluation and scoring</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Instructor-reviewed projects</td>
-</tr>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Certificate</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Yes, after completing project + peer reviews</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">No certificate</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Certificate of completion</td>
-</tr>
-<tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Community Support</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Active Slack + optional live Q&A sessions</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Slack community only</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Instructor-led, 1:1 or group mentorship</td>
-</tr>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Learning in Public</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Encouraged with bonus points</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Optional</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Rarely emphasized</td>
-</tr>
-<tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Timeline</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Live cohort schedule (announced per edition)</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Flexible, self-paced</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Typically 12–24 weeks</td>
-</tr>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Best For</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Career switchers or experienced data engineers wanting community and accountability</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Self-motivated learners exploring data engineering</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Those needing intensive structured mentorship and guidance</td>
-</tr>
-</tbody>
-</table>
 
 ## How to Get Started with the Data Engineering Zoomcamp
 

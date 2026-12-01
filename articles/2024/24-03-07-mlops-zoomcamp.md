@@ -1,9 +1,8 @@
 ---
 authors:
 - valeriiakuka
-description: 'Free self-paced MLOps course. Learn practical aspects of productionizing
-  ML services with MLflow, Docker, AWS, Prometheus, Grafana, and GitHub Actions. Certificates
-  apply to live cohorts only (none currently scheduled).'
+description: 'Free MLOps course with certificate in live cohorts (self-paced anytime).
+  Learn to deploy and monitor ML services with MLflow, Docker, AWS, and Grafana.'
 image: /images/posts/2024-03-07-mlops-zoomcamp/mlops-zoomcamp-course-curriculum-overview.png
 cover: images/posts/2024-03-07-mlops-zoomcamp/cover-illustration.png
 layout: post

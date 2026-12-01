@@ -2,8 +2,7 @@
 authors:
 - valeriiakuka
 description: 'Free 10-week LLM engineering course on building, evaluating, and monitoring
-  production-style RAG and AI applications. Self-paced anytime; certificates in live
-  cohorts.'
+  RAG and AI apps. Self-paced anytime; earn a certificate in live cohorts.'
 image: /images/posts/2024-11-11-llm-zoomcamp/llm-zoomcamp-course-cover.png
 cover: images/posts/2024-11-11-llm-zoomcamp/cover-illustration.png
 layout: post

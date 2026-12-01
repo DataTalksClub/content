@@ -1,10 +1,10 @@
 ---
 layout: post
-title: 20+ Best Data Science Slack Communities to Join in 2025
-h1: 20+ Best Data Science Slack Communities
+title: 20+ Best Data Science Slack Communities to Join in 2026
+h1: 20+ Best Data Science Slack Communities to Join in 2026
 subtitle: A guide to the most active Slack groups for data, AI, and machine learning
   professionals.
-description: Explore top data science Slack communities for 2025. Join groups on AI,
+description: Explore top data science Slack communities for 2026. Join groups on AI,
   ML, MLOps, Python, R, visualization, and diversity in tech.
 image: images/posts/2020-12-23-slack-communities/cover-v2.png
 cover: images/posts/2020-12-23-slack-communities/cover-illustration.png
@@ -36,7 +36,7 @@ faq:
 - question: What should I expect when I first join?
   answer: Most communities have an introduction channel where you can introduce yourself as a new member. Take time to read the community guidelines, explore different channels, and observe the conversation style before jumping in. Many have specific channels for beginners or newcomers.
 - question: How active are these communities?
-  answer: Activity levels vary significantly. Large communities like MLOps Community (27,900+ members) and PySlackers (38,600+ members) have constant activity, while smaller, specialized groups may have more focused but less frequent discussions. We've only included communities that are currently active as of 2025.
+  answer: Activity levels vary significantly. Large communities like MLOps Community (27,900+ members) and PySlackers (38,600+ members) have constant activity, while smaller, specialized groups may have more focused but less frequent discussions. We've only included communities that are currently active as of 2026.
 - question: Can I join multiple communities?
   answer: Absolutely! You can be a member of several communities to get diverse perspectives and access different types of expertise. Just be mindful of managing notifications across multiple Slack workspaces.
 - question: What if I'm a complete beginner?
@@ -46,23 +46,23 @@ faq:
 - question: Can I promote my own projects or content?
   answer: Most communities allow self-promotion in moderation, but always check the specific rules first. Many have dedicated channels for sharing projects, blog posts, or resources. The key is for you to be genuinely helpful to the community, not just promotional.
 - question: What if a community becomes inactive or the link doesn't work?
-  answer: Since the Slack ecosystem changes frequently, some links may break over time. We've verified all links as of September 2025, but if you find an issue, try searching for the community's main website or reaching out to current members on other platforms like LinkedIn or Twitter.
+  answer: Since the Slack ecosystem changes frequently, some links may break over time. We've verified all links as of 2026, but if you find an issue, try searching for the community's main website or reaching out to current members on other platforms like LinkedIn or Twitter.
 
 ---
 
 Finding the right [data science Slack community](/slack.html) can make a big difference in how you learn, work, and grow in the field. Slack groups bring together data scientists, machine learning engineers, and AI enthusiasts from around the world. They're places where you can ask technical questions, share projects, discover learning resources, and connect with peers working on similar challenges.
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/cover-v2.png" alt="Four people, two at laptops, connected through speech bubbles with a channel sign, a question, an idea, a chart and a heart to one shared chat window" title="20+ Best Data Science Slack Communities to Join in 2025" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/cover-v2.png" alt="Four people, two at laptops, connected through speech bubbles with a channel sign, a question, an idea, a chart and a heart to one shared chat window" title="20+ Best Data Science Slack Communities to Join in 2026" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
-In this guide, we've collected some of the most active and useful data science Slack communities to join in 2025.
+In this guide, we've collected some of the most active and useful data science Slack communities to join in 2026.
 
 ## Why You Can Trust This List
 
 When you search for data science Slack communities, many of the lists you'll find online are outdated. Some links point to broken Heroku pages, some communities no longer exist, and others have gone inactive.
 
-Since it's 2025, we decided to collect an updated list of active communities. Every Slack group included here is still running, with open links where possible, and organized into categories so you can quickly find what's most relevant to you.
+In 2026, we reviewed and updated this list of active communities. Every Slack group included here is still running, with open links where possible, and organized into categories so you can quickly find what's most relevant to you.
 
 <table style="width: 100%; border-collapse: collapse;">
 <thead>
