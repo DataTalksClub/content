@@ -46,7 +46,7 @@ faq:
 - question: Can I promote my own projects or content?
   answer: Most communities allow self-promotion in moderation, but always check the specific rules first. Many have dedicated channels for sharing projects, blog posts, or resources. The key is for you to be genuinely helpful to the community, not just promotional.
 - question: What if a community becomes inactive or the link doesn't work?
-  answer: Since the Slack ecosystem changes frequently, some links may break over time. We've verified all links as of 2026, but if you find an issue, try searching for the community's main website or reaching out to current members on other platforms like LinkedIn or Twitter.
+  answer: Since the Slack ecosystem changes frequently, some links may break over time. We reviewed every link in December 2026, but if you find an issue, try searching for the community's main website or reaching out to current members on other platforms like LinkedIn or Twitter.
 
 ---
 
@@ -62,7 +62,7 @@ In this guide, we've collected some of the most active and useful data science S
 
 When you search for data science Slack communities, many of the lists you'll find online are outdated. Some links point to broken Heroku pages, some communities no longer exist, and others have gone inactive.
 
-In 2026, we reviewed and updated this list of active communities. Every Slack group included here is still running, with open links where possible, and organized into categories so you can quickly find what's most relevant to you.
+We reviewed and updated this list of active communities in December 2026. Every Slack group included here is still running, with open links where possible, and organized into categories so you can quickly find what's most relevant to you.
 
 <table style="width: 100%; border-collapse: collapse;">
 <thead>
@@ -214,7 +214,7 @@ A community of over 9,300 members run by the AI Accelerator Institute. It's a pl
 
 This Slack group is linked to Comet ML's Convergence conference. The community focuses on topics around large language models, including evaluation methods, agentic AI, and responsible use of generative AI. It's a space for you if you're interested in the technical and practical aspects of building and deploying LLM-based applications.
 
-[Join here](https://join.slack.com/t/convergenceml/shared_invite/zt-11q0wlne8-oMgAiaOsHo8~2VdNqoO7fQ?utm_source=chatgpt.com){.button}
+[Join here](https://join.slack.com/t/convergenceml/shared_invite/zt-11q0wlne8-oMgAiaOsHo8~2VdNqoO7fQ){.button}
 
 ## 3. Specialized Tools and Practices
 
@@ -266,7 +266,7 @@ A Slack group for current and aspiring data analytics leaders. Started in New Yo
 
 A Slack community focused on data reliability challenges. It brings together data engineers and scientists where you can share experiences, discuss common issues, and exchange best practices for building more reliable data systems.
 
-[Join here](https://join.slack.com/t/datareliabili-h4y1326/shared_invite/zt-16md9v2dw-DjHdb_zSg7UD6i5iayYqyg?utm_campaign=Dre-Con+2022&utm_source=chatgpt.com&utm_medium=email&_hsenc=p2ANqtz--nK749i8gE0-bASdaC7I9SmNAYxJGFIMfIR0yrJ0EkJ9OoxH0KEjjCwbYRoN63kEIGl5nT){.button}
+[Join here](https://join.slack.com/t/datareliabili-h4y1326/shared_invite/zt-16md9v2dw-DjHdb_zSg7UD6i5iayYqyg){.button}
 
 ## 4. Programming Language Communities
 
@@ -298,7 +298,7 @@ An international mentorship group for women who use and love Python. 13,700+ mem
 
 A global Slack group for those learning and working with R. The community encompasses a wide range of topics, from beginner questions to advanced subjects like time series analysis. You'll find popular channels like `#r-help` for coding questions, `#resources` for learning materials, `#jobs` for opportunities, and `#mooc_courses` for course discussions.
 
-[Join here](https://slofile.com/slack/r-data-team?utm_source=chatgpt.com){.button}
+[Join here](https://slofile.com/slack/r-data-team){.button}
 
 ### R-Ladies
 

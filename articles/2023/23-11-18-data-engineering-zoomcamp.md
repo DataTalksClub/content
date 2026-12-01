@@ -83,8 +83,8 @@ Unlike most courses, DE Zoomcamp helps you build your public portfolio, share yo
 
 ## Table of Contents
 - [What is the Data Engineering Zoomcamp?](#what-is-the-data-engineering-zoomcamp)
-- [Why Learn Data Engineering?](#why-learn-data-engineering)
 - [Zoomcamp vs. Bootcamp](#zoomcamp-vs-bootcamp-whats-the-difference)
+- [Why Learn Data Engineering?](#why-learn-data-engineering)
 - [Who Can Learn Data Engineering?](#who-can-learn-data-engineering-and-what-roles-it-leads-to)
 - [Course Prerequisites](#course-prerequisites)
 - [Course Curriculum: What You'll Learn](#course-curriculum-what-youll-learn-in-the-data-engineering-zoomcamp)
@@ -105,24 +105,6 @@ Data Engineering Zoomcamp is a 9-week program that follows a clear progression: 
 What makes it different is the community. You'll join an active Slack workspace where thousands of learners troubleshoot together, share progress, and connect for jobs and collaborations. The course encourages learning in public: sharing your work earns bonus points and builds your online presence.
 
 The final three weeks focus on your capstone that gets peer-reviewed, and you graduate with a polished GitHub portfolio that proves you can ship real data systems.
-
-## Why Learn Data Engineering?
-
-Typically, data science teams are comprised of data analysts, data scientists, and data engineers. Among different [data roles](/blog/data-roles), data engineers are the specialists who connect all the pieces of the data ecosystem within a company or institution.
-
-<figure>
-<img src="/images/posts/2020-12-14-data-roles/roles.png" alt="Data team roles list - data analyst, data scientist, data engineer, analytics engineer, and machine learning engineer positions explained" title="Data Team Roles and Responsibilities" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption>
-Data engineers are the specialists who connect all the pieces of the data ecosystem.
-</figcaption>
-</figure>
-
-But why would you want to become one? Here are some of the main reasons that make data engineering roles rewarding and valuable:
-
-1. You become the builder behind every data product that keeps information flowing.
-2. You increase your earning potential by joining a smaller, high-value pool of professionals.
-3. You develop transferable skills that are valuable across industries and provide long-term career flexibility. These skills are also foundational for roles in [machine learning](/blog/machine-learning-zoomcamp.html) and [MLOps](/blog/mlops-zoomcamp.html).
-4. You future-proof your career by building a mindset that will stay essential even as tools change and processes get automated.
 
 ## Zoomcamp vs. Bootcamp: What's the Difference?
 
@@ -196,6 +178,24 @@ Below, we list the key features of the Data Engineering Zoomcamp and how they co
 </tr>
 </tbody>
 </table>
+
+## Why Learn Data Engineering?
+
+Typically, data science teams are comprised of data analysts, data scientists, and data engineers. Among different [data roles](/blog/data-roles), data engineers are the specialists who connect all the pieces of the data ecosystem within a company or institution.
+
+<figure>
+<img src="/images/posts/2020-12-14-data-roles/roles.png" alt="Data team roles list - data analyst, data scientist, data engineer, analytics engineer, and machine learning engineer positions explained" title="Data Team Roles and Responsibilities" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<figcaption>
+Data engineers are the specialists who connect all the pieces of the data ecosystem.
+</figcaption>
+</figure>
+
+But why would you want to become one? Here are some of the main reasons that make data engineering roles rewarding and valuable:
+
+1. You become the builder behind every data product that keeps information flowing.
+2. You increase your earning potential by joining a smaller, high-value pool of professionals.
+3. You develop transferable skills that are valuable across industries and provide long-term career flexibility. These skills are also foundational for roles in [machine learning](/blog/machine-learning-zoomcamp.html) and [MLOps](/blog/mlops-zoomcamp.html).
+4. You future-proof your career by building a mindset that will stay essential even as tools change and processes get automated.
 
 ## Who Can Learn Data Engineering (and What Roles It Leads To)
 

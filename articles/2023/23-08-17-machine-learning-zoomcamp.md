@@ -107,8 +107,8 @@ With this machine learning course, you'll get hands-on experience with the entir
 
 ## Table of Contents
 - [What is Machine Learning Zoomcamp?](#what-is-machine-learning-zoomcamp)
-- [Why Learn Machine Learning?](#why-learn-machine-learning)
 - [Machine Learning Zoomcamp vs. Bootcamp](#machine-learning-zoomcamp-vs-bootcamp-whats-the-difference)
+- [Why Learn Machine Learning?](#why-learn-machine-learning)
 - [Who Is This Course For (and What Are the Prerequisites)?](#who-is-this-course-for-and-what-are-the-prerequisites)
 - [Course Curriculum: What You'll Learn](#course-curriculum-what-youll-learn-in-the-machine-learning-zoomcamp)
 - [How the Machine Learning Zoomcamp Works](#how-the-machine-learning-zoomcamp-works)
@@ -132,14 +132,6 @@ While ML Zoomcamp covers the fundamental machine learning algorithms you need to
 - **API Development and Service Integration:** Discover how to transform your models into web services using FastAPI, enabling other applications to make predictions via HTTP requests. You'll learn to integrate your models into existing systems and build complete end-to-end applications with tools like FastAPI, Docker, Kubernetes, and AWS Lambda.
 
 - **Deployment Strategies:** Understand the fundamental differences between traditional server-based deployments (using virtual machines or Kubernetes clusters) and serverless architectures (like AWS Lambda). You'll learn the trade-offs, cost implications, and when to choose each approach for your specific use case.
-
-## Why Learn Machine Learning?
-
-Machine learning has become a foundational technology across industries, driving the rapid expansion of the global AI market valued at [$184 billion in 2024 and projected to reach $826 billion by 2030](https://www.statista.com/forecasts/1474143/global-ai-market-size){:target="_blank"}.
-
-As a subset of artificial intelligence, machine learning is essential for modern AI applications. It enables systems to learn from data and make predictions without hard-coded rules. This technology powers many applications you interact with daily: language models like ChatGPT that process and generate text, image generation tools like DALL-E, computer vision systems in autonomous vehicles, and recommendation engines used by streaming and e-commerce platforms.
-
-This widespread adoption has created significant demand for skilled professionals. According to the [World Economic Forum's Future of Jobs Report 2025](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf){:target="_blank"}, AI and machine learning specialists are among the top three fastest-growing roles between 2025 and 2030, with an expected global net growth of 82%.
 
 ## Machine Learning Zoomcamp vs. Bootcamp: What's the Difference?
 
@@ -214,6 +206,14 @@ Below, we list the key features of the Machine Learning Zoomcamp and how they co
 </tr>
 </tbody>
 </table>
+
+## Why Learn Machine Learning?
+
+Machine learning has become a foundational technology across industries, driving the rapid expansion of the global AI market valued at [$184 billion in 2024 and projected to reach $826 billion by 2030](https://www.statista.com/forecasts/1474143/global-ai-market-size){:target="_blank"}.
+
+As a subset of artificial intelligence, machine learning is essential for modern AI applications. It enables systems to learn from data and make predictions without hard-coded rules. This technology powers many applications you interact with daily: language models like ChatGPT that process and generate text, image generation tools like DALL-E, computer vision systems in autonomous vehicles, and recommendation engines used by streaming and e-commerce platforms.
+
+This widespread adoption has created significant demand for skilled professionals. According to the [World Economic Forum's Future of Jobs Report 2025](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf){:target="_blank"}, AI and machine learning specialists are among the top three fastest-growing roles between 2025 and 2030, with an expected global net growth of 82%.
 
 ## Who Is This Course For (and What Are the Prerequisites)?
 
