@@ -29,7 +29,7 @@ Finding the right data engineering course can be overwhelming with hundreds of o
 
 This blog post compares 15 free data engineering courses and 5 paid options, detailing platforms, certificates, tech stacks, prerequisites, and durations so you can choose the course that fits your goals and budget.
 
-Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is fully free, and you get a certificate if you finish a live cohort. On Coursera and edX you can watch the lectures for free and pay for graded work or the certificate. The five paid options at the end, from DataCamp, Udacity, Dataquest and AWS, charge for practice environments or exam prep. For machine learning, we keep a separate list of the [best free machine learning courses online](/blog/free-machine-learning-courses.html).
+Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) costs nothing, and live cohorts get a certificate. Coursera and edX courses are free to watch; you pay for grades or a certificate. We also keep a list of [free machine learning courses](/blog/free-machine-learning-courses.html).
 
 ## Online Data Engineering Courses Summary Table
 
@@ -230,7 +230,7 @@ Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) 
 ## How We Collected This Data Engineering Training List
 Fully free data‑engineering courses that grant both complete access to materials **and** a free certificate are rare.  Many courses below allow auditing of lecture videos and readings for free, but graded assignments, peer feedback and certificates usually require payment.  We have therefore included both truly free courses and free‑to‑audit courses in this list so you can choose the option that best fits your budget and learning goals.
 
-Not sure where a course fits? Check it against our [data engineer roadmap](/wiki/data-engineer-roadmap) and the [data engineering tools](/wiki/data-engineering-tools) page.
+Our wiki has a [data engineer roadmap](/wiki/data-engineer-roadmap) and a page on [data engineering tools](/wiki/data-engineering-tools).
 
 ## 1. Data Engineering Zoomcamp
 
