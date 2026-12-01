@@ -29,7 +29,7 @@ Finding the right data engineering course can be overwhelming with hundreds of o
 
 This blog post compares 15 free data engineering courses and 5 paid options, detailing platforms, certificates, tech stacks, prerequisites, and durations so you can choose the course that fits your goals and budget.
 
-**Free vs. paid at a glance:** Fully free programs like [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) give you open materials, community support, and a free certificate in live cohorts. Free-to-audit courses on Coursera and edX let you watch lectures at no cost and charge only for graded work or certificates, while paid tracks bundle interactive sandboxes or exam prep. If you are also exploring machine learning, see our [best free machine learning courses online](/blog/free-machine-learning-courses.html).
+Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is fully free, and you get a certificate if you finish a live cohort. On Coursera and edX you can watch the lectures for free and pay for graded work or the certificate. The paid options add hands-on sandboxes or exam prep. Looking at machine learning too? See our [best free machine learning courses online](/blog/free-machine-learning-courses.html).
 
 ## Online Data Engineering Courses Summary Table
 
@@ -230,7 +230,7 @@ This blog post compares 15 free data engineering courses and 5 paid options, det
 ## How We Collected This Data Engineering Training List
 Fully free data‑engineering courses that grant both complete access to materials **and** a free certificate are rare.  Many courses below allow auditing of lecture videos and readings for free, but graded assignments, peer feedback and certificates usually require payment.  We have therefore included both truly free courses and free‑to‑audit courses in this list so you can choose the option that best fits your budget and learning goals.
 
-To see where each course fits in a learning plan, compare it with our [data engineer roadmap](/wiki/data-engineer-roadmap) and the overview of [data engineering tools](/wiki/data-engineering-tools).
+Not sure where a course fits? Check it against our [data engineer roadmap](/wiki/data-engineer-roadmap) and the [data engineering tools](/wiki/data-engineering-tools) page.
 
 ## 1. Data Engineering Zoomcamp
 
@@ -251,7 +251,7 @@ To see where each course fits in a learning plan, compare it with our [data engi
 
 [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is a free, community‑driven, hands‑on course that teaches how to build production‑grade data pipelines. Learners work through weekly modules, collaborate via Slack and complete a capstone project; the course emphasizes practical skills and portfolio building.
 
-It is a free alternative to a data engineering bootcamp. The [Data Engineering Zoomcamp course docs](/docs/courses/data-engineering-zoomcamp/) list the modules, homework, project rules, and how the certificate works.
+It's a free alternative to a data engineering bootcamp. The [course docs](/docs/courses/data-engineering-zoomcamp/) cover the modules, homework, project rules and certificate.
 
 > Learn necessary skills to become a data engineer in 9 weeks and build production-grade data pipelines. [Register now](https://courses.datatalks.club/register/de-zoomcamp/) to join the course and stay updated.
 

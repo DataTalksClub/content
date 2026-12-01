@@ -62,7 +62,7 @@ faq:
 
 Breaking into data engineering takes real, hands-on experience with production tools, but most courses stop at theory.
 
-The Data Engineering Zoomcamp is a free alternative to a data engineering bootcamp. Unlike most [free data engineering courses](/blog/free-data-engineering-courses.html) that stop at theory, this free data engineering course takes you from SQL and Docker to Terraform, BigQuery, dbt, Spark, and Kafka. You finish with a portfolio project, and live-cohort learners can earn a certificate.
+The Data Engineering Zoomcamp is a free alternative to a data engineering bootcamp. Unlike many [free data engineering courses](/blog/free-data-engineering-courses.html), it has you build real pipelines with SQL, Docker, Terraform, BigQuery, dbt, Spark and Kafka. You finish with a portfolio project, and live-cohort learners can earn a certificate.
 
 <figure>
 <img src="/images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png" alt="Free Data Engineering Zoomcamp 2026 course curriculum - 9-week program covering Docker, Terraform, BigQuery, dbt, Spark, and Kafka for building production data pipelines" title="Data Engineering Zoomcamp Course Curriculum Overview" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
