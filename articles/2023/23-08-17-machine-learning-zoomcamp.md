@@ -92,7 +92,7 @@ faq:
 
 ---
 
-Machine Learning Zoomcamp is a free alternative to a machine learning bootcamp. You start with regression and classification in Python, move on to neural networks, and deploy your models with Docker, FastAPI and Kubernetes, the part most [free machine learning courses](/blog/free-machine-learning-courses.html) skip.
+Machine Learning Zoomcamp is a free alternative to a machine learning bootcamp. It covers regression, classification and neural networks in Python. Then you deploy what you built with Docker, FastAPI and Kubernetes. Most [free machine learning courses](/blog/free-machine-learning-courses.html) stop before that part.
 
 <figure>
 <img src="/images/posts/2024-04-11-guide-to-free-online-courses-at-datatalks-club/ml_zoomcamp_overview_horizontal_2025.png" alt="ML Zoomcamp course overview showing progression from ML algorithms (Python, NumPy, Pandas, Scikit-learn) to deployment (Docker, FastAPI, Kubernetes)" title="ML Zoomcamp course overview: ML algorithms to deployment" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" width="auto" height="auto" />

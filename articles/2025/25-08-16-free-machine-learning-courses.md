@@ -665,7 +665,7 @@ Learning machine learning doesn’t have to be expensive. With so many high-qual
 
 The key to free online learning is consistency and practice. Pick one course that matches your current level, stick with it, and apply what you learn through projects. Over time, you’ll gain the understanding of the core machine learning concepts and develop the practical skills. For all DataTalks.Club tracks, see the [guide to free online courses at DataTalks.Club](/blog/guide-to-free-online-courses-at-datatalks-club.html), or browse our [free data engineering courses](/blog/free-data-engineering-courses.html) list.
 
-Our wiki has a [machine learning engineer roadmap](/wiki/machine-learning-engineer-roadmap) and a page on [machine learning for software engineers](/wiki/machine-learning-for-software-engineers).
+Next steps: the wiki's [machine learning engineer roadmap](/wiki/machine-learning-engineer-roadmap), and [machine learning for software engineers](/wiki/machine-learning-for-software-engineers) if you already code.
 
 ## Frequently Asked Questions
 
