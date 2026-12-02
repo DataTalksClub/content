@@ -61,10 +61,10 @@ These numbers are from September 2026:
 | Slack community | 100,000+ members |
 | Weekly newsletter | 130,000+ subscribers, sent every Monday |
 | Free courses (Zoomcamps) | 5 courses a year, 60,000+ registered learners a year, 150,000+ registrations since 2021 |
-| YouTube | 81,000 subscribers, 600+ videos |
+| YouTube | 86,000+ subscribers, 600+ videos |
 | Podcast | 200+ episodes since February 2021 |
 | DataTalks.Club on LinkedIn and X | 42,000 followers |
-| Alexey Grigorev on LinkedIn and X | 67,000 and 29,000 followers |
+| Alexey Grigorev on LinkedIn and X | 71,000+ and 29,000 followers |
 | Website | 60,000 to 100,000 visits a month |
 | Berlin meetup group | Around 9,000 members |
 
@@ -268,7 +268,7 @@ There are two formats:
 
 I can recommend your product, course, or event on my own accounts:
 
-- LinkedIn: 67,000 followers, 10,000 to 45,000 impressions per post
+- LinkedIn: 71,000+ followers, 10,000 to 45,000 impressions per post
 - X: 29,000 followers, 2,000 to 10,000 impressions per post
 
 <figure>
