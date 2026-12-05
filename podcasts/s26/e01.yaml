@@ -1,0 +1,64 @@
+slug: s26e01-the-real-cost-of-a-useful-ai-feature
+legacy_path: /podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html
+episode: 1
+season: 26
+guests:
+- ianvanagas
+ids:
+  youtube: gmalsS9G7yw
+links:
+  apple: https://podcasts.apple.com/us/podcast/the-real-cost-of-a-useful-ai-feature/id1541710331?i=1000805746509
+  spotify: https://open.spotify.com/episode/2ODmlyLYm9buelSeNSnZWx
+  youtube: https://www.youtube.com/watch?v=gmalsS9G7yw
+audio_url: https://anchor.fm/s/41286f68/podcast/play/130649499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fce8d1343-9df5-736e-0872-f4a735d45970.mp3
+duration_seconds: 3645
+short: The Real Cost of a Useful AI Feature
+title: The Real Cost of a Useful AI Feature
+description: Ian Vanagas discusses the real costs of building and shipping AI features, including monitoring token spend, preventing runaway bills, pricing agents, and using product and MCP analytics to understand users.
+transcript: e01-transcript.yaml
+resources:
+- title: Optimizing agent cost (PostHog blog)
+  url: https://posthog.com/blog/optimizing-agent-cost
+- title: Ian Vanagas on LinkedIn
+  url: https://www.linkedin.com/in/ianvanagas/
+- title: Ian Vanagas on X
+  url: https://x.com/ianvanagas
+- title: Ian Vanagas on GitHub
+  url: https://github.com/ivanagas
+- title: Ian Vanagas's website
+  url: https://www.ianvanagas.com/
+notes: 'Ian Vanagas, Editorial Lead at PostHog, joins Alexey Grigorev to talk about the real cost of building and shipping useful AI features. They cover product engineering at PostHog, surprise AI bills and runaway agent costs, monitoring token spend from day one, why pricing AI features is still unsolved, credit-based billing versus bring-your-own subscriptions, safe alpha and beta rollouts with feature flags, product and MCP analytics, and how PostHog approaches SEO and AEO.
+
+
+  Links:
+
+
+  * [Optimizing agent cost (PostHog blog)](https://posthog.com/blog/optimizing-agent-cost){:target="_blank"}
+
+  * [Ian on LinkedIn](https://www.linkedin.com/in/ianvanagas/){:target="_blank"}
+
+  * [Ian on X](https://x.com/ianvanagas){:target="_blank"}
+
+  * [Ian on GitHub](https://github.com/ivanagas){:target="_blank"}
+
+  * [Ian''s website](https://www.ianvanagas.com/){:target="_blank"}'
+image: images/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.jpg
+summary: |-
+  Ian Vanagas is a writer, software developer, and Editorial Lead at PostHog, where he writes about
+  product engineering, building AI products, and getting the most out of token spend. He and Alexey
+  discuss what makes a product engineer, how AI features create unexpected infrastructure bills,
+  and how teams can measure, cap, and price AI usage without stalling launches.
+
+  Ian explains that PostHog treats engineers as product engineers who talk directly to users, ship
+  betas, analyze product data, and iterate quickly. When teams add AI agents or features, costs
+  often surprise them because usage scales non-linearly: PostHog's setup wizard ran thousands of
+  times a month at roughly seven dollars per run, and a sudden jump in spend can mean either a
+  runaway loop or a healthy fourfold increase in usage. Monitoring LLM traces, latency, and token
+  costs from day one is the only way to tell the difference.
+
+  Pricing AI features remains an open problem across the industry. Ian compares credit-based
+  billing, rate limits, free MCP access, and bring-your-own subscriptions, noting that early
+  launches benefit from waitlists, feature flags, and staged alpha/beta rollouts so teams can cap
+  exposure while learning real unit economics. They wrap up with the analytics that matter most
+  after launch—activation, retention, session replays, AI error tracking, and MCP intent—plus how
+  PostHog uses tools like Ahrefs, Gauge, and Keywords Everywhere for SEO and AEO.
