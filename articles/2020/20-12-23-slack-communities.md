@@ -137,7 +137,7 @@ We reviewed and updated this list of active communities in December 2026. Every 
 ### DataTalks.Club
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/datatalksclub.png" alt="DataTalks.Club Slack community" title="DataTalks.Club Slack Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/datatalksclub-optimized.png" alt="DataTalks.Club Slack community" title="DataTalks.Club Slack Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 One of the largest Slack communities dedicated to all things data, from analytics and visualization to machine learning and data engineering. Among its 80,000+ members, you'll find data scientists, ML engineers, and enthusiasts who use the space to share knowledge, ask career questions, and join in discussions. You'll find channels ranging from `#career` and `#datascience` to `#book-of-the-week`.
@@ -147,7 +147,7 @@ One of the largest Slack communities dedicated to all things data, from analytic
 ### Open Data Science Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/ods.ai.png" alt="Open Data Science Community (ODS.ai)" title="Open Data Science Community (ODS.ai)" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/ods.ai-optimized.png" alt="Open Data Science Community (ODS.ai)" title="Open Data Science Community (ODS.ai)" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global community connecting data scientists, engineers, and researchers around open collaboration. You can share articles, tutorials, code, and advice, as well as create projects, events, and courses. Their Slack emphasizes peer learning and advancing open data science practices.
@@ -157,7 +157,7 @@ A global community connecting data scientists, engineers, and researchers around
 ### Data Science Salon
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/data-science-salon.png" alt="Data Science Salon Slack community" title="Data Science Salon" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/data-science-salon-optimized.png" alt="Data Science Salon Slack community" title="Data Science Salon" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 The official Slack space for the Data Science Salon and DSSelevate community. It's a platform where you can connect with data science managers and practitioners through hosted chats, networking, industry news, and updates on upcoming events. The group grew out of the Data Science Salon conference and includes data scientists, ML engineers, and tech leads.
@@ -167,7 +167,7 @@ The official Slack space for the Data Science Salon and DSSelevate community. It
 ### Data Science Learning Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/data-science-learning-community.png" alt="Data Science Learning Community" title="Data Science Learning Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/data-science-learning-community-optimized.png" alt="Data Science Learning Community" title="Data Science Learning Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 An open community focused on accessible learning in data science. It provides tools, resources, and peer support for you at all stages, whether you're looking for your first data job or you're an experienced professional continuing your learning. Their Slack is designed as a collaborative space to help you stay motivated without the high costs of traditional courses.
@@ -179,7 +179,7 @@ An open community focused on accessible learning in data science. It provides to
 ### MLOps Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/mlops-community.png" alt="MLOps Community Slack" title="MLOps Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/mlops-community-optimized.png" alt="MLOps Community Slack" title="MLOps Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 One of the largest global groups, with over 27,900 members, for practitioners working on machine learning in production. MLOps Community's Slack hosts discussions on MLOps best practices, jobs, industry news, and events. You'll find members ranging from engineers to researchers, sharing real-world challenges and solutions for operating ML systems at scale.
@@ -189,7 +189,7 @@ One of the largest global groups, with over 27,900 members, for practitioners wo
 ### TWIML Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/twiml.png" alt="TWIML AI/ML community" title="TWIML Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/twiml-optimized.png" alt="TWIML AI/ML community" title="TWIML Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global Slack group for machine learning, deep learning, and AI practitioners. The community runs study groups for courses such as *fast.ai Deep Learning*, *Stanford CS224N*, and *Deeplearning.ai*, and also organizes special interest groups on topics like Swift for TensorFlow and Kaggle competitions. You can use the Slack channels to share tips, resources, and get support while working through these programs.
@@ -199,7 +199,7 @@ A global Slack group for machine learning, deep learning, and AI practitioners. 
 ### AI Accelerator Institute Slack
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/ai-accelerator.png" alt="AI Accelerator Institute Slack" title="AI Accelerator Institute Slack" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/ai-accelerator-optimized.png" alt="AI Accelerator Institute Slack" title="AI Accelerator Institute Slack" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A community of over 9,300 members run by the AI Accelerator Institute. It's a place where you can connect with peers, exchange ideas, and get feedback from others working in AI. You'll find members ranging from practitioners to enthusiasts, and the channels cover networking, discussions, and support if you're exploring applied AI.
@@ -209,7 +209,7 @@ A community of over 9,300 members run by the AI Accelerator Institute. It's a pl
 ### Convergence by Comet ML
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/convergence.png" alt="Convergence by Comet ML Slack" title="Convergence by Comet ML" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/convergence-optimized.png" alt="Convergence by Comet ML Slack" title="Convergence by Comet ML" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 This Slack group is linked to Comet ML's Convergence conference. The community focuses on topics around large language models, including evaluation methods, agentic AI, and responsible use of generative AI. It's a space for you if you're interested in the technical and practical aspects of building and deploying LLM-based applications.
@@ -221,7 +221,7 @@ This Slack group is linked to Comet ML's Convergence conference. The community f
 ### dbt Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/dbt-labs-community.png" alt="dbt Labs Community Slack" title="dbt Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/dbt-labs-community-optimized.png" alt="dbt Labs Community Slack" title="dbt Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A Slack group for data professionals who use or are interested in dbt. You can connect to share knowledge, improve your skills, and discuss data transformation practices. The community includes both newcomers and experienced users, with channels covering technical help, events, and best practices.
@@ -231,7 +231,7 @@ A Slack group for data professionals who use or are interested in dbt. You can c
 ### Data Visualization Society
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/data-vizualization-society.png" alt="Data Visualization Society Slack" title="Data Visualization Society" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/data-vizualization-society-optimized.png" alt="Data Visualization Society Slack" title="Data Visualization Society" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global community with over 14,000 members for those working with or interested in data visualization. Their Slack community has channels for introductions, specific visualization topics, and professional development. You'll find members ranging from beginners to experienced practitioners, sharing resources, projects, and advice.
@@ -241,7 +241,7 @@ A global community with over 14,000 members for those working with or interested
 ### Spark NLP
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/sparknlp.png" alt="Spark NLP Slack" title="Spark NLP" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/sparknlp-optimized.png" alt="Spark NLP Slack" title="Spark NLP" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A Slack community focused on natural language processing with Spark NLP, an open-source library built on Apache Spark. You can discuss NLP techniques, share resources, and get help with model integration from frameworks such as TensorFlow, ONNX, OpenVINO, and Llama.cpp. It's a mix of developers, researchers, and practitioners working with NLP at scale.
@@ -251,7 +251,7 @@ A Slack community focused on natural language processing with Spark NLP, an open
 ### Locally Optimistic
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/locally-optimistic.png" alt="Locally Optimistic Slack" title="Locally Optimistic" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/locally-optimistic-optimized.png" alt="Locally Optimistic Slack" title="Locally Optimistic" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A Slack group for current and aspiring data analytics leaders. Started in New York in 2018, it has grown into an active community where you can exchange experiences, advice, and lessons learned with other analytics professionals. The group also supports local meetups alongside the online discussions.
@@ -261,7 +261,7 @@ A Slack group for current and aspiring data analytics leaders. Started in New Yo
 ### Data Reliability Engineering Community
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/data-reliability.png" alt="Data Reliability Engineering Community" title="Data Reliability Engineering Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/data-reliability-optimized.png" alt="Data Reliability Engineering Community" title="Data Reliability Engineering Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A Slack community focused on data reliability challenges. It brings together data engineers and scientists where you can share experiences, discuss common issues, and exchange best practices for building more reliable data systems.
@@ -283,7 +283,7 @@ An inclusive Slack community with over 38,600 members for Python enthusiasts, ra
 ### PyLadies
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/pyladies.png" alt="PyLadies Slack" title="PyLadies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/pyladies-optimized.png" alt="PyLadies Slack" title="PyLadies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 An international mentorship group for women who use and love Python. 13,700+ members include full-time developers, hobbyists, and contributors to open-source projects. This Slack community provides a space where you can learn, network, and get support to become an active participant and leader in the Python community.
@@ -293,7 +293,7 @@ An international mentorship group for women who use and love Python. 13,700+ mem
 ### R-Team for Data Analysis
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/r-team.png" alt="R-Team for Data Analysis Slack" title="R-Team for Data Analysis" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/r-team-optimized.png" alt="R-Team for Data Analysis Slack" title="R-Team for Data Analysis" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global Slack group for those learning and working with R. The community encompasses a wide range of topics, from beginner questions to advanced subjects like time series analysis. You'll find popular channels like `#r-help` for coding questions, `#resources` for learning materials, `#jobs` for opportunities, and `#mooc_courses` for course discussions.
@@ -303,7 +303,7 @@ A global Slack group for those learning and working with R. The community encomp
 ### R-Ladies
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/r-ladies.png" alt="R-Ladies Slack" title="R-Ladies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/r-ladies-optimized.png" alt="R-Ladies Slack" title="R-Ladies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global Slack community supporting gender diversity in the R programming ecosystem. You can use the space to share news, discuss packages, and exchange ideas in a safe and welcoming environment. This Slack community connects R-Ladies chapters worldwide and serves as a hub for networking, learning, and collaboration.
@@ -315,7 +315,7 @@ A global Slack community supporting gender diversity in the R programming ecosys
 ### PyLadies
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/pyladies.png" alt="PyLadies Slack" title="PyLadies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/pyladies-optimized.png" alt="PyLadies Slack" title="PyLadies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 An international mentorship group for women who use and love Python. 13,700+ members include full-time developers, hobbyists, and contributors to open-source projects. The Slack provides a space where you can learn, network, and get support to become an active participant and leader in the Python community.
@@ -325,7 +325,7 @@ An international mentorship group for women who use and love Python. 13,700+ mem
 ### R-Ladies
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/r-ladies.png" alt="R-Ladies Slack" title="R-Ladies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/r-ladies-optimized.png" alt="R-Ladies Slack" title="R-Ladies" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A global Slack community supporting gender diversity in the R programming ecosystem. You can use the space to share news, discuss packages, and exchange ideas in a safe and welcoming environment. This Slack community connects R-Ladies chapters worldwide and serves as a hub for networking, learning, and collaboration.
@@ -335,7 +335,7 @@ A global Slack community supporting gender diversity in the R programming ecosys
 ### Data Angels
 
 <figure>
-<img src="/images/posts/2020-12-23-slack-communities/data-angels.png" alt="Data Angels Slack" title="Data Angels" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2020-12-23-slack-communities/data-angels-optimized.png" alt="Data Angels Slack" title="Data Angels" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
 A community founded in 2020 to support women across all areas of data. The Slack with more than 2,600 members hosts discussions, mentorship programs, and panels, as well as local meetups. It's a space where you can collaborate, grow your career, and network within the wider data ecosystem.

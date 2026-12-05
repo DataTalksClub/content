@@ -210,7 +210,7 @@ The course follows a practical, production-focused approach to building LLM appl
 For the final project, you'll create a complete end-to-end RAG application. The goal is to show that you can move from raw data to a working, searchable AI system that users can interact with, and that you can evaluate and monitor.
 
 <figure>
-<img src="/images/posts/2024-11-11-llm-zoomcamp/llm-zoomcamp-course-project-example.png" alt="LLM Zoomcamp Fitness Assistant project - conversational AI RAG application helping users choose exercises and find alternatives for personalized fitness guidance" title="LLM Zoomcamp Fitness Assistant Project Example" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2024-11-11-llm-zoomcamp/llm-zoomcamp-course-project-example-optimized.png" alt="LLM Zoomcamp Fitness Assistant project - conversational AI RAG application helping users choose exercises and find alternatives for personalized fitness guidance" title="LLM Zoomcamp Fitness Assistant Project Example" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Example project: Fitness Assistant - a conversational AI that helps users choose exercises and find alternatives, making fitness more accessible for beginners who find gyms intimidating or lack access to personal trainers</p></figcaption>
 </figure>
 
@@ -238,7 +238,7 @@ All lessons, homework, and cohort updates live in the [LLM Zoomcamp GitHub repos
 Lectures are pre-recorded and available in this [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv), so you can follow the live cadence or binge-watch at your own pace.
 
 <figure>
-<img src="/images/posts/2024-11-11-llm-zoomcamp/llm-zoomcamp-youtube-playlist.png" alt="LLM Zoomcamp YouTube playlist - free video lectures on LLM Zoomcamp" title="LLM Zoomcamp YouTube Playlist" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2024-11-11-llm-zoomcamp/llm-zoomcamp-youtube-playlist-optimized.png" alt="LLM Zoomcamp YouTube playlist - free video lectures on LLM Zoomcamp" title="LLM Zoomcamp YouTube Playlist" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p><a href="https://www.youtube.com/playlist?list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv">LLM Zoomcamp YouTube playlist</a> with pre-recorded lectures</p></figcaption>
 </figure>
 

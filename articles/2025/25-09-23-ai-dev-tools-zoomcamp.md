@@ -318,7 +318,7 @@ Star the repository to keep it handy and watch it to get notified when we publis
 Each module includes homework to practice what you've learned and track your progress. You can also compete on the course leaderboard, which adds a fun, competitive element.
 
 <figure>
-<img src="/images/posts/2025-09-23-ai-dev-tools-zoomcamp-2025-free-course-to-master-coding-assistants-agents-and-automation/image5.png" alt="AI Dev Tools Zoomcamp homework leaderboard - anonymous student rankings and progress tracking" title="AI Dev Tools Zoomcamp Homework Leaderboard" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-homework-leaderboard-optimized.png" alt="AI Dev Tools Zoomcamp homework leaderboard - anonymous student rankings and progress tracking" title="AI Dev Tools Zoomcamp Homework Leaderboard" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption>Track your progress on the anonymous leaderboard</figcaption>
 </figure>
 
@@ -334,7 +334,7 @@ A unique feature of our Zoomcamps is our **"learning in public"** approach, insp
 Explaining what you've learned helps you understand it better, builds confidence, and creates visible proof of your skills. To encourage this, we award bonus points on the leaderboard for public posts about your work.
 
 <figure>
-<img src="/images/posts/2025-09-23-ai-dev-tools-zoomcamp-2025-free-course-to-master-coding-assistants-agents-and-automation/image3.png" alt="AI Dev Tools Zoomcamp leaderboard with bonus points - rewarding learning in public activities" title="AI Dev Tools Zoomcamp Leaderboard with Learning in Public Bonus Points" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-leaderboard-bonus-points-optimized.png" alt="AI Dev Tools Zoomcamp leaderboard with bonus points - rewarding learning in public activities" title="AI Dev Tools Zoomcamp Leaderboard with Learning in Public Bonus Points" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption>Course leaderboard highlighting bonus points earned through public learning activities</figcaption>
 </figure>
 
@@ -374,7 +374,7 @@ To earn your free certificate, you need to pass the final project and review oth
 ## What is the DataTalks.Club Community?
 
 <figure>
-<img src="/images/posts/2025-09-23-ai-dev-tools-zoomcamp-2025-free-course-to-master-coding-assistants-agents-and-automation/ai-dev-tools-zoomcamp-slack.png" alt="DataTalks.Club Slack community - active discussions and peer support for AI Dev Tools Zoomcamp students" title="DataTalks.Club Slack Community Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2025-09-23-ai-dev-tools-zoomcamp-2025-free-course-to-master-coding-assistants-agents-and-automation/ai-dev-tools-zoomcamp-slack-optimized.png" alt="DataTalks.Club Slack community - active discussions and peer support for AI Dev Tools Zoomcamp students" title="DataTalks.Club Slack Community Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption>Active discussions and support in the <a href="/slack">DataTalks.Club Slack community</a></figcaption>
 </figure>
 

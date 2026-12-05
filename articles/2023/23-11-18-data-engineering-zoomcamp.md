@@ -93,7 +93,7 @@ Unlike most courses, DE Zoomcamp helps you build your public portfolio, share yo
 Data Engineering Zoomcamp covers infrastructure setup, workflow orchestration, data warehousing, analytics engineering, agentic data platforms, batch processing, and streaming. It ends with a capstone project.
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/data-engineering-zoomcamp-github.png" alt="Data Engineering Zoomcamp GitHub repository - free course materials, homework assignments, and video lectures for learning data engineering" title="Data Engineering Zoomcamp GitHub Repository" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/data-engineering-zoomcamp-github-optimized.png" alt="Data Engineering Zoomcamp GitHub repository - free course materials, homework assignments, and video lectures for learning data engineering" title="Data Engineering Zoomcamp GitHub Repository" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Data Engineering Zoomcamp GitHub repository showing the course materials</p></figcaption>
 </figure>
 
@@ -322,14 +322,14 @@ Below, we list the key features of the course and how they work.
 ### GitHub Repository: The Central Hub of the Course
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/data-engineering-zoomcamp-github-course-materials.png" alt="Data Engineering Zoomcamp course materials on GitHub - complete learning resources for data pipeline development and data engineering certification" title="Data Engineering Course Materials on GitHub" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/data-engineering-zoomcamp-github-course-materials-optimized.png" alt="Data Engineering Zoomcamp course materials on GitHub - complete learning resources for data pipeline development and data engineering certification" title="Data Engineering Course Materials on GitHub" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Data Engineering Zoomcamp GitHub repository showing the course materials</p></figcaption>
 </figure>
 
 All course materials live in the [GitHub repository](https://github.com/DataTalksClub/data-engineering-zoomcamp). The lectures are pre-recorded and available on YouTube, so you can watch at your own pace.
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/youtube-playlist.png" alt="Data Engineering Zoomcamp YouTube playlist - free video lectures on Docker, Terraform, BigQuery, dbt, Spark, Kafka, and data pipeline development" title="Free Data Engineering Video Lectures on YouTube" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/youtube-playlist-optimized.png" alt="Data Engineering Zoomcamp YouTube playlist - free video lectures on Docker, Terraform, BigQuery, dbt, Spark, Kafka, and data pipeline development" title="Free Data Engineering Video Lectures on YouTube" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Data Engineering Zoomcamp YouTube playlist with pre-recorded lectures</p></figcaption>
 </figure>
 
@@ -394,14 +394,14 @@ To earn your certificate, you must complete the course with a live cohort and fu
 When you join a cohort, the dedicated course channel becomes your home base. Here, you'll troubleshoot problems with peers working through the same challenges and share your progress and insights.
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/faq-website.png" alt="Data Engineering Zoomcamp FAQ - frequently asked questions about course registration, homework, certification, and technical troubleshooting" title="Data Engineering Zoomcamp FAQ" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/faq-website-optimized.png" alt="Data Engineering Zoomcamp FAQ - frequently asked questions about course registration, homework, certification, and technical troubleshooting" title="Data Engineering Zoomcamp FAQ" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>DataTalks.Club FAQ repository showing common questions and technical issues</p></figcaption>
 </figure>
 
 Beyond peer support, there are two ways to get help: our [FAQ repository](/faq/data-engineering-zoomcamp.html) covers common questions and technical issues, and the @ZoomcampQABot in Slack provides quick answers when you need them.
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/zoomcamp-qabot.png" alt="Data Engineering Zoomcamp QA Bot on Slack - automated assistant answering course questions about data pipelines, homework, and technical issues" title="Zoomcamp QA Bot - Instant Course Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/zoomcamp-qabot-optimized.png" alt="Data Engineering Zoomcamp QA Bot on Slack - automated assistant answering course questions about data pipelines, homework, and technical issues" title="Zoomcamp QA Bot - Instant Course Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>DataTalks.Club Zoomcamp QABot in Slack providing quick answers when you need them</p></figcaption>
 </figure>
 

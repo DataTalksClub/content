@@ -121,7 +121,7 @@ With this machine learning course, you'll get hands-on experience with the entir
 Machine Learning Zoomcamp is a free machine learning course that teaches you to build and deploy machine learning models in production environments—bridging the gap between training models in notebooks and running them in real-world applications.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-github.png" alt="Machine Learning Zoomcamp GitHub repository - free course materials, homework assignments, and video lectures for learning machine learning" title="Machine Learning Zoomcamp GitHub Repository" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-github-optimized.png" alt="Machine Learning Zoomcamp GitHub repository - free course materials, homework assignments, and video lectures for learning machine learning" title="Machine Learning Zoomcamp GitHub Repository" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Machine Learning Zoomcamp GitHub repository showing the course materials</p></figcaption>
 </figure>
 
@@ -367,14 +367,14 @@ Our lectures make machine learning theory accessible and engaging through real-w
 All course materials live in the [GitHub repository](https://github.com/DataTalksClub/machine-learning-zoomcamp){:target="_blank"}. It serves as a central hub for the course, providing easier navigation through all course materials.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-github.png" alt="Machine Learning Zoomcamp GitHub repository showing course structure with weekly modules, homework assignments, and project guidelines" title="ML Zoomcamp GitHub Repository - Course Materials Hub" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-github-optimized.png" alt="Machine Learning Zoomcamp GitHub repository showing course structure with weekly modules, homework assignments, and project guidelines" title="ML Zoomcamp GitHub Repository - Course Materials Hub" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Machine Learning Zoomcamp GitHub repository: your central hub for all course materials</p></figcaption>
 </figure>
 
 The lectures are pre-recorded and available on YouTube in our official [Machine Learning Zoomcamp YouTube Playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR){:target="_blank"}, so you can watch at your own pace.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-youtube.png" alt="Machine Learning Zoomcamp YouTube playlist featuring video lectures on regression, classification, neural networks, and deployment" title="ML Zoomcamp YouTube Playlist - Free Video Lectures" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-youtube-optimized.png" alt="Machine Learning Zoomcamp YouTube playlist featuring video lectures on regression, classification, neural networks, and deployment" title="ML Zoomcamp YouTube Playlist - Free Video Lectures" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Machine Learning Zoomcamp YouTube playlist with all course lectures</p></figcaption>
 </figure>
 
@@ -384,7 +384,7 @@ The lectures are pre-recorded and available on YouTube in our official [Machine 
 To strengthen your understanding of the course material, we provide homework assignments for each module.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-schedule.png" alt="ML Zoomcamp 2026 schedule - weekly course timeline with homework submission deadlines for 4-month machine learning certification program" title="ML Zoomcamp Course Schedule 2025" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-schedule-optimized.png" alt="ML Zoomcamp 2026 schedule - weekly course timeline with homework submission deadlines for 4-month machine learning certification program" title="ML Zoomcamp Course Schedule 2025" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>ML Zoomcamp schedule showing the course schedule and submission deadlines</p></figcaption>
 </figure>
 
@@ -393,7 +393,7 @@ While these assignments don't contribute to your certification, they serve as va
 Your performance is recorded on an optional anonymous leaderboard, fostering healthy competition among participants and encouraging you to strive for excellence.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-homework-leaderboard.png" alt="ML Zoomcamp homework leaderboard - anonymous student rankings and scores showing course progress and achievements" title="Course Homework Leaderboard" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-homework-leaderboard-optimized.png" alt="ML Zoomcamp homework leaderboard - anonymous student rankings and scores showing course progress and achievements" title="Course Homework Leaderboard" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Course leaderboard displaying student progress and achievements anonymously</p></figcaption>
 </figure>
 
@@ -411,7 +411,7 @@ A unique feature is our "learning in public" approach, inspired by [Shawn @swyx 
 Throughout the course, we actively encourage and incentivize learning in public. By sharing your progress, insights, and projects online, you earn additional points for your homework and projects.
 
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-leaderboard-bonus-points.png" alt="ML Zoomcamp 
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-leaderboard-bonus-points-optimized.png" alt="ML Zoomcamp 
 leaderboard showing bonus points for learning in public" title="ML Zoomcamp leaderboard: bonus points for learning in public" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" width="auto" height="auto" />
 <figcaption>Course leaderboard highlighting bonus points earned through public learning 
 activities</figcaption>
@@ -423,7 +423,7 @@ Many of our graduates have shared that their social media presence has helped th
 
 ### How to Get a Certificate
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-certificate.jpg" alt="Machine Learning Zoomcamp certificate of completion awarded after successfully completing projects and peer reviews" title="ML Zoomcamp Certificate of Completion" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-certificate-optimized.jpg" alt="Machine Learning Zoomcamp certificate of completion awarded after successfully completing projects and peer reviews" title="ML Zoomcamp Certificate of Completion" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Machine Learning Zoomcamp certificate awarded upon successful completion</p></figcaption>
 </figure>
 
@@ -440,14 +440,14 @@ To receive a certificate, you'll need to complete and submit 2 projects:
 
 When you join a cohort, the dedicated course channel becomes your home base. Here, you'll troubleshoot problems with peers working through the same challenges and share your progress and insights.
 <figure>
-<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-slack-community-discussion.png" alt="DataTalks.Club Slack community discussion about ML Zoomcamp" title="DataTalks.Club Slack community: ML Zoomcamp discussions" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" width="auto" height="auto" />
+<img src="/images/posts/2023-08-17-machine-learning-zoomcamp/ml-zoomcamp-slack-community-discussion-optimized.png" alt="DataTalks.Club Slack community discussion about ML Zoomcamp" title="DataTalks.Club Slack community: ML Zoomcamp discussions" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" width="auto" height="auto" />
 <figcaption>Active discussions and support in the ML Zoomcamp Slack community channel</figcaption>
 </figure>
 
 Beyond peer support, there are two ways to get help: our [FAQ repository](/faq/machine-learning-zoomcamp.html) covers common questions and technical issues, and the @ZoomcampQABot in Slack provides quick answers when you need them.
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/zoomcamp-qabot.png" alt="Machine Learning Zoomcamp QA Bot on Slack - automated assistant answering course questions about data pipelines, homework, and technical issues" title="Zoomcamp QA Bot - Instant Course Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/zoomcamp-qabot-optimized.png" alt="Machine Learning Zoomcamp QA Bot on Slack - automated assistant answering course questions about data pipelines, homework, and technical issues" title="Zoomcamp QA Bot - Instant Course Support" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>Machine Learning Zoomcamp QABot in Slack providing quick answers when you need them</p></figcaption>
 </figure>
 
