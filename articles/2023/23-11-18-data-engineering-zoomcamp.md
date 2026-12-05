@@ -18,7 +18,7 @@ related_posts:
 - ai-dev-tools-zoomcamp.html
 layout: post
 datepublished: '2023-11-18'
-date: 2026-11-26
+date: 2026-12-05
 faq:
 - question: Is the Data Engineering Zoomcamp a free data engineering course?
   answer: Yes. The Data Engineering Zoomcamp is a free, project-based data engineering course that covers pipelines, data warehouses, batch and streaming, and orchestration—without any tuition fees.
@@ -29,9 +29,9 @@ faq:
 - question: How does the Data Engineering Zoomcamp certificate work?
   answer: To earn a [certificate](#how-to-get-a-certificate), you need to complete one [capstone project](#capstone-project) by building an end-to-end data pipeline. After submitting your project, you must also review at least 3 other students' projects by the deadline and provide constructive feedback.
 - question: When does the next cohort of the DE Zoomcamp start?
-  answer: 'The 2026 cohort has ended and no live cohort is currently open. You can start the [self-paced materials on GitHub](https://github.com/DataTalksClub/data-engineering-zoomcamp) anytime, or register at [https://courses.datatalks.club/register/de-zoomcamp/](https://courses.datatalks.club/register/de-zoomcamp/) to get notified when the next cohort is announced.'
+  answer: 'The 2027 cohort starts on Monday, January 18. See the [2027 course calendar](https://courses.datatalks.club/de-zoomcamp-2027/) for homework and project deadlines.'
 - question: Can I join a live cohort of the Data Engineering Zoomcamp right now?
-  answer: 'No, the 2026 cohort has ended and the next live cohort has not been announced yet. You can start self-paced anytime using the [GitHub repository](https://github.com/DataTalksClub/data-engineering-zoomcamp), or [register here](https://courses.datatalks.club/register/de-zoomcamp/) to get notified when the next cohort opens.'
+  answer: 'Yes. [Registration is open for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/), which starts on January 18. The [free course materials on GitHub](https://github.com/DataTalksClub/data-engineering-zoomcamp) are available anytime.'
 - question: Who runs the Data Engineering Zoomcamp?
   answer: 'DE Zoomcamp is run by [DataTalks.Club](/), a global online community of data professionals and learners. While the initial idea and most of the content were created by [Alexey Grigorev](/people/alexeygrigorev.html), members of the DataTalks.Club community contribute as instructors and maintainers.
 
@@ -64,11 +64,6 @@ Breaking into data engineering takes real, hands-on experience with production t
 
 The Data Engineering Zoomcamp is a free alternative to a data engineering bootcamp. Unlike many [free data engineering courses](/blog/free-data-engineering-courses.html), it has you build real pipelines with SQL, Docker, Terraform, BigQuery, dbt, Spark and Kafka. You finish with a portfolio project, and live-cohort learners can earn a certificate.
 
-<figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png" alt="Free Data Engineering Zoomcamp 2026 course curriculum - 9-week program covering Docker, Terraform, BigQuery, dbt, Spark, and Kafka for building production data pipelines" title="Data Engineering Zoomcamp Course Curriculum Overview" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption><p>Complete Data Engineering Zoomcamp curriculum: from infrastructure setup to stream processing</p></figcaption>
-</figure>
-
 It's ideal for beginners and career switchers preparing for junior data engineer roles, as well as experienced professionals who want to refresh their knowledge, expand their network, or test themselves as a mentor for less experienced professionals.
 
 Unlike most courses, DE Zoomcamp helps you build your public portfolio, share your work confidently, and connect with a [global community](/slack.html) for feedback, mentorship, and career opportunities.
@@ -76,10 +71,10 @@ Unlike most courses, DE Zoomcamp helps you build your public portfolio, share yo
 > **Course at a glance:**
 > - **Outcome:** Build production-grade data pipelines with industry-standard tools, starting from data engineering fundamentals.
 > - **Prerequisites:** You can write Python and SQL, use the command line, and have some Docker familiarity. No prior data engineering experience is required.
-> - **Format and availability:** All materials are free and open for [self-paced study on GitHub](https://github.com/DataTalksClub/data-engineering-zoomcamp) anytime. The 2026 live cohort has ended, and no live cohort is currently open.
+> - **Format and availability:** All materials are free and open for [self-paced study on GitHub](https://github.com/DataTalksClub/data-engineering-zoomcamp) anytime. The 2027 live cohort starts on Monday, January 18. Registration is open.
 > - **Certificate:** Available only during an active live cohort after you submit a passing capstone project and complete 3 peer reviews by the deadline. Self-paced study doesn't include a certificate.
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
+[Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
 
 ## Table of Contents
 - [What is the Data Engineering Zoomcamp?](#what-is-the-data-engineering-zoomcamp)
@@ -95,7 +90,7 @@ Unlike most courses, DE Zoomcamp helps you build your public portfolio, share yo
 
 ## What is the Data Engineering Zoomcamp?
 
-Data Engineering Zoomcamp is a 9-week program that follows a clear progression: infrastructure setup, workflow orchestration, data warehousing, analytics engineering, batch processing, streaming, and a final capstone project.
+Data Engineering Zoomcamp covers infrastructure setup, workflow orchestration, data warehousing, analytics engineering, agentic data platforms, batch processing, and streaming. It ends with a capstone project.
 
 <figure>
 <img src="/images/posts/2023-11-18-data-engineering-zoomcamp/data-engineering-zoomcamp-github.png" alt="Data Engineering Zoomcamp GitHub repository - free course materials, homework assignments, and video lectures for learning data engineering" title="Data Engineering Zoomcamp GitHub Repository" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -104,7 +99,7 @@ Data Engineering Zoomcamp is a 9-week program that follows a clear progression: 
 
 What makes it different is the community. You'll join an active Slack workspace where thousands of learners troubleshoot together, share progress, and connect for jobs and collaborations. The course encourages learning in public: sharing your work earns bonus points and builds your online presence.
 
-The final three weeks focus on your capstone that gets peer-reviewed, and you graduate with a polished GitHub portfolio that proves you can ship real data systems.
+For the capstone, you'll build an end-to-end data pipeline and review other learners' projects.
 
 ## Zoomcamp vs. Bootcamp: What's the Difference?
 
@@ -130,7 +125,7 @@ Below, we list the key features of the Data Engineering Zoomcamp and how they co
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Format</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">9-week cohort with fixed schedule</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Live cohort with a fixed schedule</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Learn anytime at your own pace</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Fixed schedule, instructor-led</td>
 </tr>
@@ -257,8 +252,8 @@ The course follows a logical progression from infrastructure setup to advanced d
 <td style="padding: 12px; border: 1px solid #dee2e6;">dbt, BI tools</td>
 </tr>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;">5. Data Platforms</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Building end-to-end data pipelines with Bruin<br>• Data ingestion, transformation, and quality<br>• Deployment to cloud (BigQuery)</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">5. Agentic Data Platforms</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">• Building end-to-end data pipelines with Bruin<br>• Data ingestion, transformation, and quality<br>• Using AI agents to work with data pipelines<br>• Deploying pipelines to the cloud</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Bruin, BigQuery</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
@@ -281,7 +276,9 @@ The course follows a logical progression from infrastructure setup to advanced d
 
 ### Capstone Project
 
-The final three weeks are dedicated to applying your knowledge in a real-world project that showcases everything you've learned throughout the course.
+The first project submission deadline is March 22, 2027. The second is April 5. Check the [2027 course calendar](https://courses.datatalks.club/de-zoomcamp-2027/) for homework and peer-review deadlines.
+
+For the capstone, you'll apply what you've learned by building an end-to-end data pipeline.
 
 <figure>
 <img src="/images/posts/2023-11-18-data-engineering-zoomcamp/project.png" alt="Data Engineering Zoomcamp capstone project - end-to-end data pipeline from ingestion to visualization" title="Data Engineering Zoomcamp Capstone Project" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -324,10 +321,10 @@ Your project will be peer-reviewed by fellow participants and you'll peer-review
 </tbody>
 </table>
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
+[Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
 
 ## How the Data Engineering Zoomcamp Works
-The course runs for 9 weeks in cohort format, providing structure and community support throughout your learning journey.
+The live cohort follows a [published schedule](https://courses.datatalks.club/de-zoomcamp-2027/) with seven modules and a capstone project.
 
 While you can access all course materials at your own pace without joining a cohort, participating in the structured program offers significant advantages: graded homework assignments, project submission and evaluation, peer interaction, and the opportunity to earn a certificate.
 
@@ -351,11 +348,6 @@ All course materials live in the [GitHub repository](https://github.com/DataTalk
 ### Homework Assignments
 
 To reinforce your learning, we release homework assignments for each week of the course. You can submit a homework assignment at the end of each week. 
-
-<figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/de-zoocamp-schedule.png" alt="Data Engineering Zoomcamp 2026 schedule - weekly course timeline with homework submission deadlines for 9-week data engineering certification program" title="Data Engineering Zoomcamp Course Schedule 2026" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption><p>Data Engineering Zoomcamp schedule showing the course schedule and submission deadlines</p></figcaption>
-</figure>
 
 It doesn't count toward your certificate, but it helps you practice and appears on an optional anonymous leaderboard.
 
@@ -442,7 +434,7 @@ You can also join the [DataTalks.Club Slack community](/slack) to get help and s
 
 ### Join a Live Cohort
 
-> **Live cohort status:** The 2026 cohort has ended and no live cohort is currently open. [Register on the course platform](https://courses.datatalks.club/register/de-zoomcamp/) to get notified when the next cohort is announced.
+> **Live cohort status:** The 2027 cohort starts on Monday, January 18. [Register on the course platform](https://courses.datatalks.club/register/de-zoomcamp/) to join.
 
 When you join a live cohort, you'll work through the same materials as self-paced learners, but with the added structure of a published schedule and the energy of hundreds of peers progressing alongside you.
 
@@ -456,15 +448,13 @@ Even if you join after the official start date, you can still follow along — b
 
 **Ready to join DE Zoomcamp?** Here's how it works:
 
-1. [Register for cohort notifications](https://courses.datatalks.club/register/de-zoomcamp/) so we email you when the next cohort is announced
+1. [Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/)
 2. Join the [DataTalks.Club Slack community](/slack) and the `#course-data-engineering` channel for updates, questions, and peer support
 3. (Optional) Get a head start by exploring the [GitHub repository](https://github.com/DataTalksClub/data-engineering-zoomcamp) and watching lectures before the cohort officially begins
 4. When the cohort starts, you'll receive an email with the full schedule and submission deadlines
 5. Follow the weekly rhythm: watch lectures, complete exercises, submit homework
-6. During the final three weeks, build and submit your capstone project, then peer-review three other projects
+6. Build and submit your capstone project, then review three other projects
 7. Receive your certificate once your project passes peer review
-
-The entire journey takes 9 weeks from start to certificate, and you'll be part of a global cohort tackling the same challenges at the same time.
 
 ### Comparison
 
@@ -480,7 +470,7 @@ We summarized the key differences between the two joining options in this table:
 | **Certificate** | Not available | Available after completing project and peer reviews |
 | **Structure** | Flexible, no deadlines | Weekly rhythm with deadlines and peer accountability |
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
+[Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
 
 ## Testimonials
 
@@ -512,7 +502,7 @@ For more details about how our courses work, check the [Zoomcamp logistics guide
 
 {% include faq-accordion.html faqs=site.data.faqs.data-engineering-zoomcamp %}
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
+[Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
 
 {% include related-posts.html manual_posts=page.related_posts max_posts=5 %}
 
