@@ -232,43 +232,43 @@ The course follows a logical progression from infrastructure setup to advanced d
 </thead>
 <tbody>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;">1. Infrastructure & Prerequisites</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Set up your development environment with Docker and PostgreSQL<br>• Learn cloud basics with GCP<br>• Master infrastructure-as-code using Terraform</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 1: Infrastructure & Prerequisites</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Set up your development environment with Docker and PostgreSQL</li><li>Learn cloud basics with GCP</li><li>Master infrastructure-as-code using Terraform</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Docker, PostgreSQL, GCP, Terraform</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6;">2. Workflow Orchestration</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Master data pipeline orchestration with Kestra<br>• Implement and manage Data Lakes using Google Cloud Storage<br>• Build automated, reproducible workflows</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Kestra, Google Cloud Storage</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 2: Workflow Orchestration</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Master data pipeline orchestration</li><li>Implement and manage Data Lakes using Google Cloud Storage</li><li>Build automated, reproducible workflows</li></ul></td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Workflow orchestration, Google Cloud Storage</td>
 </tr>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;">3. Data Warehouse</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Deep dive into BigQuery for enterprise data warehousing<br>• Learn optimization techniques like partitioning and clustering<br>• Implement best practices for data storage and retrieval</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 3: Data Warehouse</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Deep dive into BigQuery for enterprise data warehousing</li><li>Learn optimization techniques like partitioning and clustering</li><li>Implement best practices for data storage and retrieval</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">BigQuery</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6;">4. Analytics Engineering</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Transform raw data into analytics-ready models using dbt<br>• Develop testing and documentation strategies<br>• Create impactful visualizations with modern BI tools</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 4: Analytics Engineering</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Transform raw data into analytics-ready models using dbt</li><li>Develop testing and documentation strategies</li><li>Create impactful visualizations with modern BI tools</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">dbt, BI tools</td>
 </tr>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;">5. Agentic Data Platforms</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Building end-to-end data pipelines with Bruin<br>• Data ingestion, transformation, and quality<br>• Using AI agents to work with data pipelines<br>• Deploying pipelines to the cloud</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 5: Agentic Data Platforms</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Building end-to-end data pipelines with Bruin</li><li>Data ingestion, transformation, and quality</li><li>Using AI agents to work with data pipelines</li><li>Deploying pipelines to the cloud</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Bruin, BigQuery</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6;">6. Batch Processing</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Introduction to Apache Spark<br>• DataFrames and SQL<br>• Internals of GroupBy and Joins</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 6: Batch Processing</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Introduction to Apache Spark</li><li>DataFrames and SQL</li><li>Internals of GroupBy and Joins</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Apache Spark, Spark SQL</td>
 </tr>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;">7. Streaming</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Introduction to Kafka<br>• Kafka Streams and KSQL<br>• Schema management with Avro</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Module 7: Streaming</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Introduction to Kafka</li><li>Kafka Streams and KSQL</li><li>Schema management with Avro</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Kafka, Kafka Streams, KSQL, Avro</td>
 </tr>
 <tr>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Final Project</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">• Build an end-to-end data pipeline from ingestion to visualization<br>• Apply all learned concepts in a real-world project<br>• Create a portfolio-ready project with documentation</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><ul><li>Build an end-to-end data pipeline from ingestion to visualization</li><li>Apply all learned concepts in a real-world project</li><li>Create a portfolio-ready project with documentation</li></ul></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Cloud platforms (GCP/AWS/Azure), Terraform, Spark, Kafka, dbt, BigQuery</td>
 </tr>
 </tbody>
@@ -289,37 +289,26 @@ You'll build an end-to-end data pipeline using a dataset of your choice, impleme
 
 Your project will be peer-reviewed by fellow participants and you'll peer-review at least three other projects.
 
-<table style="width: 100%; border-collapse: collapse;">
-<thead>
-<tr style="background-color: #f8f9fa;">
-<th style="width: 33%; padding: 12px; text-align: left; border: 1px solid #dee2e6;">Project Requirements</th>
-<th style="width: 33%; padding: 12px; text-align: left; border: 1px solid #dee2e6;">Deliverables</th>
-<th style="width: 34%; padding: 12px; text-align: left; border: 1px solid #dee2e6;">Evaluation Criteria</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 12px; border: 1px solid #dee2e6; vertical-align: top;">
-• Select and process a dataset that interests you<br><br>
-• Build end-to-end data pipelines (batch or streaming)<br><br>
-• Implement both data lake and warehouse solutions<br><br>
-• Create analytical dashboards
-</td>
-<td style="padding: 12px; border: 1px solid #dee2e6; vertical-align: top;">
-• Production-ready data pipeline<br><br>
-• Documented data models<br><br>
-• Interactive dashboard<br><br>
-• Project presentation
-</td>
-<td style="padding: 12px; border: 1px solid #dee2e6; vertical-align: top;">
-• Peer review of at least three other projects<br><br>
-• Technical implementation quality<br><br>
-• Documentation completeness<br><br>
-• Solution architecture design
-</td>
-</tr>
-</tbody>
-</table>
+#### Project Requirements
+
+* Select and process a dataset that interests you
+* Build end-to-end data pipelines (batch or streaming)
+* Implement both data lake and warehouse solutions
+* Create analytical dashboards
+
+#### Deliverables
+
+* Production-ready data pipeline
+* Documented data models
+* Interactive dashboard
+* Project presentation
+
+#### Evaluation Criteria
+
+* Peer review of at least three other projects
+* Technical implementation quality
+* Documentation completeness
+* Solution architecture design
 
 [Register for the 2027 cohort](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
 
