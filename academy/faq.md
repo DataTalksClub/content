@@ -34,6 +34,8 @@ items:
   answer: Yes, both programs spend 2 to 3 weeks on networking, finding projects to solve and building your portfolio. Both also include mock interviews. I describe the approach in [How to Get Hired as an Experienced Developer in an AI Job Market](/academy/guides/getting-hired-with-ai/).
 - question: Can I Join From Outside Germany?
   answer: 'The programs are built for people who live and work in Germany. You can join live online from elsewhere if you can follow the full schedule, Monday to Friday, 09:00 to 16:30 Berlin time. Funding is different: the Bildungsgutschein is only for people in Germany, and Bildungsgutschein funding is coming soon. I don''t know a simple way to get funding from another country. Usually an employer covers the cost.'
+- question: Where Is Your Quality Mission Statement (Unternehmensleitbild)?
+  answer: Our Unternehmensleitbild, the AZAV quality mission statement (Version 1.0, signed 30.11.2026), is published at [Unternehmensleitbild](/academy/leitbild/) in German with an English translation; the German version is binding. It is Annex A to our quality management manual.
 join:
   heading: Join the Waitlist
   text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'

@@ -101,4 +101,6 @@ faq:
     answer: 'Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze. Ob ein Bildungsgutschein in Ihrem Fall bewilligt wird, entscheidet Ihre Beraterin oder Ihr Berater bei der Agentur für Arbeit im persönlichen Gespräch, bevor der Kurs beginnt.'
   - question: 'Was bringe ich zum Beratungsgespräch mit?'
     answer: 'Bringen Sie fünf bis zehn aktuelle, möglichst regionale Stellenanzeigen mit, in denen genau diese Kenntnisse verlangt werden, außerdem Ihren Lebenslauf mit einer kurzen Übersicht Ihrer bisherigen Bewerbungen und eine knappe Begründung, warum dieses Programm für erfahrene Entwickler die Lücke schließt.'
+  - question: 'Wo finde ich das Unternehmensleitbild?'
+    answer: 'Unser Unternehmensleitbild, die AZAV-Qualitätserklärung (Version 1.0, unterzeichnet am 30.11.2026), steht auf [Unternehmensleitbild](/academy/leitbild/) auf Deutsch mit englischer Übersetzung; die deutsche Fassung ist verbindlich. Es ist Anlage A zum QM-Handbuch.'
 ---
