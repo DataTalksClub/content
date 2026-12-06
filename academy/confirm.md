@@ -13,8 +13,6 @@ states:
   confirmed_eyebrow: Confirmed
   missing_title: Invalid Confirmation Link
   missing_message: This confirmation link is missing a token. Please submit the form again to get a new link.
-  unconfigured_title: Confirmation Failed
-  unconfigured_message: Confirmation service is not configured. Please try again later.
   confirmed_title: Email Confirmed
   confirmed_message: Your email is confirmed.
   invalid_title: Invalid Confirmation Link

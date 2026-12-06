@@ -14,7 +14,6 @@ hero:
   headline: Hireable With AI
   lead: Hireable With AI is a series of three free online sessions for developers with 2+ years of experience who were laid off, are in their notice period or are looking for a job. They run on Mondays 23 Nov and 30 Nov at 17:00 and Tuesday 15 Dec 2026 at 16:30 Berlin time, on Zoom, in English. Each one is a 15 to 20 minute talk by Alexey Grigorev, then Q&A.
   button: Choose my sessions
-  under_button: Your email gets you the recordings and materials. Meetup gives you the Zoom link and reminders, so RSVP there for each session you choose.
   speaker_photo: images/academy/alexey.jpg
   speaker_alt: Alexey Grigorev
 sessions:
@@ -43,11 +42,9 @@ sessions:
 
 
     Then I''ll answer your questions.'
-  zoom_url: https://us06web.zoom.us/j/84099607571?pwd=afNorKbnnXre2oWcsOpmrPWWKZEiHj.1
   recap:
     label: Read the recap and answers
     href: /academy/sessions/ai-engineering-vs-agentic-engineering/
-  meetup_url: https://www.meetup.com/berlin-datatalks-club/events/317427871/
 - id: session-2
   number: 2
   date_label: Mon 30 Nov
@@ -73,8 +70,6 @@ sessions:
 
 
     Then I''ll answer your questions.'
-  zoom_url: https://us06web.zoom.us/j/86910927132?pwd=kBoaU0pv5ATHmXH5sEyA1k1VMqPdPJ.1
-  meetup_url: https://www.meetup.com/berlin-datatalks-club/events/317427748/
 - id: session-3
   number: 3
   date_label: Tue 15 Dec
@@ -102,9 +97,6 @@ sessions:
 
 
     Then I''ll answer your questions.'
-  zoom_url: https://us06web.zoom.us/j/89929618442?pwd=xjMMnER39hbJudSCMZ9bUXbCwvwrWI.1
-  meetup_url: https://www.meetup.com/berlin-datatalks-club/events/317427758/
-rsvp_published: false
 audience:
   heading: Who These Sessions Are For
   intro: 'I made these sessions for developers in Berlin who already write code:'
@@ -140,7 +132,7 @@ faq:
   - question: Do I Need to Know Python?
     answer: It helps for 15 December. Any language is fine for the first two.
   - question: What Happens to My Email?
-    answer: I send you the session links, reminders and recordings. If you tick the box in the form, I'll also write about the April 2027 program. You can unsubscribe any time. Details are in the [privacy notice](/academy/privacy/).
+    answer: You register on each session's event page and confirm your address with the link I send. Then you get the Zoom link, the reminders and the recording. You can unsubscribe any time. Details are in the [privacy notice](/academy/privacy/).
 final:
   heading: Choose Your Sessions
   text: Free and online, Mondays 23 November and 30 November at 17:00, Tuesday 15 December at 16:30 Berlin time. Recordings go to everyone who registers.
@@ -149,18 +141,6 @@ form:
   email_placeholder: you@example.com
   email_error: Please enter a valid email address.
   name_label: First name (optional)
-  sessions_label: Which sessions interest you?
-  sessions_error: Pick at least one session.
-  track_label: Which track interests you most?
-  tracks:
-  - value: agentic
-    label: Agentic Engineering
-  - value: ai
-    label: AI Engineering
-  - value: both
-    label: Both
-  - value: not_sure
-    label: Not sure yet
   status_label: What describes you best?
   statuses:
   - value: job_hunting
@@ -169,45 +149,12 @@ form:
     label: Employed, want to upskill
   - value: other
     label: Something else
-  years_label: Years as a developer
-  based_label: Where are you based?
-  based:
-  - value: berlin
-    label: Berlin
-  - value: germany
-    label: Elsewhere in Germany
-  - value: outside
-    label: Outside Germany
-  bildung_label: Interested in Bildungsgutschein funding?
-  bildung:
-  - value: 'yes'
-    label: 'Yes'
-  - value: 'no'
-    label: 'No'
-  - value: dont_know
-    label: I don't know what it is
-  free_text_label: 'Optional: what do you want to learn?'
   optin_label: Also tell me about the April 2027 full-time program
-  micro: I'll email you the session details, a reminder before each session and the recording. Nothing else unless you tick the box above. You can unsubscribe any time.
-  button: Choose my sessions
-  busy: Sending…
-  failed: That did not go through. Please try again, or write to [alexey@datatalks.club](mailto:alexey@datatalks.club).
-  noscript: Registration needs JavaScript. Or write to [alexey@datatalks.club](mailto:alexey@datatalks.club).
   privacy_label: Privacy
-  success:
-    eyebrow: Check your inbox
-    title: You're in. Check your inbox.
-    text: I've sent the details to your email. Please confirm your address with the link in that email. If it isn't there in five minutes, check your spam folder or write to alexey@datatalks.club.
-    rsvp_heading: RSVP on Meetup
-    rsvp_text: The sessions are also Meetup events. RSVP there for the sessions you plan to join.
-    rsvp_button: 'RSVP on Meetup: {date}'
-    calendar_heading: Add to your calendar
-    calendar_all: Add all three sessions
 calendar:
   prodid: -//DataTalks.Club//Hireable with AI//EN
   uid_domain: hireable-with-ai.academy.datatalks.club
   stamp: 20261114T120000Z
-  zoom_label: 'Zoom link:'
   note: Free online session with Alexey Grigorev. Everyone who registers gets the recording.
   alarm_prefix: 'Starting in 15 minutes:'
 schema:
