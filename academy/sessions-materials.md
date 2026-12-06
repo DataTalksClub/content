@@ -4,7 +4,7 @@ path: /academy/sessions/materials/
 title: Get the recording and materials | DataTalks.Club
 description: Leave your email and get the recording and the slides from the Hireable With AI session.
 og_image: images/academy/og/sessions.png
-noindex: true
+sitemap: 4
 heading: Get the Recording and Materials
 text: Leave your email and I'll send you the recording and the slides from the session.
 button: Send me the recording
