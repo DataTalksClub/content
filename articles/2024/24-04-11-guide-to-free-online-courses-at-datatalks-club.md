@@ -53,7 +53,8 @@ We currently have six free courses:
 * **[MLOps Zoomcamp](/blog/mlops-zoomcamp.html)** on MLOps or ML operations that involve monitoring, automation, and operationalizing ML models and systems in production
 * **[LLM Zoomcamp](/blog/llm-zoomcamp.html)** on building AI applications with large language models (LLMs), combining them with RAG and using them to build AI agents
 * **[AI Dev Tools Zoomcamp](/blog/ai-dev-tools-zoomcamp.html)** on using AI tools like AI chatbots, IDE integrations, and AI agents to accelerate the processes that involve working with code
-* **[Stock Market Analytics Zoomcamp](https://pythoninvest.com/course)** on stock market trading, Python programming in Colab, analytics, and data visualisation.
+* **[Stock Market Analytics Zoomcamp](https://datatalks.club/courses/sma-zoomcamp)** on stock market trading, Python programming in Colab, analytics, and data visualisation.
+* **[Production AI Agents for Generative Media](https://datatalks.club/courses/production-ai-agents-generative-media)** on building production AI systems where agents orchestrate image, video, and audio models.
 
 Across all zoomcamps you work with practical tooling like Python, Docker, cloud services, modern frameworks, and deliver portfolio-ready projects.
 
@@ -206,7 +207,7 @@ The learning materials are identical across formats, but the experience differs:
 
 You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and PyTorch, and complete two portfolio-ready projects that demonstrate your ability to build, deploy, and operate production ML systems.
 
-[Join Machine Learning Zoomcamp](https://courses.datatalks.club/register/ml-zoomcamp/){.button-primary}
+[Join Machine Learning Zoomcamp](https://datatalks.club/courses/ml-zoomcamp){.button-primary}
 
 {% include course-structured-data/machine-learning-zoomcamp-structured-data.html %}
 
@@ -273,7 +274,7 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 
 Throughout the 9-week program, you'll master essential tools like Docker for containerization, PostgreSQL and BigQuery for data warehousing, dbt for analytics engineering, Apache Spark for batch processing, and Apache Kafka for stream processing. The course culminates in a capstone project where you build an end-to-end data pipeline that demonstrates your ability to design, implement, and operate scalable data systems used in production environments.
 
-[Join Data Engineering Zoomcamp](https://courses.datatalks.club/register/de-zoomcamp/){.button-primary}
+[Join Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp){.button-primary}
 
 {% include course-structured-data/data-engineering-zoomcamp-structured-data.html %}
 
@@ -340,7 +341,7 @@ Throughout the 9-week program, you'll master essential tools like Docker for con
 
 You'll learn to use MLflow for experiment tracking, build automated training pipelines, deploy models using Flask and AWS services, and set up comprehensive monitoring with Evidently AI. The course emphasizes best practices for testing, CI/CD integration, and maintaining ML systems in production, preparing you to build and manage reliable ML infrastructure.
 
-[Join MLOps Zoomcamp](https://courses.datatalks.club/register/mlops-zoomcamp/){.button-primary}
+[Join MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp){.button-primary}
 
 {% include course-structured-data/mlops-zoomcamp-structured-data.html %}
 
@@ -407,7 +408,7 @@ You'll learn to use MLflow for experiment tracking, build automated training pip
 
 The course covers managed LLM APIs (OpenAI), teaches you both text and vector search, and shows you how to build production-ready RAG applications. You'll also learn modern agent patterns, evaluation techniques, monitoring with Grafana, and how to integrate LLMs with external tools and APIs for real-world applications.
 
-[Join LLM Zoomcamp](https://courses.datatalks.club/register/llm-zoomcamp/){.button-primary}
+[Join LLM Zoomcamp](https://datatalks.club/courses/llm-zoomcamp){.button-primary}
 
 {% include course-structured-data/llm-zoomcamp-structured-data.html %}
 
@@ -473,7 +474,7 @@ The course covers managed LLM APIs (OpenAI), teaches you both text and vector se
 
 The course teaches spec-driven development and context engineering with coding agents and agentic IDEs, walks through an end-to-end build with React/TypeScript, an OpenAPI contract, a FastAPI or Django backend, tests, Docker, and CI/CD, covers the Model Context Protocol along with skills, hooks, subagents, and plugins, and finishes with open-source AI tools for security, audit, and DevOps such as PR-Agent, Semgrep MCP, Snyk Agent Scan, and K8sGPT.
 
-[Join AI Dev Tools Zoomcamp](https://courses.datatalks.club/register/ai-dev-tools/){.button-primary}
+[Join AI Dev Tools Zoomcamp](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register){.button-primary}
 
 {% include course-structured-data/ai-dev-tools-zoomcamp-structured-data.html %}
 
@@ -539,7 +540,7 @@ The course teaches spec-driven development and context engineering with coding a
 
 You'll learn to work with financial APIs, analyze market data using Pandas and NumPy, develop and backtest trading strategies, and build predictive models for stock market movements. You'll also build a semi-automatic trading system that systematically generates predictions and executes trades, giving you hands-on experience with financial data analysis, risk management, and algorithmic trading concepts.
 
-[Join Analytics in Stock Markets Zoomcamp](https://pythoninvest.com/course){.button-primary}
+[Join Analytics in Stock Markets Zoomcamp](https://datatalks.club/courses/sma-zoomcamp){.button-primary}
 
 [↑ Back to the courses table](#datatalksclub-free-online-courses)
 

@@ -27,7 +27,7 @@ faq:
 - question: How up to date is the ML Zoomcamp course content?
   answer: 'The course is kept current with the tools used in industry today: 1) the deployment module uses FastAPI (replacing Flask) with modern deployment tools, 2) neural networks are taught with PyTorch (theory videos in Keras are retained, with additional PyTorch implementation videos), and 3) deep learning deployment uses ONNX Runtime on AWS Lambda (replacing TensorFlow Lite).'
 - question: How do I get started with ML Zoomcamp?
-  answer: 'You can choose between two learning paths: self-paced learning, where you can start immediately with pre-recorded materials freely available on [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) and learn at your own pace with [Slack community](/slack) support, or [joining our live cohort](https://courses.datatalks.club/register/ml-zoomcamp/) starting on September 14, 2026, to learn alongside peers with structured deadlines, submit homework for automatic scoring, complete 2 peer-reviewed projects (either midterm + capstone OR two capstones), and earn a certificate. Certificates are only available for cohort participants. [Learn more about getting started](#how-to-get-started-with-the-machine-learning-zoomcamp).'
+  answer: 'You can choose between two learning paths: self-paced learning, where you can start immediately with pre-recorded materials freely available on [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp) and learn at your own pace with [Slack community](/slack) support, or [joining our live cohort](https://datatalks.club/courses/ml-zoomcamp) starting on September 14, 2026, to learn alongside peers with structured deadlines, submit homework for automatic scoring, complete 2 peer-reviewed projects (either midterm + capstone OR two capstones), and earn a certificate. Certificates are only available for cohort participants. [Learn more about getting started](#how-to-get-started-with-the-machine-learning-zoomcamp).'
 - question: What's included in the live cohort?
   answer: The live cohort includes a structured learning path with deadlines, automatically scored homework assignments, peer interaction and community support through [Slack](/slack), the opportunity to earn a certificate through submitting 2 projects (either midterm + capstone OR two capstones) and peer review, and access to all pre-recorded course materials on [YouTube](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR). [See how it works](#how-the-machine-learning-zoomcamp-works).
 - question: How do I get certified?
@@ -49,7 +49,7 @@ faq:
 - question: What's the difference between self-paced and cohort learning?
   answer: 'While all course materials are freely available for self-paced learning on [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp), joining a cohort offers additional benefits: a structured timeline with regular deadlines, the ability to submit homework for automatic scoring and appear on the leaderboard, submit 2 projects (either midterm + capstone OR two capstones) for peer evaluation, active peer learning and discussion in [Slack](/slack), the opportunity to earn a certificate, and a shared learning experience with others facing similar challenges. Self-paced learners can access all materials and the Slack community but cannot submit homework, participate in project evaluations, or earn certificates. Many students find the cohort structure helps them stay motivated and complete the course successfully. [See the comparison](#how-to-get-started-with-the-machine-learning-zoomcamp).'
 - question: What support is available for self-paced learners?
-  answer: All course materials on [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp), videos on [YouTube](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR), and recordings remain available after the cohort ends, and you can learn at your own pace. You'll have access to the [Slack community](/slack) for support. However, self-paced learning does not include homework submissions, project evaluations, or the ability to earn a certificate. To receive a certificate, you need to [join an active cohort](https://courses.datatalks.club/register/ml-zoomcamp/).
+  answer: All course materials on [GitHub](https://github.com/DataTalksClub/machine-learning-zoomcamp), videos on [YouTube](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR), and recordings remain available after the cohort ends, and you can learn at your own pace. You'll have access to the [Slack community](/slack) for support. However, self-paced learning does not include homework submissions, project evaluations, or the ability to earn a certificate. To receive a certificate, you need to [join an active cohort](https://datatalks.club/courses/ml-zoomcamp).
 - question: Are there office hours or live sessions?
   answer: 'There are no office hours—all lectures are pre-recorded and available in the [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIhxl5Ji8t4O6lPAOpHaCLR), so you can watch them whenever it suits you.
 
@@ -103,7 +103,7 @@ ML Zoomcamp solves this by teaching you complete machine learning engineering, c
 
 With this machine learning course, you'll get hands-on experience with the entire ML workflow and two portfolio-ready projects showing you can build, deploy, and maintain production machine learning systems.
 
-> **TL;DR:** Machine Learning Zoomcamp is a free 4-month course teaching machine learning engineering. You'll learn Python ML basics through to production deployment, build real projects, and join a supportive community. The next cohort starts on September 14, 2026. [Join the course here](https://courses.datatalks.club/register/ml-zoomcamp/).
+> **TL;DR:** Machine Learning Zoomcamp is a free 4-month course teaching machine learning engineering. You'll learn Python ML basics through to production deployment, build real projects, and join a supportive community. The next cohort starts on September 14, 2026. [Join the course here](https://datatalks.club/courses/ml-zoomcamp).
 
 ## Table of Contents
 - [What is Machine Learning Zoomcamp?](#what-is-machine-learning-zoomcamp)
@@ -460,13 +460,13 @@ All course materials are freely available in the [Machine Learning Zoomcamp GitH
 
 ### Learn at Your Own Pace
 
-The self-paced mode lets you start anytime and learn at your own pace. You'll get full access to all course materials and can join the [DataTalks.Club Slack community](/slack) for support on the `#course-ml-zoomcamp` channel. Homework assignments and solutions are available on the [course platform](https://courses.datatalks.club), and you can build projects for your portfolio.
+The self-paced mode lets you start anytime and learn at your own pace. You'll get full access to all course materials and can join the [DataTalks.Club Slack community](/slack) for support on the `#course-ml-zoomcamp` channel. Homework assignments and solutions are available on the [course platform](https://datatalks.club/courses/ml-zoomcamp), and you can build projects for your portfolio.
 
 > Remember, self-paced learning does not include homework submissions, project evaluations, or the ability to earn a certificate. To receive certification, you need to join an active cohort.
 
 ### Join a Live Cohort
 
-> **2026 Cohort:** Starts September 14, 2026. [Register here](https://courses.datatalks.club/register/ml-zoomcamp/){:target="_blank"}
+> **2026 Cohort:** Starts September 14, 2026. [Register here](https://datatalks.club/courses/ml-zoomcamp){:target="_blank"}
 
 The live cohort runs once per year from September through December. When you join a live cohort, you'll work through the same materials as self-paced learners, but with the added structure of a published schedule and the energy of hundreds of peers progressing alongside you.
 
@@ -474,13 +474,13 @@ Each module typically spans one week. You'll watch the lectures, complete hands-
 
 After completing all modules, the project phase begins. You'll build your own end-to-end machine learning project, submit it through our form, and peer-review at least three other students' projects while yours gets reviewed by your peers. This reciprocal process gives you valuable feedback on your work and exposes you to different approaches and solutions you might not have considered.
 
-Even if you join after the official start date, you can still follow along—though some homework forms may already be closed. All active deadlines are listed on the [course platform](https://courses.datatalks.club).
+Even if you join after the official start date, you can still follow along—though some homework forms may already be closed. All active deadlines are listed on the [course platform](https://datatalks.club/courses/ml-zoomcamp).
 
 > To earn a certificate, you'll need enough time to complete 2 projects (either a midterm project and a capstone project, OR two capstone projects) and the required peer reviews. Details are in the [How to Get a Certificate section](#how-to-get-a-certificate).
 
 **Ready to join ML Zoomcamp?** Here's how it works:
 
-1. [Register for the course](https://courses.datatalks.club/register/ml-zoomcamp/){:target="_blank"}, you'll be automatically accepted into the next cohort
+1. [Register for the course](https://datatalks.club/courses/ml-zoomcamp){:target="_blank"}, you'll be automatically accepted into the next cohort
 2. Join the [DataTalks.Club Slack community](/slack) and the `#course-ml-zoomcamp` channel for updates, questions, and peer support
 3. (Optional) Get a head start by exploring the [GitHub repository](https://github.com/DataTalksClub/machine-learning-zoomcamp){:target="_blank"} and watching lectures before the cohort officially begins
 4. When the cohort starts, you'll receive an email with the full schedule and submission deadlines
@@ -490,7 +490,7 @@ Even if you join after the official start date, you can still follow along—tho
 
 The entire journey takes 4 months from start to certificate, and you'll be part of a global cohort tackling the same challenges at the same time.
 
-[Register for ML Zoomcamp](https://courses.datatalks.club/register/ml-zoomcamp/){.button-primary}
+[Register for ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp){.button-primary}
 
 ## Testimonials
 
@@ -524,7 +524,7 @@ For more details about how our courses work, check the [Zoomcamp logistics guide
 
 {% include faq-accordion.html faqs=site.data.faqs.machine-learning-zoomcamp %}
 
-[Register for ML Zoomcamp](https://courses.datatalks.club/register/ml-zoomcamp/){.button-primary}
+[Register for ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp){.button-primary}
 
 {% include related-posts.html manual_posts=page.related_posts max_posts=5 %}
 

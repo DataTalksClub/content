@@ -80,7 +80,7 @@ Free courses provide access to educational content without upfront payment, thou
 </thead>
 <tbody>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#ml-zoomcamp">ML Zoomcamp</a></td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#ml-zoomcamp">[ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DataTalks.Club</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Beginner-Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">4 months</td>

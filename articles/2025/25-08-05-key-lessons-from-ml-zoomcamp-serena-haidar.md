@@ -23,7 +23,7 @@ In our previous article, we profiled [ML Zoomcamp](/blog/machine-learning-zoomca
 
 ## Key Lessons Learned
 
-### Could you tell us a bit about your background and the moment you decided to join ML Zoomcamp?
+### Could you tell us a bit about your background and the moment you decided to join [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)?
 
 **Serena**: Sure! I study computer and communications engineering (CCE) at college. While much of my coursework focuses on electronics, communications systems, and network protocols, I have always been moer drawn to math and programming. When I discovered the field of machine learning, I instantly knew it was the area I wanted to pursue.
 

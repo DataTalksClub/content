@@ -49,7 +49,7 @@ faq:
 - question: What makes AI Dev Tools Zoomcamp different from other AI courses?
   answer: 'Most AI courses teach you how to prompt a tool. This one teaches a repeatable engineering workflow around the tools: give them the right context, use them for the right job, review what they produce, test the result, and ship with guardrails. You write specifications, groom a backlog, build and deploy a real full-stack application, extend your agent with MCP and reusable capabilities, and audit the result with open-source security and DevOps tooling. By the end you have a deployed project, not just a set of prompts.'
 - question: When does the next cohort of the AI Dev Tools Zoomcamp start?
-  answer: 'The 2026 cohort started on August 31, 2026, and all its materials are in the [course repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp). Registration for the 2027 cohort is open: [https://courses.datatalks.club/register/ai-dev-tools/](https://courses.datatalks.club/register/ai-dev-tools/).'
+  answer: 'The 2026 cohort started on August 31, 2026, and all its materials are in the [course repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp). Registration for the 2027 cohort is open: [https://datatalks.club/courses/ai-dev-tools-zoomcamp#register](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register).'
 - question: Who runs the AI Dev Tools Zoomcamp?
   answer: 'The AI Dev Tools Zoomcamp is run by [DataTalks.Club](/), a global online community of data professionals and learners. The instructors are [Alexey Grigorev](/people/alexeygrigorev.html), Bhavani Ravi, and Moein Foroughi, and members of the DataTalks.Club community contribute as maintainers.
 
@@ -89,7 +89,7 @@ One workflow runs through the whole course. Give AI tools the right context, use
 
 By the end, you'll have a deployed application, an agent extension pack around it, a security and DevOps package, and a certificate that shows how you work with modern AI dev tools.
 
-[Register for the 2027 cohort](https://courses.datatalks.club/register/ai-dev-tools/){.button-primary}
+[Register for the 2027 cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register){.button-primary}
 
 ## Table of Contents
 
@@ -434,7 +434,7 @@ All materials are freely available in the [AI Dev Tools Zoomcamp GitHub reposito
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Registration</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="https://courses.datatalks.club/register/ai-dev-tools/" target="_blank">Sign up here</a></td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="https://datatalks.club/courses/ai-dev-tools-zoomcamp#register" target="_blank">Sign up here</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Start from the repository</td>
 </tr>
 </tbody>
@@ -442,7 +442,7 @@ All materials are freely available in the [AI Dev Tools Zoomcamp GitHub reposito
 
 > "Live cohort" doesn't mean mandatory live classes. Lectures are pre-recorded. A live cohort means shared deadlines, scored homework, leaderboard participation, peer review, community momentum, and certificate eligibility.
 
-> Even if you join after the official start date, you can still follow along. Note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/).
+> Even if you join after the official start date, you can still follow along. Note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp).
 
 ## Frequently Asked Questions
 
@@ -450,7 +450,7 @@ For more details about how our courses work, check the [Zoomcamp logistics guide
 
 {% include faq-accordion.html faqs=site.data.faqs.ai-dev-tools-zoomcamp %}
 
-[Register for AI Dev Tools Zoomcamp 2027](https://courses.datatalks.club/register/ai-dev-tools/){.button-primary}
+[Register for AI Dev Tools Zoomcamp 2027](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register){.button-primary}
 
 {% include related-posts.html manual_posts=page.related_posts max_posts=5 %}
 

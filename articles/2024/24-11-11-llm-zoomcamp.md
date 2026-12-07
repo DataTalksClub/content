@@ -42,7 +42,7 @@ faq:
 - question: How does the LLM Zoomcamp certificate work?
   answer: To earn a [certificate](#can-i-get-a-certificate), you need to complete one [capstone project](#course-projects-for-your-portfolio) that demonstrates your mastery of building an end-to-end RAG application. After submitting your project, you must also review at least 3 other students' projects by the deadline and provide constructive feedback.
 - question: When does the next cohort of the LLM Zoomcamp start?
-  answer: 'The 2026 cohort has ended and no live cohort is currently open. You can start the [self-paced materials on GitHub](https://github.com/DataTalksClub/llm-zoomcamp) anytime, or register at [https://courses.datatalks.club/register/llm-zoomcamp/](https://courses.datatalks.club/register/llm-zoomcamp/) to get notified when the next cohort is announced.'
+  answer: 'The 2026 cohort has ended and no live cohort is currently open. You can start the [self-paced materials on GitHub](https://github.com/DataTalksClub/llm-zoomcamp) anytime, or register at [https://datatalks.club/courses/llm-zoomcamp](https://datatalks.club/courses/llm-zoomcamp) to get notified when the next cohort is announced.'
 - question: Who runs the LLM Zoomcamp?
   answer: 'The LLM Zoomcamp is run by [DataTalks.Club](/), a global online community of data professionals and learners. While the initial idea and most of the content were created by [Alexey Grigorev](/people/alexeygrigorev.html), members of the DataTalks.Club community contribute as instructors and maintainers.
 
@@ -121,7 +121,7 @@ LLM Zoomcamp is designed to close this gap. This free course covers the fundamen
 - [Testimonials](#testimonials)
 - [Frequently Asked Questions](#frequently-asked-questions)
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/llm-zoomcamp/){.button-primary}
+[Get notified about the next cohort](https://datatalks.club/courses/llm-zoomcamp){.button-primary}
 
 ## Why Learning to Build LLM Applications Is Important
 
@@ -309,7 +309,7 @@ You can complete homework assignments on the [course platform](https://courses.d
 
 ### Option 2: Live Cohort
 
-The 2026 cohort has ended and no live cohort is currently open. You can [register on the course platform](https://courses.datatalks.club/register/llm-zoomcamp/) to get notified when the next cohort is announced.
+The 2026 cohort has ended and no live cohort is currently open. You can [register on the course platform](https://datatalks.club/courses/llm-zoomcamp) to get notified when the next cohort is announced.
 
 When you join a live cohort, you get:
 - Updated homework
@@ -319,7 +319,7 @@ When you join a live cohort, you get:
 
 > Even if you join after the official start date, you can still follow along. Note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://courses.datatalks.club).
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/llm-zoomcamp/){.button-primary}
+[Get notified about the next cohort](https://datatalks.club/courses/llm-zoomcamp){.button-primary}
 
 ## Testimonials
 > This course gave me hands-on experience in building LLM-powered applications, including prompt engineering, retrieval-augmented generation (RAG), pipeline orchestration, and vector search optimization.
@@ -337,7 +337,7 @@ When you join a live cohort, you get:
 For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"}. You can also find more information about this course in the [LLM Zoomcamp documentation](/docs/courses/llm-zoomcamp/){:target="_blank"}.
 {% include faq-accordion.html faqs=site.data.faqs.llm-zoomcamp %}
 
-[Get notified about the next cohort](https://courses.datatalks.club/register/llm-zoomcamp/){.button-primary}
+[Get notified about the next cohort](https://datatalks.club/courses/llm-zoomcamp){.button-primary}
 
 {% include related-posts.html manual_posts=page.related_posts max_posts=5 %}
 

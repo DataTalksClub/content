@@ -21,7 +21,7 @@ In our previous article, we wrote about an [end-to-end blood cell classifier for
 
 > [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on machine learning fundamentals and deploying models to production.
 
-## What were your projects like before ML Zoomcamp?
+## What were your projects like before [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)?
 
 Alexander: Chaotic. I learned many concepts on my own in a disorganized way. My notebooks were hard to maintain, I didn’t follow a clear structure, and I often jumped from one model to another without proper validation or traceability.
 

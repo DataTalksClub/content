@@ -275,7 +275,7 @@ For each of these stages we saw how MLOps helps:
 * Best engineering practices keep our code clean and reliable
 
 
-## MLOps Zoomcamp
+## [MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp)
 
 
 <figure>

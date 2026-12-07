@@ -18,6 +18,9 @@ datepublished: '2025-04-28'
 date: '2025-04-28'
 ---
 
+See the [MLOps Zoomcamp course page](https://datatalks.club/courses/mlops-zoomcamp).
+
+
 We [surveyed](https://docs.google.com/forms/d/e/1FAIpQLScdx1FAIp2GDGgiMf7xu-I1PfhsQBJDvFstGmWmWbpP4S69Zg/viewform){:target="_blank"} over 200 data professionals to understand the tools they use for deploying, monitoring, versioning, and managing machine learning workflows.
 
 In this article, we highlight key trends, from model deployment and monitoring to CI/CD practices and team structures, revealing how organizations are operationalizing their ML models in production.

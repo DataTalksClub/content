@@ -41,7 +41,7 @@ faq:
 - question: How does the MLOps Zoomcamp certificate work?
   answer: To earn a [certificate](#can-i-get-a-certificate), you need to complete one [end-to-end MLOps project](#project-phase) that demonstrates your mastery of all course concepts. After submitting your project, you must also review at least 3 other students' projects by the deadline and provide constructive feedback.
 - question: When does the next cohort of the MLOps Zoomcamp start?
-  answer: 'The course is currently self-paced with no live cohort scheduled. Register here: [https://courses.datatalks.club/register/mlops-zoomcamp/](https://courses.datatalks.club/register/mlops-zoomcamp/) to be notified when the next live cohort is announced.'
+  answer: 'The course is currently self-paced with no live cohort scheduled. Register here: [https://datatalks.club/courses/mlops-zoomcamp](https://datatalks.club/courses/mlops-zoomcamp) to be notified when the next live cohort is announced.'
 - question: Who runs the MLOps Zoomcamp?
   answer: 'The MLOps Zoomcamp is run by [DataTalks.Club](/), a global online community of data professionals and learners. While the initial idea and most of the content were created by [Alexey Grigorev](/people/alexeygrigorev.html), members of the DataTalks.Club community contribute as instructors and maintainers. Expert instructors include Cristian Martinez, Emeli Dral, and others.
 
@@ -290,13 +290,13 @@ All materials are freely available in the [MLOps Zoomcamp GitHub repository](htt
 
 Start anytime. You get full access to materials and community support on Slack.
 
-Complete homework assignments: homework and solutions are available on the [course platform](https://courses.datatalks.club). Build a project for your portfolio.
+Complete homework assignments: homework and solutions are available on the [course platform](https://datatalks.club/courses/mlops-zoomcamp). Build a project for your portfolio.
 
 > Under self-paced learning, homework isn't scored, your project isn't peer-reviewed, and you can't earn a certificate.
 
 ### Option 2: Live Cohort
 
-No live cohort is currently scheduled. You can [register interest on the course platform](https://courses.datatalks.club/register/mlops-zoomcamp/) to get notified if a future live cohort is announced.
+No live cohort is currently scheduled. You can [register interest on the course platform](https://datatalks.club/courses/mlops-zoomcamp) to get notified if a future live cohort is announced.
 
 When a live cohort runs, it includes:
 - Updated homework
@@ -304,7 +304,7 @@ When a live cohort runs, it includes:
 - Project peer review
 - Eligibility for a certificate after meeting all requirements
 
-Even if you join after the official start date, you can still follow along — but note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://courses.datatalks.club).
+Even if you join after the official start date, you can still follow along — but note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://datatalks.club/courses/mlops-zoomcamp).
 
 > To earn a [certificate](#can-i-get-a-certificate), you'll need enough time to complete one [final project](#project-phase) and the required peer reviews. Details are in the Projects and Certificate sections.
 

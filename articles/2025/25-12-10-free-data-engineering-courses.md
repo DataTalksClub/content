@@ -253,7 +253,7 @@ Our wiki has a [data engineer roadmap](/wiki/data-engineer-roadmap) and a page o
 
 It's a free alternative to a data engineering bootcamp. The [course docs](/docs/courses/data-engineering-zoomcamp/) cover the modules, homework, project rules and certificate.
 
-> Learn necessary skills to become a data engineer in 9 weeks and build production-grade data pipelines. [Register now](https://courses.datatalks.club/register/de-zoomcamp/) to join the course and stay updated.
+> Learn necessary skills to become a data engineer in 9 weeks and build production-grade data pipelines. [Register now](https://datatalks.club/courses/de-zoomcamp) to join the course and stay updated.
 
 ## 2. IBM Data Engineering Professional Certificate
 

@@ -24,7 +24,7 @@ Below, Alexander explains his approach, from problem framing and data preparatio
 
 > [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on core machine learning and taking models to production. A key requirement is an end-to-end capstone/final project that turns course concepts into a working system.
 
-## ML Zoomcamp Contribution
+## [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp) Contribution
 
 Before the course, my projects were scattered: messy notebooks, ad-hoc experimentation, and model switching without proper validation. ML Zoomcamp gave me the structure I was missing. The recorded lessons, assignments, and projects pushed me to build a professional workflow.
 
