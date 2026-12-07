@@ -39,12 +39,12 @@ The sessions walk through what I found. We'll read some of the ads together.
 
 All times are CET (Berlin). All sessions are free and live.
 
-- Monday, December 14, 2026, 11:05 to 12:00. [What Does a Data Engineer Do?](https://datatalks.club/events/481/what-does-a-data-engineer-do)
-- Monday, January 11, 2027, 11:05 to 12:00. [Data Engineering Job Market and Skills in 2027](https://datatalks.club/events/483/data-engineering-job-market-and-skills-in-2027)
-- Tuesday, January 12, 2027, 11:05 to 12:00. [SQL and System Design for Data Engineering Interviews](https://datatalks.club/events/482/sql-and-system-design-for-data-engineering-interviews)
-- Tuesday, January 19, 2027, 14:15 to 15:15. [A Data Engineering Take-Home Assignment, Worked Through](https://datatalks.club/events/479/a-data-engineering-take-home-assignment-worked-through)
-- Monday, January 25, 2027, 14:15 to 15:15. [Forward Deployed Engineering in Data](https://datatalks.club/events/477/forward-deployed-engineering-in-data)
-- Tuesday, January 26, 2027, 14:15 to 15:15. [Build a Data Engineering Portfolio Project](https://datatalks.club/events/480/build-a-data-engineering-portfolio-project)
+- Monday, December 14, 2026, 11:00 to 12:00. [What Does a Data Engineer Do?](https://datatalks.club/events/481/what-does-a-data-engineer-do)
+- Monday, January 11, 2027, 11:00 to 12:00. [Data Engineering Job Market and Skills in 2027](https://datatalks.club/events/483/data-engineering-job-market-and-skills-in-2027)
+- Tuesday, January 12, 2027, 11:00 to 12:00. [SQL and System Design for Data Engineering Interviews](https://datatalks.club/events/482/sql-and-system-design-for-data-engineering-interviews)
+- Tuesday, January 19, 2027, 14:00 to 15:00. [A Data Engineering Take-Home Assignment, Worked Through](https://datatalks.club/events/479/a-data-engineering-take-home-assignment-worked-through)
+- Monday, January 25, 2027, 14:00 to 15:00. [Forward Deployed Engineering in Data](https://datatalks.club/events/477/forward-deployed-engineering-in-data)
+- Tuesday, January 26, 2027, 14:00 to 15:00. [Build a Data Engineering Portfolio Project](https://datatalks.club/events/480/build-a-data-engineering-portfolio-project)
 
 ## What each session covers
 
