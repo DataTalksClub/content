@@ -16,6 +16,7 @@ links:
   text: GitHub repository
 start: 2026-09-14 00:00:00
 title: 'MLOps with Databricks: Machine Learning and GenAI Applications End to End'
+seo_title: "MLOps with Databricks by Maria Vechtomova — DataTalks.Club"
 summary: 'MLOps engineers have to deal with a glut of tools and SaaS applications, not to mention technical
   debt clogging the system. Such complexity requires a comprehensive approach. The Databricks platform
   provides all the critical components for end-to-end MLOps and LLMOps in one place. This exhaustive book
