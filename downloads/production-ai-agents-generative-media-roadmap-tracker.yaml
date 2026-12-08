@@ -1,0 +1,65 @@
+# The AI Agents for Generative Media Roadmap Tracker: a printable worksheet, drawn
+# as a PDF by the website at /downloads/production-ai-agents-generative-media-roadmap-tracker.pdf.
+# The modules follow the four modules of the 2026 Production AI Agents for Generative Media course.
+eyebrow: DataTalks.Club · Production AI Agents for Generative Media Roadmap · 2026
+title: AI Agents for Generative Media Roadmap Tracker
+lead: >-
+  Four modules that take you from one generated image to a media factory that
+  runs on serverless GPUs and reports what each asset costs. Use it next to the
+  free Production AI Agents for Generative Media course or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: Consistent Media on Serverless GPUs
+  focus: Run image, video, and audio models on serverless GPUs and measure what one asset costs.
+  checks:
+  - I deploy a model as an Endpoint, generate from a notebook, and stop it when I'm done.
+  - I keep weights, secrets, and outputs out of my GPU container image.
+  - I split a run into startup, model load, and generation time, and turn them into cost per asset.
+  task: >-
+    Generate 10 assets in one run with an open model, record startup, load, and
+    per-asset times, and compute your self-host breakeven against a per-call
+    API.
+- title: Multi-Agent Media Workflows
+  focus: Give an agent GPU models as tools and add a reviewer that sends weak assets back.
+  checks:
+  - I build a PydanticAI agent with image and video tools and read every tool call.
+  - My code stops and deletes the Endpoints the agent started, even when the run breaks.
+  - I test a judge on images I labelled myself before I trust its verdicts.
+  task: >-
+    Turn your generator into an agent with a judge. Generate 5 assets with at
+    most 2 retries each, and report the pass rate and the cost per accepted
+    asset.
+- title: Batch Media Generation at Scale
+  focus: Fan out a batch over parallel spot Jobs, survive interruptions, and control cost.
+  checks:
+  - I split records across parallel Jobs and track which ones completed.
+  - I save progress after each record and resume a killed run with the same run_id.
+  - Every run has a spending limit, Job timeouts, and a minimum acceptance rate.
+  task: >-
+    Run 200 records over 10 spot Jobs, cancel one Job halfway, resume, and
+    report total cost, cost per accepted asset, p95 time per asset, and the
+    records redone.
+- title: Evaluation, Observability, and Production
+  focus: Measure asset quality, trace each record, and decide if the factory is ready to ship.
+  checks:
+  - I compare judge verdicts with human labels on a golden set and set a quality baseline.
+  - I trace a run with MLflow and compute success rate, p95 time, and cost per accepted asset.
+  - I set a per-run SLO, check a run against it, and make a go or no-go call.
+  task: >-
+    Check your judge against a labelled golden set, trace a 10-record run in
+    MLflow, and write an SLO with a pass or fail result and your go or no-go call.
+closing: >-
+  When all four modules are done, join the mini tasks into your capstone: an
+  agent with two or more GPU media models, async Jobs that resume, assets in
+  object storage, evals, tracing, an SLO, and a cost report. Three peers score
+  it on an 8-area rubric.
+links:
+- label: Course page (free)
+  url: https://datatalks.club/courses/production-ai-agents-generative-media
+- label: Course materials on GitHub
+  url: https://github.com/DataTalksClub/production-ai-agents-for-media-generation
+- label: Course FAQ
+  url: https://datatalks.club/faq/production-ai-agents-generative-media.html

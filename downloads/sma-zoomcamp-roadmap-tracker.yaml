@@ -1,0 +1,74 @@
+# The Stock Markets Analytics Zoomcamp Roadmap Tracker: a printable worksheet,
+# drawn as a PDF by the website at /downloads/sma-zoomcamp-roadmap-tracker.pdf.
+# The modules follow the five modules of the 2026 Stock Markets Analytics Zoomcamp.
+eyebrow: DataTalks.Club · Stock Markets Analytics Zoomcamp Roadmap · 2026
+title: Stock Markets Analytics Zoomcamp Roadmap Tracker
+lead: >-
+  Five modules that take you from raw market data to a trading strategy you
+  can simulate and rerun every day. Use it next to the free Stock Markets
+  Analytics Zoomcamp or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: Introduction and Data Sources
+  focus: Pull prices, indexes, and macro data from free APIs into pandas.
+  checks:
+  - I download daily OHLCV data for stocks, indexes, and ETFs with yfinance.
+  - I load macro series like GDP, CPI, and interest rates from FRED.
+  - I can say when a free API is enough and when paid data is worth it.
+  task: >-
+    Download S&P 500 history since 1950 with yfinance, find every correction of
+    5% or more between all-time highs, and report the median drawdown and
+    duration.
+- title: Working with the Data in pandas
+  focus: Clean, join, and enrich market data into one table ready for analysis.
+  checks:
+  - I scrape a table from a web page with pandas.read_html and clean its columns.
+  - I add growth features, future growth targets, and TA-Lib indicators per ticker.
+  - I merge stock, index, and macro data into one DataFrame by date.
+  task: >-
+    Load recent IPOs, download their daily prices, and compute the Sharpe ratio
+    for each stock. Handle tickers that Yahoo Finance no longer has.
+- title: Analytical Modeling
+  focus: Predict future growth with hand rules and decision trees, and measure precision.
+  checks:
+  - I split time-series data into train, validation, and test sets by date.
+  - I generate dummies and check their correlation with the target.
+  - I write hand rules, train a decision tree, and compare their precision on test.
+  task: >-
+    Tune the depth of a DecisionTreeClassifier from 1 to 12 on the course
+    dataset, pick the depth with the best test precision, and compare it with
+    your hand rules.
+- title: Trading Strategy and Simulation
+  focus: Turn predictions into trades and see what they would have earned.
+  checks:
+  - I train a Random Forest and change the probability threshold of a decision rule.
+  - I simulate investing a fixed amount on every positive prediction.
+  - I compare strategies by CAGR, number of trades, and trades per day.
+  task: >-
+    Raise the Random Forest threshold step by step and pick the rule that keeps
+    fewer than five trades a day. Report its CAGR and number of trades.
+- title: Advanced Strategies, Deployment, and Automation
+  focus: Refine the strategy and run the full pipeline from scripts on a schedule.
+  checks:
+  - I rank daily predictions and simulate top-k trades with stop loss and take profit.
+  - I run fetch, transform, train, and predict from .py files with one command.
+  - I schedule the pipeline with cron and read its log when a run fails.
+  task: >-
+    Run the module's main.py from a virtual environment, schedule it with cron
+    after US market close, and read the daily top and bottom predictions in its
+    log.
+closing: >-
+  When all five modules are done, join the mini tasks into one algo-trading
+  project: your own data sources, one combined dataset, ML predictions, a
+  simulated strategy against a benchmark, and an automated daily run. Three
+  peers review it against the course criteria.
+links:
+- label: Stock Markets Analytics Zoomcamp (free)
+  url: https://datatalks.club/courses/sma-zoomcamp
+- label: Course materials on GitHub
+  url: https://github.com/DataTalksClub/stock-markets-analytics-zoomcamp
+- label: Stock Markets Analytics Zoomcamp FAQ
+  url: https://datatalks.club/faq/stock-markets-analytics-zoomcamp.html

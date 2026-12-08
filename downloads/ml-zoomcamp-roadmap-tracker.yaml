@@ -1,0 +1,83 @@
+# The Machine Learning Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website at /downloads/ml-zoomcamp-roadmap-tracker.pdf.
+# The modules follow the nine graded modules of the 2026 Machine Learning Zoomcamp, merged into six.
+eyebrow: DataTalks.Club · Machine Learning Zoomcamp Roadmap · 2026
+title: ML Zoomcamp Roadmap Tracker
+lead: >-
+  Six modules that take you from a pandas DataFrame to a model running behind an
+  API. Use it next to the free Machine Learning Zoomcamp or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: ML Foundations and Regression
+  focus: Frame a problem, split the data, and train linear regression with NumPy.
+  checks:
+  - I split data into train, validation, and test sets and explain what each is for.
+  - I train linear regression in NumPy and measure RMSE.
+  - I tune the regularization parameter on validation data, never on the test set.
+  task: >-
+    Load the car fuel efficiency dataset with pandas, fill missing horsepower
+    with 0 and with the mean, train linear regression on both, and compare
+    validation RMSE.
+- title: Classification and Evaluation
+  focus: Predict a yes or no outcome with logistic regression and pick metrics that fit.
+  checks:
+  - I one-hot encode categorical features with DictVectorizer and train LogisticRegression.
+  - I compute precision, recall, F1, and ROC AUC.
+  - I use 5-fold cross-validation to tune C and report the mean and spread of AUC.
+  task: >-
+    Train logistic regression on the lead-scoring dataset to predict conversion,
+    plot precision and recall over thresholds, and tune C with 5-fold
+    cross-validation.
+- title: Deploying Models
+  focus: Turn a trained model into a web service that runs the same way on any machine.
+  checks:
+  - I save a model with pickle and load it in another script.
+  - I serve predictions with FastAPI and validate the request with Pydantic.
+  - I lock dependencies with uv and package the service in a Docker image.
+  task: >-
+    Train a model in train.py, serve it from predict.py with FastAPI, lock
+    dependencies with uv, build a Docker image, and get a prediction with curl.
+- title: Decision Trees and Ensembles
+  focus: Train tree-based models and tune them on validation data.
+  checks:
+  - I explain how a decision tree picks a split and limit its depth to stop overfitting.
+  - I tune a random forest's n_estimators and max_depth.
+  - I train XGBoost with a watchlist and tune eta, max_depth, and min_child_weight.
+  task: >-
+    Predict fuel efficiency with a decision tree, a random forest, and XGBoost,
+    compare validation RMSE, then retrain the best model and report test RMSE.
+- title: Neural Networks and Deep Learning
+  focus: Train an image classifier with PyTorch and improve it step by step.
+  checks:
+  - I build a small CNN in PyTorch and train it with a loss that matches its output.
+  - I reuse a pre-trained network with a new head and pick the learning rate on validation.
+  - I augment training data only and save the best checkpoint.
+  task: >-
+    Train the curly versus straight hair classifier for 10 epochs, then 10 more
+    with augmentation, and save the loss and accuracy history of both runs as
+    JSON.
+- title: Serverless and Kubernetes
+  focus: Run models in an AWS Lambda container and on a Kubernetes cluster.
+  checks:
+  - I export a model to ONNX and run it with ONNX Runtime without the training framework.
+  - I build a Lambda container image and invoke it locally.
+  - I deploy a service to a kind cluster with a Deployment, a Service, and an HPA.
+  task: >-
+    Load your FastAPI image from the deployment module into a kind cluster,
+    apply a Deployment, Service, and HPA, port-forward the Service, and get the
+    same prediction as in Docker.
+closing: >-
+  When all six modules are done, repeat the path on a dataset of your own:
+  compare tuned models, export training to a script, and deploy the service in
+  Docker. That is your midterm or capstone. Submit two projects and review three
+  peers to earn the certificate.
+links:
+- label: Machine Learning Zoomcamp (free)
+  url: https://datatalks.club/courses/ml-zoomcamp
+- label: Machine Learning Zoomcamp on GitHub
+  url: https://github.com/DataTalksClub/machine-learning-zoomcamp
+- label: 20+ free machine learning courses
+  url: https://datatalks.club/blog/free-machine-learning-courses.html

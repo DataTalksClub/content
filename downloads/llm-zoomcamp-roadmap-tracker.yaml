@@ -1,0 +1,80 @@
+# The LLM Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website at /downloads/llm-zoomcamp-roadmap-tracker.pdf.
+# The modules follow the 2026 LLM Zoomcamp cohort: five core modules and the dlt workshop.
+eyebrow: DataTalks.Club · LLM Zoomcamp Roadmap · 2026
+title: LLM Zoomcamp Roadmap Tracker
+lead: >-
+  Six modules that take you from a first RAG pipeline to an LLM application you
+  can evaluate and monitor. Use it next to the free LLM Zoomcamp or any course
+  you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: Agentic RAG
+  focus: Build a RAG pipeline with keyword search, then let the LLM decide when to search.
+  checks:
+  - I build a RAG flow by hand that searches, builds a prompt from the results, and calls the LLM.
+  - I chunk long documents with a sliding window.
+  - I turn a fixed RAG pipeline into an agent with function calling and an agentic loop.
+  task: >-
+    Index the course lesson pages with minsearch, build a RAG that answers one
+    question, then give an agent a search tool and count how often it calls it.
+- title: Vector Search
+  focus: Search by meaning with embeddings, and combine vector and keyword results.
+  checks:
+  - I turn text into embeddings and compute cosine similarity with a dot product.
+  - I run vector search with minsearch and keep vectors in sqlitesearch or PGVector.
+  - I build hybrid search with Reciprocal Rank Fusion.
+  task: >-
+    Embed chunked lesson pages with the ONNX all-MiniLM-L6-v2 model, then compare
+    keyword, vector, and hybrid results for three queries and note where they differ.
+- title: AI Orchestration with Kestra
+  focus: Run LLM calls, RAG, and agents as repeatable workflows in Kestra.
+  checks:
+  - I compare a flow with and without RAG and explain why the grounded answer is better.
+  - I read token usage in the execution logs.
+  - I choose a task-based workflow over an agent when results must be repeatable and auditable.
+  task: >-
+    Run Kestra with Docker Compose, import the course flows, and run the simple
+    agent flow with short and long summaries. Compare the output tokens in the logs.
+- title: Evaluation
+  focus: Measure retrieval and answer quality with ground truth data instead of guessing.
+  checks:
+  - I generate ground truth questions for my documents with an LLM and structured output.
+  - I tune search with Hit Rate and MRR.
+  - I score RAG answers with an LLM as a judge and save agent tool-call trajectories.
+  task: >-
+    Generate ground truth questions for your documents, evaluate keyword, vector,
+    and hybrid search with Hit Rate and MRR, and keep the best one.
+- title: Data Ingestion with dlt
+  focus: Load files and APIs into DuckDB with dlt, including traces from your own agent.
+  checks:
+  - I build a dlt pipeline from local files and from a REST API with pagination.
+  - I query the tables dlt creates from nested JSON in DuckDB.
+  - I build a marimo dashboard on top of the loaded data.
+  task: >-
+    Instrument an agent with Logfire, pull its traces into DuckDB with dlt, and
+    sum the input tokens of one agent run with SQL.
+- title: Monitoring
+  focus: See how your assistant behaves with real users, from cost and latency to feedback.
+  checks:
+  - I log each LLM call with tokens, cost, and response time to a database.
+  - I show thumbs up and down feedback on a dashboard.
+  - I trace a RAG call with OpenTelemetry spans and query the traces with SQL.
+  task: >-
+    Add OpenTelemetry spans to your RAG, save them to SQLite with a custom
+    exporter, and chart tokens and time per span on a dashboard.
+closing: >-
+  When all six modules are done, join the mini tasks into one RAG or agent app on
+  your own dataset. Reviewers score retrieval and answer evaluation, an interface,
+  ingestion, monitoring, containerization, and reproducibility. Review three peer
+  projects to earn the certificate.
+links:
+- label: LLM Zoomcamp (free)
+  url: https://datatalks.club/courses/llm-zoomcamp
+- label: LLM Zoomcamp on GitHub
+  url: https://github.com/DataTalksClub/llm-zoomcamp
+- label: 'LLM Zoomcamp: free LLM engineering course'
+  url: https://datatalks.club/blog/llm-zoomcamp.html

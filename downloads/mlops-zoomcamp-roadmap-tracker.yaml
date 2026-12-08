@@ -1,0 +1,82 @@
+# The MLOps Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website at /downloads/mlops-zoomcamp-roadmap-tracker.pdf.
+# The modules follow the six modules of the self-paced MLOps Zoomcamp (last run as the 2025 cohort).
+eyebrow: DataTalks.Club · MLOps Zoomcamp Roadmap · Self-paced
+title: MLOps Zoomcamp Roadmap Tracker
+lead: >-
+  Six modules that take a ride duration model from a notebook to a tracked,
+  deployed, monitored, and tested service. Use it next to the free MLOps
+  Zoomcamp or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: Introduction and Baseline Model
+  focus: Set up your environment and train a first ride duration model on NYC taxi data.
+  checks:
+  - I read NYC taxi Parquet files with pandas and compute trip duration in minutes.
+  - I drop duration outliers and one-hot encode pickup and dropoff zones with DictVectorizer.
+  - I place a project on the MLOps maturity model.
+  task: >-
+    Train linear regression on January 2023 yellow taxi trips, keep rides of 1
+    to 60 minutes, and report RMSE on January and on February 2023.
+- title: Experiment Tracking and Model Registry
+  focus: Record every training run with MLflow and keep chosen models in a registry.
+  checks:
+  - I log parameters, metrics, and artifacts to MLflow.
+  - I run an MLflow tracking server with a SQLite backend and an artifact store.
+  - I register the best run's model in the model registry and find its lineage.
+  task: >-
+    Tune a random forest with hyperopt on green taxi data, log every run to a
+    local MLflow server, and register the model with the lowest test RMSE.
+- title: Orchestration and ML Pipelines
+  focus: Turn the notebook into a parameterized training pipeline that an orchestrator runs.
+  checks:
+  - I refactor a notebook into functions and pass the training period as CLI parameters.
+  - I map download, prepare, train, and log steps to tasks in an orchestrator such as Prefect or Airflow.
+  - I schedule the pipeline and backfill it for past months.
+  task: >-
+    Build a pipeline in the orchestrator of your choice that reads March 2023
+    yellow taxi data, trains linear regression, and logs the model to MLflow.
+- title: Model Deployment
+  focus: Serve the model as a web service, a stream consumer, or a batch job.
+  checks:
+  - I choose batch, web service, or streaming for a use case.
+  - I serve predictions with Flask in Docker and load the model from the MLflow registry.
+  - I write a batch scoring script that takes year and month and writes Parquet.
+  task: >-
+    Turn the scoring notebook into a batch script with year and month
+    parameters, pin its dependencies with Pipenv, package it in Docker, and
+    score April 2023 trips.
+- title: Model Monitoring
+  focus: Track data quality and drift for a deployed model and show it on a dashboard.
+  checks:
+  - I separate service health, model performance, data quality, and drift metrics.
+  - I calculate Evidently metrics for a new batch against a reference dataset.
+  - I store metrics in PostgreSQL and chart them in Grafana.
+  task: >-
+    Compute daily Evidently metrics for March 2024 green taxi data, including the
+    median fare, store them in PostgreSQL, and add a Grafana panel for them.
+- title: Best Practices
+  focus: Make the service easy to test, review, and deploy with automation.
+  checks:
+  - I split I/O from logic and unit test it with pytest.
+  - I run an integration test against S3 mocked by LocalStack in Docker Compose.
+  - I run linting, tests, and a Terraform plan in GitHub Actions on every pull request.
+  task: >-
+    Refactor your batch script from the deployment module, unit test its data
+    preparation, and write an integration test that reads and writes Parquet on
+    LocalStack S3.
+closing: >-
+  When all six modules are done, join the mini tasks into one end-to-end project
+  on a dataset other than NYC taxi: tracking, a pipeline, deployment,
+  monitoring, and tests. That is your portfolio piece and the Zoomcamp final
+  project, graded by three peers whose projects you review too.
+links:
+- label: MLOps Zoomcamp (free)
+  url: https://datatalks.club/courses/mlops-zoomcamp
+- label: MLOps Zoomcamp on GitHub
+  url: https://github.com/DataTalksClub/mlops-zoomcamp
+- label: 'MLOps Zoomcamp: course guide'
+  url: https://datatalks.club/blog/mlops-zoomcamp.html

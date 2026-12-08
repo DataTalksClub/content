@@ -1,0 +1,80 @@
+# The AI Dev Tools Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website at /downloads/ai-dev-tools-zoomcamp-roadmap-tracker.pdf.
+# The modules follow the four modules of the 2026 AI Dev Tools Zoomcamp, split into six steps.
+eyebrow: DataTalks.Club · AI Dev Tools Zoomcamp Roadmap · 2026
+title: AI Dev Tools Zoomcamp Roadmap Tracker
+lead: >-
+  Six steps that take you from a vague idea to an app that coding agents build,
+  test, deploy, and help you run. Use it next to the free AI Dev Tools Zoomcamp
+  or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: AI-Native Developer Workflow
+  focus: Turn a vague idea into a spec and a backlog that a coding agent can build.
+  checks:
+  - I turn a vague idea into a written spec with a chat assistant before any code exists.
+  - I give a coding agent durable project context in AGENTS.md.
+  - I split the spec into a backlog and use separate PM, engineer, and QA roles to build and check it.
+  task: >-
+    Turn "a tool for managing shared household chores" into a spec and a backlog,
+    then have a coding agent build the first tasks in Django with tests.
+- title: Full-Stack App with a Coding Agent
+  focus: Build a frontend, an API contract, a backend, and a database one step at a time.
+  checks:
+  - I build a frontend prototype with all backend calls mocked in one place.
+  - I write an OpenAPI contract and implement a FastAPI backend against it, tests first.
+  - I swap the mock store for SQLite through SQLAlchemy and keep the tests passing.
+  task: >-
+    Pick an expense splitter, waitlist, Kanban board, or scoreboard. Write the spec,
+    build a mocked frontend and a FastAPI backend, and connect both to SQLite.
+- title: Integration Tests and Containers
+  focus: Prove the app works against the real stack and package it to run anywhere.
+  checks:
+  - I turn an acceptance scenario from the spec into an API integration test on a real database.
+  - I write a Dockerfile and run the container with its port published.
+  - I run the app and PostgreSQL together with Docker Compose.
+  task: >-
+    Fork Agent Relay, add an integration test for its task flow, containerize it,
+    and run it with PostgreSQL in Docker Compose.
+- title: Deployment and CI/CD
+  focus: Ship only versions that pass the tests, and keep the old one running when they fail.
+  checks:
+  - I deploy an app and PostgreSQL to a local Kubernetes cluster with kind.
+  - I write a GitHub Actions workflow that tests, builds an image, and deploys only on green.
+  - I keep dev and production separate and know how to roll back a bad release.
+  task: >-
+    Write a CI workflow for Agent Relay that tests, builds, and deploys to kind.
+    Run it locally with act, then ship a v2 dashboard heading.
+- title: Observability and Alerting
+  focus: Know when users are affected and find the requests that failed.
+  checks:
+  - I instrument an endpoint with OpenTelemetry metrics, traces, and structured logs.
+  - I send the signals through a Collector to Prometheus, Loki, and Tempo and view them in Grafana.
+  - I write an alert on 5xx responses instead of on CPU graphs.
+  task: >-
+    Fork Order Tracker, instrument order lookups, add a Collector, Prometheus,
+    Loki, Tempo, and Grafana to Compose, and make a 5xx alert fire.
+- title: On-Call Agent
+  focus: Let a coding agent investigate alerts with bounded, read-only access.
+  checks:
+  - I collect an evidence packet with read-only, allowlisted queries before a model sees it.
+  - I start a headless coding agent from an alert webhook.
+  - I gate the agent's fix behind passing tests and escalate when checks fail.
+  task: >-
+    Build a responder at POST /alerts that runs a headless coding agent on a
+    Grafana webhook, then let it find and fix the failing Order Tracker lookup.
+closing: >-
+  When all six steps are done, take one app of your own from spec to production.
+  Peers score it on 12 criteria, from specs, agent roles, and tests to CI/CD,
+  observability, alerts, and an on-call agent. You need 10 of 24 points and
+  three peer reviews to pass.
+links:
+- label: AI Dev Tools Zoomcamp (free)
+  url: https://datatalks.club/courses/ai-dev-tools-zoomcamp
+- label: AI Dev Tools Zoomcamp on GitHub
+  url: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp
+- label: AI Dev Tools Zoomcamp course guide
+  url: https://datatalks.club/blog/ai-dev-tools-zoomcamp.html
