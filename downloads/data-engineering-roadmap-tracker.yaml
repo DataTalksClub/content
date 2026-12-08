@@ -1,0 +1,77 @@
+# The Data Engineering Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website at /downloads/data-engineering-roadmap-tracker.pdf.
+# The modules follow the six core modules of the 2027 Data Engineering Zoomcamp.
+eyebrow: DataTalks.Club · Data Engineering Roadmap · 2027
+title: Data Engineering Roadmap Tracker
+lead: >-
+  Six modules that take you from raw files to a pipeline you can ship and run.
+  Use it next to the free Data Engineering Zoomcamp or any course you take.
+how_to:
+- Mark where you are in each module.
+- Tick a readiness check only when you can do it without notes.
+- Finish the mini task and put a link someone else can open in the evidence box.
+modules:
+- title: Python, SQL, and Ingestion
+  focus: Load raw data from files and an API, and query it with SQL.
+  checks:
+  - I write joins, aggregations, and window functions without looking them up.
+  - I load an API source with pagination and retries into DuckDB.
+  - I check raw data for row counts, nulls, and duplicates before I transform it.
+  task: >-
+    Ingest one month of NYC taxi trips and the zone lookup into DuckDB with a
+    script managed by uv and Git, then write three SQL checks on the raw table.
+- title: Workflow Orchestration
+  focus: Run the pipeline on a schedule, in order, and rerun it safely.
+  checks:
+  - I can explain the tasks, dependencies, and schedule of my pipeline.
+  - A rerun of any task leaves the same rows, with no duplicates.
+  - I find why a run failed from its logs and backfill the missing data.
+  task: >-
+    Schedule the taxi ingestion monthly, break one run on purpose, then fix it
+    and backfill the missing month.
+- title: Warehouses and Lakehouses
+  focus: Choose where data lands, and what it costs to query it.
+  checks:
+  - I can say when a warehouse, a lake, or a lakehouse fits a project.
+  - I query Parquet files in object storage and read the query plan.
+  - I can explain Iceberg snapshots and what a catalog adds.
+  task: >-
+    Write the trips to Parquet as an Iceberg table, then compare the plan and
+    cost of one query before and after partitioning.
+- title: Analytics Engineering
+  focus: Turn raw tables into tested models that answer business questions.
+  checks:
+  - I can name the grain of every fact and dimension I build.
+  - I build sources, staging models, and marts in dbt, with tests.
+  - I add an incremental model and a source freshness check.
+  task: >-
+    Build a dbt project with one fact table, two dimensions, and a mart, tested
+    with unique, not_null, and accepted_values.
+- title: AI Data Platform
+  focus: Track assets and lineage, and work with AI agents without losing control.
+  checks:
+  - I build an asset pipeline and read its lineage.
+  - I use an AI agent to diagnose a failed run, and review its change before merging.
+  - I publish a dataset with a description and checks an AI application can trust.
+  task: >-
+    Break one asset, let an agent propose a fix, review the diff, and write down
+    what you accepted and what you rejected.
+- title: Shipping and Operating Data Pipelines
+  focus: Package, test, deploy, and monitor the pipeline like production code.
+  checks:
+  - My job runs in a Docker container with one command.
+  - Every pull request runs the tests in CI.
+  - My scheduled job is monitored, and I know how to recover a failed run.
+  task: >-
+    Add a CI workflow that tests the pipeline on each pull request, and deploy
+    the container as a scheduled job that alerts you when it fails.
+closing: >-
+  When all six modules are done, join the mini tasks into one end-to-end
+  project. That is your portfolio piece and the Zoomcamp final project.
+links:
+- label: Data Engineer Roadmap
+  url: https://datatalks.club/wiki/data-engineer-roadmap
+- label: Data Engineering Zoomcamp (free)
+  url: https://datatalks.club/courses/de-zoomcamp
+- label: 15 free data engineering courses
+  url: https://datatalks.club/blog/free-data-engineering-courses.html
