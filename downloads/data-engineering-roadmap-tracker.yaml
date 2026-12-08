@@ -1,6 +1,7 @@
 # The Data Engineering Roadmap Tracker: a printable worksheet, drawn as a PDF
 # by the website at /downloads/data-engineering-roadmap-tracker.pdf.
 # The modules follow the six core modules of the 2027 Data Engineering Zoomcamp.
+course_slug: de-zoomcamp
 eyebrow: DataTalks.Club · Data Engineering Roadmap · 2027
 title: Data Engineering Roadmap Tracker
 lead: >-

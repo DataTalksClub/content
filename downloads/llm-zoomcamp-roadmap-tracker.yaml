@@ -1,6 +1,7 @@
 # The LLM Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
 # by the website at /downloads/llm-zoomcamp-roadmap-tracker.pdf.
 # The modules follow the 2026 LLM Zoomcamp cohort: five core modules and the dlt workshop.
+course_slug: llm-zoomcamp
 eyebrow: DataTalks.Club · LLM Zoomcamp Roadmap · 2026
 title: LLM Zoomcamp Roadmap Tracker
 lead: >-

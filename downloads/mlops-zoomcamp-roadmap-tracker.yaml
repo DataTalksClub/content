@@ -1,6 +1,7 @@
 # The MLOps Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
 # by the website at /downloads/mlops-zoomcamp-roadmap-tracker.pdf.
 # The modules follow the six modules of the self-paced MLOps Zoomcamp (last run as the 2025 cohort).
+course_slug: mlops-zoomcamp
 eyebrow: DataTalks.Club · MLOps Zoomcamp Roadmap · Self-paced
 title: MLOps Zoomcamp Roadmap Tracker
 lead: >-
