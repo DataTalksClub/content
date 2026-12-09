@@ -5,8 +5,9 @@ course_slug: ml-zoomcamp
 eyebrow: DataTalks.Club · Machine Learning Zoomcamp Roadmap · 2026
 title: ML Zoomcamp Roadmap Tracker
 lead: >-
-  Six modules that take you from a pandas DataFrame to a model running behind an
-  API. Use it next to the free Machine Learning Zoomcamp or any course you take.
+  Six stages that cover the nine modules of Machine Learning Zoomcamp and take
+  you from a pandas DataFrame to a model running behind an API. Use it next to
+  the free course or any course you take.
 how_to:
 - Mark where you are in each module.
 - Tick a readiness check only when you can do it without notes.
