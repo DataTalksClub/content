@@ -33,7 +33,7 @@ Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) 
 
 Whichever course you pick, track your progress with the free Data Engineering Roadmap Tracker. It's a printable PDF with the 14 concepts you need to learn to become a data engineer, each with a checklist and a mini task. The concepts follow [Data Engineering Zoomcamp 2027](/courses/de-zoomcamp/2027).
 
-[Get the roadmap tracker](/downloads/data-engineering-roadmap-tracker){.button}
+[Get the roadmap tracker](/resources/data-engineering-roadmap-tracker){.button}
 
 ## Online Data Engineering Courses Summary Table
 
