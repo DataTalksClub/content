@@ -33,7 +33,7 @@ Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) 
 
 Whichever course you pick, track your progress with the free Data Engineering Roadmap Tracker: a two-page PDF with the six core modules of [Data Engineering Zoomcamp 2027](/courses/de-zoomcamp/2027), readiness checks, a mini task for each module, and space to link your evidence.
 
-[Download the tracker (PDF)](/downloads/data-engineering-roadmap-tracker.pdf){.button}
+[Get the roadmap tracker](/downloads/data-engineering-roadmap-tracker){.button}
 
 ## Online Data Engineering Courses Summary Table
 
