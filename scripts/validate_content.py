@@ -77,7 +77,7 @@ MARKDOWN_REFERENCE_DEFINITION = re.compile(
 )
 MALFORMED_PERCENT_ESCAPE = re.compile(r"%(?![0-9a-fA-F]{2})")
 
-ALLOWED_MEDIA_EXTENSIONS = frozenset({".gif", ".jpeg", ".jpg", ".png", ".svg"})
+ALLOWED_MEDIA_EXTENSIONS = frozenset({".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"})
 UNSAFE_INNER_EXTENSIONS = ALLOWED_MEDIA_EXTENSIONS | frozenset(
     {".bat", ".cmd", ".com", ".exe", ".htm", ".html", ".js", ".php", ".sh"}
 )
@@ -670,9 +670,23 @@ def _media_signature_error(extension: str, media: bytes) -> str | None:
         if _valid_gif(media):
             return None
         return "GIF signature does not match extension"
+    if extension == ".webp":
+        if _valid_webp(media):
+            return None
+        return "WebP signature does not match extension"
     if extension == ".svg":
         return _svg_safety_error(media)
     return "media extension is not allowed"
+
+
+def _valid_webp(media: bytes) -> bool:
+    """A RIFF container whose declared size is the file and whose first chunk is an image."""
+
+    if len(media) < 20 or media[:4] != b"RIFF" or media[8:12] != b"WEBP":
+        return False
+    if int.from_bytes(media[4:8], "little") + 8 != len(media):
+        return False
+    return media[12:16] in {b"VP8 ", b"VP8L", b"VP8X"}
 
 
 def _valid_jpeg(media: bytes) -> bool:

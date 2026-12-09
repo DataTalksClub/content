@@ -18,6 +18,11 @@ PNG = (
     b"\xc0\xf0\x1f\x00\x05\x00\x01\xff\x89\x99=\x1d\x00\x00\x00\x00IEND\xaeB`\x82"
 )
 
+WEBP = (
+    b"RIFF\x1a\x00\x00\x00WEBPVP8L\r\x00\x00\x00/\x00\x00\x00"
+    b"\x10\x07\x10\x11\x11\x88\x88\xfe\x07\x00"
+)
+
 
 def _build_repository(tmp_path: Path, *, article_image: str | None = None) -> Path:
     for relative in (
@@ -160,6 +165,33 @@ def test_rejects_unsafe_article_metadata_paths(
     root = _build_repository(tmp_path, article_image=reference)
 
     with pytest.raises(ContentError, match=message):
+        validate_repository(root)
+
+
+def test_accepts_a_webp_body_image(tmp_path: Path) -> None:
+    root = _build_repository(tmp_path)
+    before = validate_repository(root)["referenced_media"]
+    (root / "images/posts/article/cover-v2.webp").write_bytes(WEBP)
+    _set_article_body(root, '<img src="/images/posts/article/cover-v2.webp" alt="Cover">')
+
+    assert validate_repository(root)["referenced_media"] == before + 1
+
+
+@pytest.mark.parametrize(
+    "media",
+    (
+        b"not a webp",
+        WEBP[:-1],
+        b"RIFF\x1a\x00\x00\x00WAVEVP8L" + WEBP[16:],
+        WEBP[:12] + b"JUNK" + WEBP[16:],
+    ),
+)
+def test_rejects_a_webp_that_is_not_one(tmp_path: Path, media: bytes) -> None:
+    root = _build_repository(tmp_path)
+    (root / "images/posts/article/cover-v2.webp").write_bytes(media)
+    _set_article_body(root, '<img src="/images/posts/article/cover-v2.webp" alt="Cover">')
+
+    with pytest.raises(ContentError, match="WebP signature does not match extension"):
         validate_repository(root)
 
 
