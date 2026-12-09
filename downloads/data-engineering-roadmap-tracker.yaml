@@ -1,8 +1,9 @@
 # The Data Engineering Roadmap Tracker: a printable worksheet, drawn as a PDF
-# by the website at /downloads/data-engineering-roadmap-tracker.pdf.
+# by the website for /resources/data-engineering-roadmap-tracker.
 # One block per concept, in the order of the Data Engineer Roadmap wiki page
 # and the 2027 Data Engineering Zoomcamp.
 course_slug: de-zoomcamp
+category: Data Engineering
 title: Data Engineering Roadmap Tracker
 lead: 14 concepts you need to learn to become a data engineer, from loading raw files to running
   a pipeline in production.
