@@ -7,7 +7,7 @@ description: "Learn data engineering with 15 free courses and 5 paid options. Co
 image: images/posts/2025-12-10-free-data-engineering-courses/cover.png
 cover: images/posts/2025-12-10-free-data-engineering-courses/cover-illustration.png
 layout: post
-date: 2025-12-10
+date: 2026-12-09
 tags:
 - courses
 - data-engineering
@@ -57,7 +57,7 @@ Whichever course you pick, track your progress with the free Data Engineering Ro
 <td style="padding: 12px; border: 1px solid #dee2e6;">DataTalks.Club</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Free + certificate</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">9 weeks</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">12 weeks</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6;">2</td>
@@ -239,25 +239,25 @@ Our wiki has a [data engineer roadmap](/wiki/data-engineer-roadmap) and a page o
 ## 1. Data Engineering Zoomcamp
 
 <figure>
-<img src="/images/posts/2025-12-10-free-data-engineering-courses/data-engineering-zoomcamp.png" alt="Data Engineering Zoomcamp course overview" title="Data Engineering Zoomcamp" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption><p>Data Engineering Zoomcamp: A community‑driven, hands‑on bootcamp for building production‑grade data pipelines</p></figcaption>
+<img src="/images/posts/2025-12-10-free-data-engineering-courses/data-engineering-zoomcamp.png" alt="Data Engineering Zoomcamp 2027 course page" title="Data Engineering Zoomcamp" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<figcaption><p>Data Engineering Zoomcamp 2027: a free, community‑driven course for building production‑grade data pipelines</p></figcaption>
 </figure>
 
 1. **Platform:** DataTalks.Club (GitHub/Slack)
 2. **Provider:** DataTalks.Club community
 3. **Level:** Intermediate (beginner‑friendly)
-4. **Prerequisites:** Comfort with the command line and basic SQL; Python experience helpful but not mandatory.
-5. **Key topics covered:** Infrastructure & prerequisites; workflow orchestration; data warehousing; analytics engineering; batch & stream processing; capstone project.
-6. **Tools/tech stack:** Docker, PostgreSQL, GCP & Terraform, Kestra, Google Cloud Storage, BigQuery, dbt, BI tools, Apache Spark & Spark SQL, Kafka, KSQL, Faust.
+4. **Prerequisites:** Basic coding experience and familiarity with SQL; Python experience helpful but not required. No prior data engineering experience needed.
+5. **Key topics covered:** Python, SQL and ingestion; workflow orchestration; warehouses and lakehouses; analytics engineering; AI data platforms; shipping and operating data pipelines; final project. Optional workshops cover Spark, streaming with Kafka and Flink, Iceberg and Terraform.
+6. **Tools/tech stack:** Python, DuckDB, SQL, Git and uv, Parquet, Iceberg, dbt Core, Bruin, Docker, CI; optional Spark, Kafka, Flink and Terraform.
 7. **Format:** Free (open materials & certificate)
-8. **Duration:** 9‑week structured program
+8. **Duration:** 12 weeks (2027 cohort starts Monday, 18 January 2027), or self‑paced anytime
 9. **Certificate:** Free certificate after completion
 
 [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is a free, community‑driven, hands‑on course that teaches how to build production‑grade data pipelines. Learners work through weekly modules, collaborate via Slack and complete a capstone project; the course emphasizes practical skills and portfolio building.
 
 It's a free alternative to a data engineering bootcamp. The [course docs](/docs/courses/data-engineering-zoomcamp/) cover the modules, homework, project rules and certificate.
 
-> Learn necessary skills to become a data engineer in 9 weeks and build production-grade data pipelines. [Register now](https://datatalks.club/courses/de-zoomcamp) to join the course and stay updated.
+> Learn the skills to become a data engineer in 12 weeks and build production-grade data pipelines. [Register for the 2027 cohort](https://datatalks.club/courses/de-zoomcamp#register) to join the course and stay updated.
 
 ## 2. IBM Data Engineering Professional Certificate
 
@@ -486,7 +486,7 @@ It's a free alternative to a data engineering bootcamp. The [course docs](/docs/
 
 
 
-[AI: Advanced Data Engineering](https://www.edx.org/learn/computer-science/pragmatic-ai-labs-open-source-llmops-2) by Pragmatic AI Labs is a advanced course that teaches how to design and optimize data pipelines at enterprise scale using modern message‑queuing and database technologies, with hands‑on labs for practicing each concept.
+[AI: Advanced Data Engineering](https://www.edx.org/learn/computer-science/pragmatic-ai-labs-advanced-data-engineering) by Pragmatic AI Labs is a advanced course that teaches how to design and optimize data pipelines at enterprise scale using modern message‑queuing and database technologies, with hands‑on labs for practicing each concept.
 
 ## 13. DelftX: AI Skills for Engineers - Data Engineering and Data Pipelines by Delft University of Technology (TU Delft)
 
@@ -577,7 +577,7 @@ It's a free alternative to a data engineering bootcamp. The [course docs](/docs/
 8. **Duration:** 39 hours; 4 courses & 4 projects
 9. **Certificate:** Udacity Nanodegree
 
-[Data Engineering with AWS Nanodegree](https://www.udacity.com/course/data-engineer-nanodegree--nd027) by Udacity is a project‑based program that trains learners to design data models, build data warehouses and lakes and automate pipelines on AWS using Airflow and Spark.
+[Data Engineering with AWS Nanodegree](https://www.udacity.com/course/data-engineering-with-aws--nd027) by Udacity is a project‑based program that trains learners to design data models, build data warehouses and lakes and automate pipelines on AWS using Airflow and Spark.
 
 ### 3. Data Engineering with Microsoft Azure Nanodegree
 
@@ -605,7 +605,7 @@ It's a free alternative to a data engineering bootcamp. The [course docs](/docs/
 8. **Duration:** 4 months at 5 hrs/week (22 courses & 12 projects)
 9. **Certificate:** Dataquest career‑path certificate
 
-[Data Engineer Career Path](https://www.dataquest.io/path/data-engineering/) by Dataquest is a structured, project‑based path that takes learners from Python basics through building data pipelines and processing large datasets, with guided projects to build a portfolio.
+[Data Engineer Career Path](https://www.dataquest.io/path/data-engineer/) by Dataquest is a structured, project‑based path that takes learners from Python basics through building data pipelines and processing large datasets, with guided projects to build a portfolio.
 
 ### 5. AWS Certified Data Engineer - Associate
 
