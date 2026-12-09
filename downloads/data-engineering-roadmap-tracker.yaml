@@ -1,75 +1,138 @@
 # The Data Engineering Roadmap Tracker: a printable worksheet, drawn as a PDF
 # by the website at /downloads/data-engineering-roadmap-tracker.pdf.
-# The modules follow the six core modules of the 2027 Data Engineering Zoomcamp.
+# One block per concept, in the order of the Data Engineer Roadmap wiki page
+# and the 2027 Data Engineering Zoomcamp.
 course_slug: de-zoomcamp
-category: Data Engineering
-eyebrow: DataTalks.Club · Data Engineering Roadmap · 2027
 title: Data Engineering Roadmap Tracker
-lead: >-
-  Six modules that take you from raw files to a pipeline you can ship and run.
-  Use it next to the free Data Engineering Zoomcamp or any course you take.
+lead: 14 concepts you need to learn to become a data engineer, from loading raw files to running
+  a pipeline in production.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: Python, SQL, and Ingestion
-  focus: Load raw data from files and an API, and query it with SQL.
+- title: SQL
+  focus: Query tables and check that the data in them is correct.
   checks:
-  - I write joins, aggregations, and window functions without looking them up.
-  - I load an API source with pagination and retries into DuckDB.
-  - I check raw data for row counts, nulls, and duplicates before I transform it.
-  task: >-
-    Ingest one month of NYC taxi trips and the zone lookup into DuckDB with a
-    script managed by uv and Git, then write three SQL checks on the raw table.
+  - I can join two tables.
+  - I can group rows and aggregate them.
+  - I can write a window function without looking up the syntax.
+  - I can check a table for nulls and duplicate keys.
+  task: Load one month of NYC taxi trips and the zone lookup table into DuckDB. Join them,
+    then rank the zones by number of trips with a window function.
+- title: Python for Data
+  focus: Write scripts that read data files and load them into a database.
+  checks:
+  - I can load a CSV or Parquet file into a database.
+  - I can manage the dependencies of a project with uv.
+  - I can keep my code in Git.
+  - I can test a function with pytest.
+  task: Write a script that downloads one month of taxi trips and loads it into DuckDB. Add
+    one pytest test for a function in the script.
+- title: Ingestion from APIs
+  focus: Load data from an API that returns results in pages and sometimes fails.
+  checks:
+  - I can load every page of a paginated API.
+  - I can retry a request that failed.
+  - I can store raw records together with the time I loaded them.
+  task: Load a paginated public API into a raw DuckDB table with dlt or plain Python. Add
+    a load timestamp to every row.
+- title: Data Modeling
+  focus: Decide which tables you need and what one row in each of them means.
+  checks:
+  - I can explain the difference between OLTP and OLAP databases.
+  - I can define the grain of every table I build.
+  - I can design a star schema with fact and dimension tables.
+  task: Draw a star schema for the taxi data with one fact table and two dimension tables.
+    Write the grain next to each table.
 - title: Workflow Orchestration
-  focus: Run the pipeline on a schedule, in order, and rerun it safely.
+  focus: Run the steps of a pipeline on a schedule and in the right order.
   checks:
-  - I can explain the tasks, dependencies, and schedule of my pipeline.
-  - A rerun of any task leaves the same rows, with no duplicates.
-  - I find why a run failed from its logs and backfill the missing data.
-  task: >-
-    Schedule the taxi ingestion monthly, break one run on purpose, then fix it
-    and backfill the missing month.
-- title: Warehouses and Lakehouses
-  focus: Choose where data lands, and what it costs to query it.
+  - I can split a pipeline into tasks and set the order they run in.
+  - I can run a pipeline on a schedule.
+  - I can pass a parameter to a run, such as the month to load.
+  - I can set retries for a task that calls an external service.
+  task: Schedule the taxi ingestion to run every month in an orchestrator such as Kestra or
+    Airflow. Pass the month to load as a parameter.
+- title: Reruns and Backfills
+  focus: Run a pipeline again without creating duplicates, and load the months it missed.
   checks:
-  - I can say when a warehouse, a lake, or a lakehouse fits a project.
-  - I query Parquet files in object storage and read the query plan.
-  - I can explain Iceberg snapshots and what a catalog adds.
-  task: >-
-    Write the trips to Parquet as an Iceberg table, then compare the plan and
-    cost of one query before and after partitioning.
-- title: Analytics Engineering
-  focus: Turn raw tables into tested models that answer business questions.
+  - I can rerun a task without creating duplicate rows.
+  - I can find out why a run failed by reading its logs.
+  - I can backfill several past months.
+  task: Break one run on purpose, find the cause in the logs, and fix it. Backfill the missing
+    month, then rerun it and check that the row count stays the same.
+- title: Data Warehouses
+  focus: Store data for analytics and keep queries cheap.
   checks:
-  - I can name the grain of every fact and dimension I build.
-  - I build sources, staging models, and marts in dbt, with tests.
-  - I add an incremental model and a source freshness check.
-  task: >-
-    Build a dbt project with one fact table, two dimensions, and a mart, tested
-    with unique, not_null, and accepted_values.
-- title: AI Data Platform
-  focus: Track assets and lineage, and work with AI agents without losing control.
+  - I can explain when to use a warehouse, a lake, or a lakehouse.
+  - I can read a DuckDB query plan.
+  - I can read the column statistics of a Parquet file.
+  - I can explain what makes a query on object storage expensive.
+  task: Write the trips to Parquet files partitioned by month. Run one query on the partitioned
+    files and on the unpartitioned ones, then compare the query plans.
+- title: Data Lakes and Lakehouses
+  focus: Keep data as files in object storage and query it there.
   checks:
-  - I build an asset pipeline and read its lineage.
-  - I use an AI agent to diagnose a failed run, and review its change before merging.
-  - I publish a dataset with a description and checks an AI application can trust.
-  task: >-
-    Break one asset, let an agent propose a fix, review the diff, and write down
-    what you accepted and what you rejected.
-- title: Shipping and Operating Data Pipelines
-  focus: Package, test, deploy, and monitor the pipeline like production code.
+  - I can query Parquet files in object storage.
+  - I can explain what a lakehouse adds to a data lake.
+  - I can explain what an Iceberg snapshot is.
+  - I can explain what a catalog does.
+  task: Write the trips to object storage as an Iceberg table. Update some rows, then query
+    the table as it was before the update.
+- title: Analytics Engineering with dbt
+  focus: Turn raw tables into models that answer business questions.
   checks:
-  - My job runs in a Docker container with one command.
-  - Every pull request runs the tests in CI.
-  - My scheduled job is monitored, and I know how to recover a failed run.
-  task: >-
-    Add a CI workflow that tests the pipeline on each pull request, and deploy
-    the container as a scheduled job that alerts you when it fails.
-closing: >-
-  When all six modules are done, join the mini tasks into one end-to-end
-  project. That is your portfolio piece and the Zoomcamp final project.
+  - I can declare a source and build a staging model on top of it.
+  - I can build a data mart from staging models.
+  - I can write an incremental model.
+  - I can document a model and its columns.
+  task: Build a dbt project with staging models, one fact table, and two dimension tables.
+    Add a mart with monthly revenue by zone.
+- title: Data Quality Tests
+  focus: Catch bad data before the people who use it do.
+  checks:
+  - I can test a column for nulls, duplicates, and unexpected values.
+  - I can test that a key in one table exists in another table.
+  - I can add a freshness check to a source.
+  - I can make the pipeline stop when a test fails.
+  task: Add tests to every dbt model and a freshness check to the source. Break the data on
+    purpose and check that the run fails.
+- title: Lineage and AI Agents
+  focus: See how data flows through the pipeline, and let AI agents help without losing control.
+  checks:
+  - I can define a pipeline as a set of assets.
+  - I can read a lineage graph to see what a change affects.
+  - I can use an AI agent to find out why a run failed.
+  - I can review a change made by an agent before I merge it.
+  task: Break one asset and ask an AI agent to propose a fix. Review the diff and write down
+    which changes you kept and which you rejected.
+- title: Docker
+  focus: Package the pipeline so it runs the same way on any machine.
+  checks:
+  - I can write a Dockerfile for a pipeline.
+  - I can start a pipeline and its database with one Docker Compose command.
+  - I can pass settings and secrets through environment variables.
+  task: Build a Docker image for the pipeline. Run it together with Postgres using Docker
+    Compose.
+- title: CI/CD
+  focus: Test every change automatically before it reaches the main branch.
+  checks:
+  - I can run the tests on every pull request with GitHub Actions.
+  - I can build and publish a Docker image on every merge to main.
+  task: Add a GitHub Actions workflow that runs pytest and the dbt tests on every pull request.
+    Add a job that builds the Docker image on every merge to main.
+- title: Monitoring and Recovery
+  focus: Know when the pipeline fails, and get it running again.
+  checks:
+  - I can set up an alert for a failed scheduled run.
+  - I can check data freshness and row counts after each run.
+  - I can write down the steps to recover a failed run.
+  task: Deploy the container as a scheduled job that alerts you when it fails. Write the recovery
+    steps in the README.
+closing: When every item is ticked, combine the mini tasks into one end-to-end project for
+  your portfolio. The free Data Engineering Zoomcamp teaches all 14 concepts in six modules
+  and ends with a project like this one.
 links:
 - label: Data Engineer Roadmap
   url: https://datatalks.club/wiki/data-engineer-roadmap
