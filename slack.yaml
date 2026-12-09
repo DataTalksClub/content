@@ -68,12 +68,12 @@ steps:
       yourself.
   - title: Get approved
     body: >-
-      Course participants are approved automatically. Otherwise the community
-      team reviews your request, and a member who knows you can vouch for you.
+      The community team reviews every request. A Slack member who knows you
+      can vouch for you.
   - title: Join the workspace
     body: >-
-      Get your single-use invitation on your request page, join, and pick the
-      channels you want. The invitation expires after seven days.
+      Get your single-use invitation by email or on your request page, join,
+      and pick the channels you want. The invitation expires after 24 hours.
 faq:
   - question: Is it free?
     answer: >-
@@ -81,8 +81,8 @@ faq:
       you access to the courses and homework.
   - question: Do I need to be taking a course?
     answer: >-
-      No. Anyone who works with data or wants to learn can join. If you are
-      taking a course, your request is approved automatically.
+      No. Anyone who works with data or wants to learn can join. Course
+      participants request access the same way.
   - question: What are the rules?
     answer: >-
       Ask in public channels rather than in direct messages, post each question
@@ -98,12 +98,13 @@ faq:
       habits and channels.
   - question: My invitation doesn't work. What now?
     answer: >-
-      Use the [help form](https://airtable.com/shrhUBN51Jy10fjJq) and the
-      community team will reply with the next step.
+      Open your [request page](/community/slack/). If the invitation expired
+      while your approval stands, get a new one there. Otherwise use the
+      contact link on that page and the community team will help.
   - question: I'm already a member. Can I invite someone?
     answer: >-
       Yes. [Create a member invitation](/community/slack/invite/) and share it
       privately. You vouch for that person with your own reputation, so invite
       only people you know.
 close_title: Join 100,000+ peers in Slack
-close_text: Request access with your free account. Course participants are approved automatically.
+close_text: Request access with your free account. The community team reviews every request.
