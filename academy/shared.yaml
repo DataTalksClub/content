@@ -103,13 +103,13 @@ faq:
   - question: Who Is This For, and Who Is It Not For?
     answer: For developers with 2+ years of programming experience who live and work in Germany, whether you are laid off, in your notice period, job hunting or employed and upskilling. It is not for beginners and does not start with basics like Git or Docker, and it does not fit if you can only study in the evenings.
   - question: When Does the Next Cohort Start?
-    answer: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+    answer: 'April 2027. Join the waitlist and you hear first when applications open.'
   - question: How Much Time Does It Take?
-    answer: 'It is full-time: Monday to Friday, 09:00 to 16:30 Berlin time, live, for 3 months (13 weeks). You need to be available for the full schedule.'
+    answer: 'Full-time: Monday to Friday, 09:00 to 16:30 Berlin time, live, for 3 months (13 weeks). You need to be available for the full schedule.'
   - question: Is It Online or in Berlin?
     answer: Berlin or live online. Online participants join live on the same Monday to Friday schedule. After you join the waitlist you can say which one you prefer.
   - question: Can the Agentur für Arbeit or the Jobcenter Pay for It?
-    answer: 'The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that can pay the course fees for further training. Bildungsgutschein funding for both programs is coming soon. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
+    answer: 'Soon. Bildungsgutschein funding for both programs is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
   - question: Do I Need a Powerful Computer or a GPU?
     answer: No, a laptop with internet access is enough. Coding agents and the applications you build send API requests to model providers.
   - question: Do You Cover Job Search and Portfolio?
