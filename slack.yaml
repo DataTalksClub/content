@@ -11,49 +11,52 @@ benefits_intro: >-
   The workspace has channels for every course, for careers, for data topics and
   for local meetups. This is what members use them for.
 benefits:
+  # Each card names exactly three channels and its body fits two lines on a
+  # desktop card (about 95 characters), so the cards in a row stay level.
   - title: Get answers from practitioners
     body: >-
-      Ask about data science, ML, data engineering or MLOps in the topic
-      channels. Answers stay public, so they help the next person with the same
-      question too.
+      Ask about data science, ML, engineering or leading a team. Everyone can
+      read the answers.
     channels:
       - "#datascience"
       - "#engineering"
+      - "#leading-data-teams"
   - title: Take a course with others
     body: >-
-      Every Zoomcamp has its own channel for cohort announcements, homework
-      discussions and peer support.
+      Each Zoomcamp has a channel for homework questions, announcements and
+      peer support.
     channels:
       - "#course-data-engineering"
       - "#course-ml-zoomcamp"
       - "#course-llm-zoomcamp"
   - title: Grow your career
     body: >-
-      Find job postings, get help with your job search, and ask about switching
-      into a data role or getting better at work.
+      Find job postings, get help with your job search and ask how to move into
+      data or grow at work.
     channels:
       - "#jobs"
       - "#job-search"
       - "#career-questions"
   - title: Learn beyond the courses
     body: >-
-      Find a study group, and talk about books with the people who wrote them
-      in Book of the Week.
+      Join a study group, discuss books with their authors and discover
+      articles others recommend.
     channels:
       - "#learning-groups"
       - "#book-of-the-week"
+      - "#interesting-content"
   - title: Share your work
     body: >-
-      Post your projects and articles, discover what others built, and find
-      events from DataTalks.Club and other communities.
+      Post your projects, articles and social posts. Find events from us and
+      other communities.
     channels:
       - "#shameless-promotion"
-      - "#interesting-content"
+      - "#shameless-social"
       - "#events"
   - title: Meet people near you
     body: >-
       Regional channels organise in-person meetups. If your country has no
-      channel yet, you can create one.
+      channel yet, create one.
     channels:
       - "#meetings-uk"
       - "#meetings-germany"
@@ -62,18 +65,20 @@ start_here: >-
   New here? Say hi in #welcome, read #announcements, then join your course
   channel.
 steps:
+  # Each body fits three lines in the desktop three-column row (about 80
+  # characters), so the three steps end level.
   - title: Request access
     body: >-
       Sign in with your free DataTalks.Club account and tell us a little about
       yourself.
   - title: Get approved
     body: >-
-      The community team reviews every request. A Slack member who knows you
-      can vouch for you.
+      The community team reviews every request. A member you know can vouch for
+      you.
   - title: Join the workspace
     body: >-
-      Get your single-use invitation by email or on your request page, join,
-      and pick the channels you want. The invitation expires after 24 hours.
+      Join with the single-use invitation we email you. It expires after 24
+      hours.
 faq:
   - question: Is it free?
     answer: >-
