@@ -162,7 +162,7 @@ cover/preview.
 
 Local media references may use `images/...` or `/images/...`. They must resolve
 to a regular, non-symlink file below the matching `images/posts`,
-`images/podcast`, or `images/books` root. Only lowercase GIF, JPEG, PNG, and safe
+`images/podcast`, or `images/books` root. Only lowercase GIF, JPEG, PNG, WebP, and safe
 SVG files are accepted. Validation fails on missing media, traversal or encoded
 traversal, filesystem paths, ambiguous query/fragment spellings, backslashes,
 wrong roots, unsupported/double extensions, mismatched signatures, unsafe SVG,
