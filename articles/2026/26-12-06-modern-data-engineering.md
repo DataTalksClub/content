@@ -14,9 +14,9 @@ tags:
 datepublished: '2026-12-06'
 ---
 
-I'm running a series of free live sessions called Modern Data Engineering.
+I'm running a series of free live sessions called [Modern Data Engineering](https://datatalks.club/events/series/modern-data-engineering).
 
-The first one is on Monday, December 14, 2026. Each session has its own page where you can register.
+The first one is on Monday, December 14, 2026. You can sign up once for the whole series, or register for individual sessions below.
 
 This page lists all the sessions. After each one, I'll add the recording here.
 
@@ -37,7 +37,7 @@ The sessions walk through what I found. We'll read some of the ads together.
 
 ## The sessions
 
-All times are CET (Berlin). All sessions are free and live.
+All times are CET (Berlin). All sessions are free and live. You can [register for all sessions at once](https://datatalks.club/events/series/modern-data-engineering) or pick individual ones below:
 
 - Monday, December 14, 2026, 11:00 to 12:00. [What Does a Data Engineer Do?](https://datatalks.club/events/481/what-does-a-data-engineer-do)
 - Monday, January 11, 2027, 11:00 to 12:00. [Data Engineering Job Market and Skills in 2027](https://datatalks.club/events/483/data-engineering-job-market-and-skills-in-2027)
