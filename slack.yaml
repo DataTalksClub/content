@@ -73,11 +73,11 @@ steps:
       yourself.
   - title: Get approved
     body: >-
-      The community team reviews every request. A member you know can vouch for
-      you.
+      Ask a member to vouch, or submit a post from your verified LinkedIn
+      profile.
   - title: Join the workspace
     body: >-
       Join with the single-use invitation we email you. It expires after 24
       hours.
 close_title: Join 100,000+ peers in Slack
-close_text: Request access with your free account. The community team reviews every request.
+close_text: Request access with your free account and choose how to get approved.
