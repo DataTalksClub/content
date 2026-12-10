@@ -1,84 +1,143 @@
 # The MLOps Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
-# by the website at /downloads/mlops-zoomcamp-roadmap-tracker.pdf.
-# The modules follow the six modules of the self-paced MLOps Zoomcamp (last run as the 2025 cohort).
+# by the website for /resources/mlops-zoomcamp-roadmap-tracker.
+# One block per concept, in the order of the six modules of the
+# self-paced MLOps Zoomcamp.
 course_slug: mlops-zoomcamp
 category: MLOps
-eyebrow: DataTalks.Club · MLOps Zoomcamp Roadmap · Self-paced
 title: MLOps Zoomcamp Roadmap Tracker
-lead: >-
-  Six modules that take a ride duration model from a notebook to a tracked,
-  deployed, monitored, and tested service. Use it next to the free MLOps
-  Zoomcamp or any course you take.
+page_lead: If you can train a model and want to learn how to run it in production, start here.
+  Use the tracker to check which MLOps skills you already have and which ones to learn next.
+lead: 14 concepts you need to learn to run machine learning models in production, from tracking
+  experiments to monitoring and CI/CD.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: Introduction and Baseline Model
-  focus: Set up your environment and train a first ride duration model on NYC taxi data.
+- title: Baseline Model
+  focus: Train a first model so you have something to track, deploy, and monitor.
   checks:
-  - I read NYC taxi Parquet files with pandas and compute trip duration in minutes.
-  - I drop duration outliers and one-hot encode pickup and dropoff zones with DictVectorizer.
-  - I place a project on the MLOps maturity model.
-  task: >-
-    Train linear regression on January 2023 yellow taxi trips, keep rides of 1
-    to 60 minutes, and report RMSE on January and on February 2023.
-- title: Experiment Tracking and Model Registry
-  focus: Record every training run with MLflow and keep chosen models in a registry.
+  - I can read a Parquet file with pandas.
+  - I can compute the duration of a trip in minutes from its pickup and dropoff times.
+  - I can train a linear regression model and report its RMSE.
+  task: Train linear regression on one month of NYC taxi trips to predict the ride duration. Report
+    the RMSE on that month and on the next one.
+- title: MLOps Maturity Model
+  focus: Decide how much automation a model needs.
   checks:
-  - I log parameters, metrics, and artifacts to MLflow.
-  - I run an MLflow tracking server with a SQLite backend and an artifact store.
-  - I register the best run's model in the model registry and find its lineage.
-  task: >-
-    Tune a random forest with hyperopt on green taxi data, log every run to a
-    local MLflow server, and register the model with the lowest test RMSE.
-- title: Orchestration and ML Pipelines
-  focus: Turn the notebook into a parameterized training pipeline that an orchestrator runs.
+  - I can name the stages of an ML project, from design to operation.
+  - I can describe the levels of the MLOps maturity model.
+  - I can place a project on the maturity model.
+  task: Place your taxi notebook on the maturity model. Write down what it needs to move one level
+    up.
+- title: Experiment Tracking
+  focus: Record every training run so you can compare runs and repeat them.
   checks:
-  - I refactor a notebook into functions and pass the training period as CLI parameters.
-  - I map download, prepare, train, and log steps to tasks in an orchestrator such as Prefect or Airflow.
-  - I schedule the pipeline and backfill it for past months.
-  task: >-
-    Build a pipeline in the orchestrator of your choice that reads March 2023
-    yellow taxi data, trains linear regression, and logs the model to MLflow.
-- title: Model Deployment
-  focus: Serve the model as a web service, a stream consumer, or a batch job.
+  - I can log the parameters and metrics of a run to MLflow.
+  - I can run MLflow with a SQLite backend.
+  - I can compare runs in the MLflow UI.
+  task: Run a hyperparameter search for the ride duration model and log every run to MLflow. Find
+    the run with the lowest validation RMSE in the UI.
+- title: Model Registry
+  focus: Keep the chosen model versions in one place together with their history.
   checks:
-  - I choose batch, web service, or streaming for a use case.
-  - I serve predictions with Flask in Docker and load the model from the MLflow registry.
-  - I write a batch scoring script that takes year and month and writes Parquet.
-  task: >-
-    Turn the scoring notebook into a batch script with year and month
-    parameters, pin its dependencies with Pipenv, package it in Docker, and
-    score April 2023 trips.
+  - I can log a model to MLflow as an artifact.
+  - I can register a model version in the registry.
+  - I can find the run that produced a registered model.
+  - I can load a model from the registry.
+  task: Register the best model from your search. Write a new script that loads this model from
+    the registry and predicts the duration of one ride.
+- title: Training Pipelines
+  focus: Turn the notebook into a script that trains the model for any period.
+  checks:
+  - I can refactor a notebook into functions.
+  - I can pass the training month as a command-line parameter.
+  - I can name the steps of a training pipeline and what each one depends on.
+  task: Turn the taxi notebook into a script with year and month parameters. The script downloads
+    the data, trains the model, and logs it to MLflow.
+- title: Workflow Orchestration
+  focus: Run the training pipeline on a schedule.
+  checks:
+  - I can map the steps of a pipeline to tasks in an orchestrator such as Prefect or Airflow.
+  - I can schedule a pipeline to run every month.
+  - I can backfill a pipeline for past months.
+  task: Run the training script as a monthly workflow in an orchestrator of your choice. Backfill
+    it for the last three months.
+- title: Deployment as a Web Service
+  focus: Return a prediction for each request as it arrives.
+  checks:
+  - I can choose between batch, web service, and streaming deployment for a use case.
+  - I can serve predictions from a Flask endpoint.
+  - I can package the service in a Docker image.
+  - I can load the model from the MLflow registry when the service starts.
+  task: Serve the ride duration model with Flask in Docker. Send one ride to the endpoint and
+    get its predicted duration.
+- title: Batch Deployment
+  focus: Score many records in one run on a schedule.
+  checks:
+  - I can turn a scoring notebook into a script with parameters.
+  - I can write the predictions to a Parquet file.
+  - I can run the scoring script in a Docker container.
+  task: Write a script that scores all taxi trips of a given month and saves the predictions to
+    Parquet. Run it in Docker for two different months.
 - title: Model Monitoring
-  focus: Track data quality and drift for a deployed model and show it on a dashboard.
+  focus: Notice when the data or the predictions change after deployment.
   checks:
-  - I separate service health, model performance, data quality, and drift metrics.
-  - I calculate Evidently metrics for a new batch against a reference dataset.
-  - I store metrics in PostgreSQL and chart them in Grafana.
-  task: >-
-    Compute daily Evidently metrics for March 2024 green taxi data, including the
-    median fare, store them in PostgreSQL, and add a Grafana panel for them.
-- title: Best Practices
-  focus: Make the service easy to test, review, and deploy with automation.
+  - I can tell service health, model performance, data quality, and drift metrics apart.
+  - I can save a reference dataset to compare new data with.
+  - I can compute drift and data quality metrics with Evidently.
+  task: Use one month of taxi trips as the reference. Compute Evidently metrics for each day of
+    the next month and find the day with the most drift.
+- title: Monitoring Dashboards
+  focus: Keep the monitoring metrics over time and show them on a dashboard.
   checks:
-  - I split I/O from logic and unit test it with pytest.
-  - I run an integration test against S3 mocked by LocalStack in Docker Compose.
-  - I run linting, tests, and a Terraform plan in GitHub Actions on every pull request.
-  task: >-
-    Refactor your batch script from the deployment module, unit test its data
-    preparation, and write an integration test that reads and writes Parquet on
-    LocalStack S3.
-closing: >-
-  When all six modules are done, join the mini tasks into one end-to-end project
-  on a dataset other than NYC taxi: tracking, a pipeline, deployment,
-  monitoring, and tests. That is your portfolio piece and the Zoomcamp final
-  project, graded by three peers whose projects you review too.
+  - I can store monitoring metrics in PostgreSQL.
+  - I can chart the metrics in Grafana.
+  - I can save a Grafana dashboard as a JSON file.
+  - I can debug a metric with an Evidently report.
+  task: Start PostgreSQL and Grafana with Docker Compose. Store the daily metrics of the taxi
+    model in PostgreSQL and add a Grafana panel for each one.
+- title: Testing
+  focus: Check that the code still works after every change.
+  checks:
+  - I can separate the model logic from the code that reads and writes data.
+  - I can write a unit test with pytest.
+  - I can write an integration test that runs the service in Docker Compose.
+  - I can test code that uses AWS services with LocalStack.
+  task: Write unit tests for the data preparation of the batch script. Add an integration test
+    that reads and writes Parquet files on LocalStack S3.
+- title: Code Quality
+  focus: Keep the code consistent with automatic checks.
+  checks:
+  - I can format code with Black and isort.
+  - I can lint code with Pylint.
+  - I can run the checks before every commit with pre-commit hooks.
+  - I can give common commands a name in a Makefile.
+  task: Add Pylint, Black, and isort to the taxi project. Run them together with the tests from
+    one make command and from a pre-commit hook.
+- title: Infrastructure as Code
+  focus: Describe cloud resources in files so you can create them again.
+  checks:
+  - I can describe a cloud resource in Terraform.
+  - I can read a Terraform plan before I apply it.
+  - I can reuse configuration with Terraform modules.
+  task: Describe an S3 bucket for the predictions of the batch script in Terraform. Run terraform
+    plan and read what it would create.
+- title: CI/CD
+  focus: Test every change automatically and deploy it after the merge.
+  checks:
+  - I can run the tests on every pull request with GitHub Actions.
+  - I can run terraform plan on every pull request.
+  - I can build and publish a Docker image after a merge to main.
+  task: Add a GitHub Actions workflow that runs the linters and tests of the taxi project on every
+    pull request. Add a job that builds the Docker image after a merge to main.
+closing: When every item is ticked, repeat the path on a dataset other than NYC taxi and build
+  one end-to-end project for your portfolio. The free MLOps Zoomcamp teaches all 14 concepts in
+  six modules and ends with a project like this one.
 links:
 - label: MLOps Zoomcamp (free)
   url: https://datatalks.club/courses/mlops-zoomcamp
 - label: MLOps Zoomcamp on GitHub
   url: https://github.com/DataTalksClub/mlops-zoomcamp
-- label: 'MLOps Zoomcamp: course guide'
+- label: MLOps Zoomcamp course guide
   url: https://datatalks.club/blog/mlops-zoomcamp.html

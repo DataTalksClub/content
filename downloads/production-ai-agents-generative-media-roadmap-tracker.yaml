@@ -1,63 +1,157 @@
 # The AI Agents for Generative Media Roadmap Tracker: a printable worksheet, drawn
-# as a PDF by the website at /downloads/production-ai-agents-generative-media-roadmap-tracker.pdf.
-# The modules follow the four modules of the 2026 Production AI Agents for Generative Media course.
+# as a PDF by the website for /resources/production-ai-agents-generative-media-roadmap-tracker.
+# One block per concept, in the order of the four modules of the
+# 2026 Production AI Agents for Generative Media course.
 course_slug: production-ai-agents-generative-media
 category: AI Engineering
-eyebrow: DataTalks.Club · Production AI Agents for Generative Media Roadmap · 2026
 title: AI Agents for Generative Media Roadmap Tracker
-lead: >-
-  Four modules that take you from one generated image to a media factory that
-  runs on serverless GPUs and reports what each asset costs. Use it next to the
-  free Production AI Agents for Generative Media course or any course you take.
+page_lead: If you can build an LLM agent and want it to generate images, video, and audio on GPUs
+  without wasting money, start here. Use the tracker to check which skills you already have and
+  what you need to learn next.
+lead: 16 concepts you need to learn to build AI agents that generate images, video, and audio
+  on serverless GPUs.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: Consistent Media on Serverless GPUs
-  focus: Run image, video, and audio models on serverless GPUs and measure what one asset costs.
+- title: Generative Media Models
+  focus: Pick a model for each asset by its size, speed, quality, and licence.
   checks:
-  - I deploy a model as an Endpoint, generate from a notebook, and stop it when I'm done.
-  - I keep weights, secrets, and outputs out of my GPU container image.
-  - I split a run into startup, model load, and generation time, and turn them into cost per asset.
-  task: >-
-    Generate 10 assets in one run with an open model, record startup, load, and
-    per-asset times, and compute your self-host breakeven against a per-call
-    API.
-- title: Multi-Agent Media Workflows
-  focus: Give an agent GPU models as tools and add a reviewer that sends weak assets back.
+  - I can name an open model for images, video, speech, and music.
+  - I can check how much GPU memory a model needs.
+  - I can check what the licence of a model allows.
+  - I can explain why video costs more than images.
+  task: Plan an animated Christmas card for one child with an illustration, a spoken greeting,
+    a jingle, and a short clip. Write down the model, the GPU, and the licence for each asset.
+- title: Consistent Media
+  focus: Get the same result twice and keep one character the same across assets.
   checks:
-  - I build a PydanticAI agent with image and video tools and read every tool call.
-  - My code stops and deletes the Endpoints the agent started, even when the run breaks.
-  - I test a judge on images I labelled myself before I trust its verdicts.
-  task: >-
-    Turn your generator into an agent with a judge. Generate 5 assets with at
-    most 2 retries each, and report the pass rate and the cost per accepted
-    asset.
-- title: Batch Media Generation at Scale
-  focus: Fan out a batch over parallel spot Jobs, survive interruptions, and control cost.
+  - I can reproduce an image with the same settings and seed.
+  - I can explain why a seed doesn't keep a character the same in a new scene.
+  - I can keep a character the same with a reference image.
+  task: Generate one card illustration twice with the same seed and compare the two images. Change
+    the scene in the prompt, keep the seed, and write down what changed.
+- title: Serverless GPU Endpoints
+  focus: Run a model behind a URL and pay only while it runs.
   checks:
-  - I split records across parallel Jobs and track which ones completed.
-  - I save progress after each record and resume a killed run with the same run_id.
-  - Every run has a spending limit, Job timeouts, and a minimum acceptance rate.
-  task: >-
-    Run 200 records over 10 spot Jobs, cancel one Job halfway, resume, and
-    report total cost, cost per accepted asset, p95 time per asset, and the
-    records redone.
-- title: Evaluation, Observability, and Production
-  focus: Measure asset quality, trace each record, and decide if the factory is ready to ship.
+  - I can deploy an image model as an Endpoint.
+  - I can generate an image from a notebook through the Endpoint.
+  - I can stop the Endpoint when I'm done.
+  - I can explain what an Endpoint costs while it serves no requests.
+  task: Deploy the Sana model as an Endpoint on Nebius Serverless AI. Generate the illustration
+    for the first card from a notebook, then stop the Endpoint.
+- title: Containers for Generative AI
+  focus: Package a GPU worker and keep large or secret files out of the image.
   checks:
-  - I compare judge verdicts with human labels on a golden set and set a quality baseline.
-  - I trace a run with MLflow and compute success rate, p95 time, and cost per accepted asset.
-  - I set a per-run SLO, check a run against it, and make a go or no-go call.
-  task: >-
-    Check your judge against a labelled golden set, trace a 10-record run in
-    MLflow, and write an SLO with a pass or fail result and your go or no-go call.
-closing: >-
-  When all four modules are done, join the mini tasks into your capstone: an
-  agent with two or more GPU media models, async Jobs that resume, assets in
-  object storage, evals, tracing, an SLO, and a cost report. Three peers score
-  it on an 8-area rubric.
+  - I can choose a base image that works on a GPU host.
+  - I can keep model weights out of the image.
+  - I can keep secrets out of the image.
+  task: Write a Dockerfile for the worker that generates the cards. Download the weights when
+    the worker starts and write the outputs to a bucket.
+- title: Serving and Batch Inference
+  focus: Choose between an Endpoint that answers requests and a Job that goes through a dataset.
+  checks:
+  - I can explain when to use an Endpoint and when to use a Job.
+  - I can run a generation pipeline as one GPU Job.
+  - I can write the results of a Job to an Object Storage bucket.
+  task: Run the card pipeline for the first 10 children in kids.csv as one GPU Job. Find the cards
+    in the bucket.
+- title: Cost per Asset
+  focus: Measure where the time of a run goes and what one asset costs.
+  checks:
+  - I can split a run into startup, model loading, and generation time.
+  - I can turn these times into a cost per asset.
+  - I can compute how many assets I need for self-hosting to be cheaper than a per-call API.
+  - I can compare the cost of a run on regular and spot GPUs.
+  task: Take the timings of your 10-card Job. Compute the fixed cost of the run and the cost per
+    card. Compare it with the price of a per-call API for the same model.
+- title: Media Agents
+  focus: Give an agent media models as tools and see what it does with them.
+  checks:
+  - I can build a PydanticAI agent with an image tool and a video tool.
+  - I can print every tool call the agent makes.
+  - I can let the agent look at an image before it makes a video from it.
+  task: Give a PydanticAI agent the image tool and the video tool. Ask it for one animated card
+    and read the tool calls it made.
+- title: GPUs as Agent Tools
+  focus: Let the agent start the GPUs it needs while your code controls what costs money.
+  checks:
+  - I can give an agent tools to start and stop a GPU Endpoint.
+  - I can stop every Endpoint and Job in code when a run breaks.
+  - I can generate several image options in one Job so the model loads once.
+  - I can tell a preempted spot Job from a failed one.
+  task: Let the agent start a Sana Endpoint, generate the first frame of the card, and stop the
+    Endpoint. Break the run on purpose and check that nothing is left running.
+- title: Image Judges
+  focus: Review each image before it becomes an expensive video.
+  checks:
+  - I can write a brief as a list of what an image must show and must not show.
+  - I can build a judge agent that returns PASS or RETRY with a fix for the prompt.
+  - I can test a judge on images I labelled myself.
+  - I can enforce in code that only an image that passed becomes a video.
+  task: Label four card images yourself and count how many the judge gets right. Generate 5 cards
+    with at most 2 retries each and report the pass rate.
+- title: Parallel Batch Jobs
+  focus: Generate assets for many records by splitting them across Jobs.
+  checks:
+  - I can submit a GPU Job and check its status.
+  - I can split a batch of records across parallel Jobs.
+  - I can track which records completed.
+  task: Split the first 100 children in kids.csv across 10 parallel Jobs. List the records that
+    completed and the records that failed.
+- title: Spot GPUs and Resuming
+  focus: Use cheaper GPUs that the provider can take back, and continue where the run stopped.
+  checks:
+  - I can run a batch on spot GPUs.
+  - I can save progress after each completed record.
+  - I can resume an interrupted run with the same run_id.
+  task: Cancel one of the Jobs halfway and submit it again with the same run_id. Count the cards
+    that were done before the interruption and the cards that were generated twice.
+- title: Cost Optimization
+  focus: Lower the cost of the assets you can use, not of every asset you generate.
+  checks:
+  - I can compare one record per Job with several records per model load.
+  - I can compute the cost per accepted asset.
+  - I can predict the cost of a run before I launch it.
+  task: Generate 10 cards with one record per Job and 10 cards in one Job. Pick the configuration
+    with the lower cost per accepted card.
+- title: Run Limits
+  focus: Stop a run before it spends too much or produces too many bad assets.
+  checks:
+  - I can set a spending limit for a run.
+  - I can set a timeout on every Job.
+  - I can set a minimum acceptance rate.
+  - I can check that a run stops when it breaks a limit.
+  task: Run all 200 cards with a budget, Job timeouts, and a minimum acceptance rate. Then break
+    one limit on purpose and check that the run stops.
+- title: Media Quality Evaluation
+  focus: Measure how good the generated assets are.
+  checks:
+  - I can build a golden set of briefs with human labels.
+  - I can compare the verdicts of the judge with the human labels.
+  - I can set a quality baseline for a run.
+  task: Label a sample of cards from your run by hand. Compare your labels with the verdicts of
+    the judge. Write down the pass rate as your baseline.
+- title: Tracing with MLflow
+  focus: See what each record cost and why it took that long.
+  checks:
+  - I can trace a media generation run with MLflow.
+  - I can find the slowest step of one record in its trace.
+  - I can compute the success rate, the p95 time per asset, and the cost per accepted asset.
+  task: Trace a 10-card run with MLflow on your machine. Open the slowest card and find the step
+    that took the most time.
+- title: SLOs and the Go/No-Go Decision
+  focus: Decide with numbers if the pipeline can go to production.
+  checks:
+  - I can set targets for success rate, p95 time per asset, and cost per accepted asset.
+  - I can check a run against its targets.
+  - I can make a go or no-go decision and explain it.
+  task: Write an SLO for the 200-card run and check your last run against it. Write your go or
+    no-go decision in the README.
+closing: When every item is ticked, build the same pipeline for your own records with at least
+  two GPU media models. The free Production AI Agents for Generative Media course teaches all
+  16 concepts in four modules and ends with a project like this one.
 links:
 - label: Course page (free)
   url: https://datatalks.club/courses/production-ai-agents-generative-media

@@ -1,82 +1,145 @@
 # The LLM Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
-# by the website at /downloads/llm-zoomcamp-roadmap-tracker.pdf.
-# The modules follow the 2026 LLM Zoomcamp cohort: five core modules and the dlt workshop.
+# by the website for /resources/llm-zoomcamp-roadmap-tracker.
+# One block per concept, in the order of the seven modules of the
+# 2026 LLM Zoomcamp (five core modules and two optional ones).
 course_slug: llm-zoomcamp
 category: AI Engineering
-eyebrow: DataTalks.Club · LLM Zoomcamp Roadmap · 2026
 title: LLM Zoomcamp Roadmap Tracker
-lead: >-
-  Six modules that take you from a first RAG pipeline to an LLM application you
-  can evaluate and monitor. Use it next to the free LLM Zoomcamp or any course
-  you take.
+page_lead: If you've been building with LLMs and don't know what to learn next, start here. Use
+  the tracker to check which skills you already have and which ones are left, from RAG to monitoring.
+lead: 15 concepts you need to learn to build applications with LLMs, from a first RAG pipeline
+  to evaluation and monitoring.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: Agentic RAG
-  focus: Build a RAG pipeline with keyword search, then let the LLM decide when to search.
+- title: RAG Pipeline
+  focus: Give an LLM the documents it needs to answer a question about your data.
   checks:
-  - I build a RAG flow by hand that searches, builds a prompt from the results, and calls the LLM.
-  - I chunk long documents with a sliding window.
-  - I turn a fixed RAG pipeline into an agent with function calling and an agentic loop.
-  task: >-
-    Index the course lesson pages with minsearch, build a RAG that answers one
-    question, then give an agent a search tool and count how often it calls it.
+  - I can explain why an LLM needs context to answer questions about my data.
+  - I can build a prompt from a question and search results.
+  - I can send a prompt to an LLM through its API.
+  task: Take one question from the DataTalks.Club course FAQ. Ask an LLM with and without the
+    FAQ answer in the prompt and compare the two replies.
+- title: Keyword Search
+  focus: Find the documents that share words with the question.
+  checks:
+  - I can index documents with minsearch.
+  - I can filter search results by a field, such as the course.
+  - I can boost a field so that matches in it count more.
+  - I can keep the index on disk with sqlitesearch.
+  task: Load the course FAQ and index it with minsearch. Connect search, prompt, and LLM into
+    one function that answers a question from the FAQ.
+- title: Function Calling
+  focus: Let the LLM decide when to call your code.
+  checks:
+  - I can describe a function to an LLM as a tool.
+  - I can run the function the LLM asks for and send the result back.
+  task: Describe the FAQ search function as a tool. Ask a question and print the search query
+    the LLM chose.
+- title: The Agentic Loop
+  focus: Let the LLM call tools several times until it can answer.
+  checks:
+  - I can explain when a fixed RAG pipeline isn't enough.
+  - I can write a loop that runs until the model stops calling tools.
+  - I can read the message history of an agent run.
+  task: Turn the FAQ assistant into an agent with the search tool. Ask a question that needs two
+    searches and count the tool calls.
+- title: Embeddings
+  focus: Turn text into vectors that are close to each other when the texts mean the same.
+  checks:
+  - I can turn a text into a vector with sentence-transformers.
+  - I can compute the cosine similarity of two vectors with NumPy.
+  - I can run an embedding model with ONNX Runtime instead of PyTorch.
+  task: Compute an embedding for every FAQ record. Pick two questions that mean the same but share
+    few words, then compute their similarity.
 - title: Vector Search
-  focus: Search by meaning with embeddings, and combine vector and keyword results.
+  focus: Find documents by meaning instead of by shared words.
   checks:
-  - I turn text into embeddings and compute cosine similarity with a dot product.
-  - I run vector search with minsearch and keep vectors in sqlitesearch or PGVector.
-  - I build hybrid search with Reciprocal Rank Fusion.
-  task: >-
-    Embed chunked lesson pages with the ONNX all-MiniLM-L6-v2 model, then compare
-    keyword, vector, and hybrid results for three queries and note where they differ.
+  - I can explain when vector search finds what keyword search misses.
+  - I can run vector search with minsearch.
+  - I can store vectors in PostgreSQL with pgvector.
+  - I can replace keyword search with vector search in a RAG pipeline.
+  task: Build a vector index of the FAQ. Run three questions through keyword search and vector
+    search, then note where the results differ.
 - title: AI Orchestration with Kestra
-  focus: Run LLM calls, RAG, and agents as repeatable workflows in Kestra.
+  focus: Run LLM calls, RAG, and agents as workflows that you can repeat and look at later.
   checks:
-  - I compare a flow with and without RAG and explain why the grounded answer is better.
-  - I read token usage in the execution logs.
-  - I choose a task-based workflow over an agent when results must be repeatable and auditable.
-  task: >-
-    Run Kestra with Docker Compose, import the course flows, and run the simple
-    agent flow with short and long summaries. Compare the output tokens in the logs.
-- title: Evaluation
-  focus: Measure retrieval and answer quality with ground truth data instead of guessing.
+  - I can run Kestra locally with Docker Compose.
+  - I can generate a flow with the AI Copilot in Kestra.
+  - I can read the token usage of an agent run in Kestra.
+  - I can choose between an agent and a fixed workflow for a task.
+  task: Build a Kestra flow that answers one FAQ question with RAG. Run it once with the retrieved
+    context and once without it, then compare the answers.
+- title: Ground Truth Data
+  focus: Create questions with known answers so you can measure quality.
   checks:
-  - I generate ground truth questions for my documents with an LLM and structured output.
-  - I tune search with Hit Rate and MRR.
-  - I score RAG answers with an LLM as a judge and save agent tool-call trajectories.
-  task: >-
-    Generate ground truth questions for your documents, evaluate keyword, vector,
-    and hybrid search with Hit Rate and MRR, and keep the best one.
-- title: Data Ingestion with dlt
-  focus: Load files and APIs into DuckDB with dlt, including traces from your own agent.
+  - I can generate test questions for a document with an LLM.
+  - I can get structured output from an LLM.
+  - I can estimate the cost of generating questions for all documents.
+  task: Generate five questions for each of 100 FAQ records. Save each question with the ID of
+    the record that answers it.
+- title: Search Evaluation
+  focus: Measure how often search returns the right document.
   checks:
-  - I build a dlt pipeline from local files and from a REST API with pagination.
-  - I query the tables dlt creates from nested JSON in DuckDB.
-  - I build a marimo dashboard on top of the loaded data.
-  task: >-
-    Instrument an agent with Logfire, pull its traces into DuckDB with dlt, and
-    sum the input tokens of one agent run with SQL.
+  - I can compute Hit Rate.
+  - I can compute MRR.
+  - I can tune the boost values of a search function with these metrics.
+  task: Evaluate keyword search and vector search on your ground truth questions with Hit Rate
+    and MRR. Keep the one that scores higher.
+- title: LLM as a Judge
+  focus: Rate generated answers with an LLM when there are too many to read yourself.
+  checks:
+  - I can explain the difference between offline and online evaluation.
+  - I can write a judge prompt that rates an answer.
+  - I can save the tool calls of an agent so I can evaluate them.
+  task: Generate answers for your ground truth questions with the FAQ assistant. Rate them with
+    an LLM judge and read ten answers it marked as bad.
+- title: Chat Interface
+  focus: Let other people use the assistant.
+  checks:
+  - I can build a chat app with Streamlit.
+  - I can run the app and its database together with Docker Compose.
+  task: Build a Streamlit chat app for the FAQ assistant. Ask it five questions.
 - title: Monitoring
-  focus: See how your assistant behaves with real users, from cost and latency to feedback.
+  focus: Record what the assistant does for real users.
   checks:
-  - I log each LLM call with tokens, cost, and response time to a database.
-  - I show thumbs up and down feedback on a dashboard.
-  - I trace a RAG call with OpenTelemetry spans and query the traces with SQL.
-  task: >-
-    Add OpenTelemetry spans to your RAG, save them to SQLite with a custom
-    exporter, and chart tokens and time per span on a dashboard.
-closing: >-
-  When all six modules are done, join the mini tasks into one RAG or agent app on
-  your own dataset. Reviewers score retrieval and answer evaluation, an interface,
-  ingestion, monitoring, containerization, and reproducibility. Review three peer
-  projects to earn the certificate.
+  - I can record the tokens, cost, and response time of each LLM call.
+  - I can save conversations to PostgreSQL.
+  - I can query the saved conversations with SQL.
+  task: Save each conversation of the FAQ app to PostgreSQL with its token count, cost, and response
+    time. Find the most expensive question so far with SQL.
+- title: User Feedback
+  focus: Find out which answers helped the users.
+  checks:
+  - I can add thumbs up and thumbs down buttons to a chat app.
+  - I can save the feedback next to the conversation it belongs to.
+  - I can rate every answer automatically with an LLM judge.
+  task: Add thumbs up and thumbs down buttons to the FAQ app. Ask ten questions, rate each answer,
+    and count the thumbs down in the database.
+- title: Monitoring Dashboards
+  focus: See cost, response time, and feedback on one screen.
+  checks:
+  - I can build a dashboard in Streamlit.
+  - I can build a Grafana panel from a SQL query.
+  - I can generate synthetic data to test a dashboard.
+  task: Build a Grafana dashboard for the FAQ app with panels for cost, response time, and feedback.
+- title: Hybrid Search
+  focus: Combine keyword search and vector search to get better results than either one alone.
+  checks:
+  - I can run hybrid search in Elasticsearch.
+  - I can merge two result lists with Reciprocal Rank Fusion.
+  - I can check with Hit Rate and MRR that hybrid search improved the results.
+  task: Combine keyword search and vector search over the FAQ with Reciprocal Rank Fusion. Compare
+    its Hit Rate and MRR with each search on its own.
+closing: When every item is ticked, build one RAG or agent application on a dataset of your own.
+  Add evaluation, an interface, and monitoring to it. The free LLM Zoomcamp teaches all 15 concepts
+  in five core modules and two optional ones, and it ends with a project like this one.
 links:
 - label: LLM Zoomcamp (free)
   url: https://datatalks.club/courses/llm-zoomcamp
 - label: LLM Zoomcamp on GitHub
   url: https://github.com/DataTalksClub/llm-zoomcamp
-- label: 'LLM Zoomcamp: free LLM engineering course'
+- label: LLM Zoomcamp course guide
   url: https://datatalks.club/blog/llm-zoomcamp.html

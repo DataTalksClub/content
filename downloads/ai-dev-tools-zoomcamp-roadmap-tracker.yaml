@@ -1,78 +1,161 @@
 # The AI Dev Tools Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
-# by the website at /downloads/ai-dev-tools-zoomcamp-roadmap-tracker.pdf.
-# The modules follow the four modules of the 2026 AI Dev Tools Zoomcamp, split into six steps.
+# by the website for /resources/ai-dev-tools-zoomcamp-roadmap-tracker.
+# One block per concept, in the order of the five modules of the
+# 2026 AI Dev Tools Zoomcamp.
 course_slug: ai-dev-tools-zoomcamp
 category: AI Engineering
-eyebrow: DataTalks.Club · AI Dev Tools Zoomcamp Roadmap · 2026
 title: AI Dev Tools Zoomcamp Roadmap Tracker
-lead: >-
-  Six steps that take you from a vague idea to an app that coding agents build,
-  test, deploy, and help you run. Use it next to the free AI Dev Tools Zoomcamp
-  or any course you take.
+page_lead: If you already write code and want coding agents to do more of the work while you stay
+  in control of the result, start here. Use the tracker to check which parts of the workflow you
+  already know and what you need to learn next.
+lead: 16 concepts you need to learn to build software with AI coding agents, from writing the
+  first spec to running the app in production.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: AI-Native Developer Workflow
-  focus: Turn a vague idea into a spec and a backlog that a coding agent can build.
+- title: Spec-Driven Development
+  focus: Write down what the product does before a coding agent writes any code.
   checks:
-  - I turn a vague idea into a written spec with a chat assistant before any code exists.
-  - I give a coding agent durable project context in AGENTS.md.
-  - I split the spec into a backlog and use separate PM, engineer, and QA roles to build and check it.
-  task: >-
-    Turn "a tool for managing shared household chores" into a spec and a backlog,
-    then have a coding agent build the first tasks in Django with tests.
-- title: Full-Stack App with a Coding Agent
-  focus: Build a frontend, an API contract, a backend, and a database one step at a time.
+  - I can turn a vague idea into a written spec with a chat assistant.
+  - I can write acceptance criteria for a feature.
+  - I can list what the product won't do.
+  - I can split a spec into a backlog of small tasks.
+  task: 'Start from one sentence: an app for splitting expenses with friends. Turn it into a spec
+    with a chat assistant and save the spec in a new repository. Ask a coding agent to split it
+    into a backlog.'
+- title: Context Engineering
+  focus: Give the agent the project knowledge it needs before it starts a task.
   checks:
-  - I build a frontend prototype with all backend calls mocked in one place.
-  - I write an OpenAPI contract and implement a FastAPI backend against it, tests first.
-  - I swap the mock store for SQLite through SQLAlchemy and keep the tests passing.
-  task: >-
-    Pick an expense splitter, waitlist, Kanban board, or scoreboard. Write the spec,
-    build a mocked frontend and a FastAPI backend, and connect both to SQLite.
-- title: Integration Tests and Containers
-  focus: Prove the app works against the real stack and package it to run anywhere.
+  - I can describe a project for a coding agent in AGENTS.md.
+  - I can keep the commands for running and testing the project in AGENTS.md.
+  - I can move details into separate documents and link them from AGENTS.md.
+  task: Write AGENTS.md for the expense splitter. Start a fresh agent session and ask it how to
+    run the tests. Check that the answer comes from the file.
+- title: Agent Roles
+  focus: Split the work between a product manager, an engineer, and a QA agent so that no agent
+    checks its own code.
   checks:
-  - I turn an acceptance scenario from the spec into an API integration test on a real database.
-  - I write a Dockerfile and run the container with its port published.
-  - I run the app and PostgreSQL together with Docker Compose.
-  task: >-
-    Fork Agent Relay, add an integration test for its task flow, containerize it,
-    and run it with PostgreSQL in Docker Compose.
-- title: Deployment and CI/CD
-  focus: Ship only versions that pass the tests, and keep the old one running when they fail.
+  - I can write a role description for a product manager agent that grooms tasks.
+  - I can write a role description for a QA agent that answers PASS or FAIL.
+  - I can give an agent a goal so that it keeps working until the work is done.
+  - I can run the main session as an orchestrator that passes each task from role to role.
+  task: Write the three role descriptions and the process in the repository docs. Start a fresh
+    session and let it take three backlog tasks through grooming, implementation, and QA.
+- title: Frontend Prototype
+  focus: Build the user interface first, with the backend mocked.
   checks:
-  - I deploy an app and PostgreSQL to a local Kubernetes cluster with kind.
-  - I write a GitHub Actions workflow that tests, builds an image, and deploys only on green.
-  - I keep dev and production separate and know how to roll back a bad release.
-  task: >-
-    Write a CI workflow for Agent Relay that tests, builds, and deploys to kind.
-    Run it locally with act, then ship a v2 dashboard heading.
-- title: Observability and Alerting
-  focus: Know when users are affected and find the requests that failed.
+  - I can build a frontend prototype from a spec with a coding agent.
+  - I can keep all backend calls in one place.
+  - I can mock the backend calls until the backend exists.
+  - I can add tests for the frontend.
+  task: Ask a coding agent to build the frontend of the expense splitter from the spec. Keep all
+    backend calls in one file and mock them. Add an expense in the browser and check that the
+    balances change.
+- title: OpenAPI Specification
+  focus: Agree on how the frontend and the backend talk before you build the backend.
   checks:
-  - I instrument an endpoint with OpenTelemetry metrics, traces, and structured logs.
-  - I send the signals through a Collector to Prometheus, Loki, and Tempo and view them in Grafana.
-  - I write an alert on 5xx responses instead of on CPU graphs.
-  task: >-
-    Fork Order Tracker, instrument order lookups, add a Collector, Prometheus,
-    Loki, Tempo, and Grafana to Compose, and make a 5xx alert fire.
+  - I can write an OpenAPI specification for the calls the frontend makes.
+  - I can review a specification that an agent wrote.
+  - I can explain why the frontend and the backend follow one specification.
+  task: Ask the agent to read the frontend code and write openapi.yaml for the expense splitter.
+    Read the file and fix the endpoints that are wrong.
+- title: FastAPI Backend
+  focus: Implement the backend from the API specification, tests first.
+  checks:
+  - I can implement a FastAPI backend from an OpenAPI specification.
+  - I can ask the agent to write the endpoint tests before the code.
+  - I can connect the frontend to the backend.
+  task: Build the backend from openapi.yaml with a mock database. Write the tests for the endpoints
+    first. Replace the mocked calls in the frontend with calls to the backend.
+- title: Database
+  focus: Store the data in a real database without rewriting the app.
+  checks:
+  - I can replace a mock store with SQLite.
+  - I can keep the app independent of the database with SQLAlchemy.
+  - I can check that the tests still pass after the change.
+  task: Replace the mock store of the expense splitter with SQLite through SQLAlchemy. Run the
+    tests, then restart the app and check that the expenses are still there.
+- title: Integration Tests
+  focus: Check that the whole app works, not only its separate functions.
+  checks:
+  - I can turn an acceptance scenario from the spec into an integration test.
+  - I can run integration tests against a real database.
+  - I can write an end-to-end test with Playwright.
+  task: 'Write an integration test for one scenario: two friends add expenses and see who owes
+    whom. Break the code on purpose and check that the test fails.'
+- title: Docker
+  focus: Package the app so it runs the same way on any machine.
+  checks:
+  - I can write a Dockerfile for the app.
+  - I can run the container with its port published.
+  - I can run the app and Postgres together with Docker Compose.
+  task: Build a Docker image for the expense splitter, then change the database from SQLite to
+    Postgres. Run the app and Postgres with Docker Compose.
+- title: Continuous Integration
+  focus: Test every change automatically before it reaches the main branch.
+  checks:
+  - I can run the unit and integration tests on every pull request with GitHub Actions.
+  - I can build the Docker image in the same workflow.
+  - I can check that the workflow fails when a test fails.
+  task: Add a GitHub Actions workflow that runs the linter, the tests, and the container build
+    on every pull request. Open a pull request with a broken test and check that the workflow
+    fails.
+- title: Deployment
+  focus: Put the app online and release new versions safely.
+  checks:
+  - I can deploy the app to a public URL.
+  - I can deploy a new version only when the tests pass.
+  - I can keep the development and production environments separate.
+  - I can roll back a release that broke the app.
+  task: Deploy the expense splitter so a friend can open it. Make every merge to main deploy it
+    again only when the tests pass. Write the rollback steps in the docs.
+- title: Observability with OpenTelemetry
+  focus: See what the deployed app does and find the requests that failed.
+  checks:
+  - I can instrument an endpoint with OpenTelemetry metrics, traces, and logs.
+  - I can send telemetry through an OpenTelemetry Collector to Prometheus, Loki, and Tempo.
+  - I can find the trace and the logs of a failed request in Grafana.
+  task: Instrument the endpoint that adds an expense. Add an OpenTelemetry Collector, Prometheus,
+    Loki, and Tempo to Docker Compose. Build a Grafana dashboard with request counts and errors.
+- title: Alerting
+  focus: Get a message when users are affected, with the details you need to start.
+  checks:
+  - I can write an alert on 5xx responses.
+  - I can explain why a CPU graph doesn't show that users are affected.
+  - I can put the endpoint, the time window, and a dashboard link into an alert.
+  task: Add a Grafana alert for 5xx responses of the expense splitter. Make one endpoint fail
+    on purpose and wait until the alert fires.
 - title: On-Call Agent
-  focus: Let a coding agent investigate alerts with bounded, read-only access.
+  focus: Let a coding agent investigate an alert with limited, read-only access.
   checks:
-  - I collect an evidence packet with read-only, allowlisted queries before a model sees it.
-  - I start a headless coding agent from an alert webhook.
-  - I gate the agent's fix behind passing tests and escalate when checks fail.
-  task: >-
-    Build a responder at POST /alerts that runs a headless coding agent on a
-    Grafana webhook, then let it find and fix the failing Order Tracker lookup.
-closing: >-
-  When all six steps are done, take one app of your own from spec to production.
-  Peers score it on 12 criteria, from specs, agent roles, and tests to CI/CD,
-  observability, alerts, and an on-call agent. You need 10 of 24 points and
-  three peer reviews to pass.
+  - I can start a coding agent in headless mode from an alert webhook.
+  - I can give the agent read-only access to the deployed system.
+  - I can collect the logs and metrics of an incident with allowlisted queries.
+  - I can require passing tests before a fix from the agent is deployed.
+  task: Build a small responder that receives the Grafana webhook and starts Codex or Claude Code
+    in headless mode. Add a bug, wait for the alert, and review the fix the agent proposes.
+- title: Reusable Skills
+  focus: Save a procedure you keep repeating so any agent can follow it.
+  checks:
+  - I can save a procedure as a skill in a SKILL.md file.
+  - I can decide if a skill is global or belongs to one project.
+  - I can update a skill after I had to correct the agent.
+  task: Do one repeated task together with the agent, such as releasing a new version of the expense
+    splitter. At the end of the session ask the agent to save the steps as a project skill.
+- title: Parallel Subagents
+  focus: Run several agents at the same time without letting them overwrite each other.
+  checks:
+  - I can write a subagent definition for a role.
+  - I can give each task its own Git worktree.
+  - I can run several subagents in parallel from one orchestrator session.
+  - I can merge finished tasks into main one at a time.
+  task: Pick three backlog tasks of the expense splitter that touch different files. Let the orchestrator
+    run them in parallel in separate worktrees and merge them one by one.
+closing: When every item is ticked, take one app of your own from spec to production for your
+  portfolio. The free AI Dev Tools Zoomcamp teaches all 16 concepts in five modules and ends with
+  a project like this one.
 links:
 - label: AI Dev Tools Zoomcamp (free)
   url: https://datatalks.club/courses/ai-dev-tools-zoomcamp

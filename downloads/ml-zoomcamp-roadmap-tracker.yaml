@@ -1,82 +1,156 @@
-# The Machine Learning Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
-# by the website at /downloads/ml-zoomcamp-roadmap-tracker.pdf.
-# The modules follow the nine graded modules of the 2026 Machine Learning Zoomcamp, merged into six.
+# The ML Zoomcamp Roadmap Tracker: a printable worksheet, drawn as a PDF
+# by the website for /resources/ml-zoomcamp-roadmap-tracker.
+# One block per concept, in the order of the nine modules of the
+# 2026 Machine Learning Zoomcamp.
 course_slug: ml-zoomcamp
 category: Machine Learning
-eyebrow: DataTalks.Club · Machine Learning Zoomcamp Roadmap · 2026
 title: ML Zoomcamp Roadmap Tracker
-lead: >-
-  Six stages that cover the nine modules of Machine Learning Zoomcamp and take
-  you from a pandas DataFrame to a model running behind an API. Use it next to
-  the free course or any course you take.
+page_lead: If you've been learning machine learning and don't know what to study next, start here.
+  Use the tracker to check which skills of a machine learning engineer you already have and which
+  ones are left.
+lead: 16 concepts you need to learn to become a machine learning engineer, from framing a problem
+  to running a model on Kubernetes.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: ML Foundations and Regression
-  focus: Frame a problem, split the data, and train linear regression with NumPy.
+- title: Framing a Machine Learning Problem
+  focus: Decide whether machine learning fits a problem and what the model has to predict.
   checks:
-  - I split data into train, validation, and test sets and explain what each is for.
-  - I train linear regression in NumPy and measure RMSE.
-  - I tune the regularization parameter on validation data, never on the test set.
-  task: >-
-    Load the car fuel efficiency dataset with pandas, fill missing horsepower
-    with 0 and with the mean, train linear regression on both, and compare
-    validation RMSE.
-- title: Classification and Evaluation
-  focus: Predict a yes or no outcome with logistic regression and pick metrics that fit.
+  - I can explain when a model works better than rules written by hand.
+  - I can tell a regression problem from a classification problem.
+  - I can name the six steps of CRISP-DM.
+  task: Download the Telco customer churn dataset. Write down who would use a churn prediction,
+    which column is the target, and which columns are the features.
+- title: NumPy and Pandas
+  focus: Load a dataset into a DataFrame and clean it.
   checks:
-  - I one-hot encode categorical features with DictVectorizer and train LogisticRegression.
-  - I compute precision, recall, F1, and ROC AUC.
-  - I use 5-fold cross-validation to tune C and report the mean and spread of AUC.
-  task: >-
-    Train logistic regression on the lead-scoring dataset to predict conversion,
-    plot precision and recall over thresholds, and tune C with 5-fold
-    cross-validation.
-- title: Deploying Models
-  focus: Turn a trained model into a web service that runs the same way on any machine.
+  - I can filter the rows of a DataFrame by a condition.
+  - I can fill the missing values of a column.
+  - I can group rows and aggregate them.
+  - I can multiply a matrix by a vector with NumPy.
+  task: Load the churn dataset with pandas. Convert the total charges column to numbers, then
+    compute the churn rate for each payment method.
+- title: Linear Regression
+  focus: Predict a number and measure how far the predictions are from the real values.
   checks:
-  - I save a model with pickle and load it in another script.
-  - I serve predictions with FastAPI and validate the request with Pydantic.
-  - I lock dependencies with uv and package the service in a Docker image.
-  task: >-
-    Train a model in train.py, serve it from predict.py with FastAPI, lock
-    dependencies with uv, build a Docker image, and get a prediction with curl.
-- title: Decision Trees and Ensembles
-  focus: Train tree-based models and tune them on validation data.
+  - I can split a dataset into train, validation, and test sets.
+  - I can train a linear regression model.
+  - I can measure the error of a model with RMSE.
+  - I can tune the regularization parameter on the validation set.
+  task: Predict the monthly charges of each customer in the churn dataset with linear regression.
+    Report the RMSE on the validation set with and without regularization.
+- title: Logistic Regression
+  focus: Predict a yes or no outcome and its probability.
   checks:
-  - I explain how a decision tree picks a split and limit its depth to stop overfitting.
-  - I tune a random forest's n_estimators and max_depth.
-  - I train XGBoost with a watchlist and tune eta, max_depth, and min_child_weight.
-  task: >-
-    Predict fuel efficiency with a decision tree, a random forest, and XGBoost,
-    compare validation RMSE, then retrain the best model and report test RMSE.
-- title: Neural Networks and Deep Learning
-  focus: Train an image classifier with PyTorch and improve it step by step.
+  - I can one-hot encode categorical features with DictVectorizer.
+  - I can train a logistic regression model with scikit-learn.
+  - I can explain what the weights of the model mean.
+  task: Train logistic regression to predict churn. Print the churn probability of one customer
+    from the validation set.
+- title: Feature Importance
+  focus: Find out which features help the model predict the target.
   checks:
-  - I build a small CNN in PyTorch and train it with a loss that matches its output.
-  - I reuse a pre-trained network with a new head and pick the learning rate on validation.
-  - I augment training data only and save the best checkpoint.
-  task: >-
-    Train the curly versus straight hair classifier for 10 epochs, then 10 more
-    with augmentation, and save the loss and accuracy history of both runs as
-    JSON.
-- title: Serverless and Kubernetes
-  focus: Run models in an AWS Lambda container and on a Kubernetes cluster.
+  - I can compare the churn rate of a group of customers with the overall rate.
+  - I can rank categorical features by mutual information.
+  - I can rank numerical features by their correlation with the target.
+  task: Rank the features of the churn dataset by importance. Retrain the model on the top five
+    and compare its validation accuracy with the full model.
+- title: Classification Metrics
+  focus: Measure a classifier with a metric that fits the problem.
   checks:
-  - I export a model to ONNX and run it with ONNX Runtime without the training framework.
-  - I build a Lambda container image and invoke it locally.
-  - I deploy a service to a kind cluster with a Deployment, a Service, and an HPA.
-  task: >-
-    Load your FastAPI image from the deployment module into a kind cluster,
-    apply a Deployment, Service, and HPA, port-forward the Service, and get the
-    same prediction as in Docker.
-closing: >-
-  When all six modules are done, repeat the path on a dataset of your own:
-  compare tuned models, export training to a script, and deploy the service in
-  Docker. That is your midterm or capstone. Submit two projects and review three
-  peers to earn the certificate.
+  - I can explain why accuracy misleads when one class is rare.
+  - I can read a confusion table.
+  - I can compute precision and recall.
+  - I can compute ROC AUC.
+  task: Compute the precision and recall of the churn model at thresholds from 0 to 1. Plot both
+    curves and pick the threshold you would use.
+- title: Cross-Validation
+  focus: Get a stable estimate of model quality and use it to tune parameters.
+  checks:
+  - I can evaluate a model with k-fold cross-validation.
+  - I can report the mean and the spread of a metric across folds.
+  - I can tune the C parameter of logistic regression.
+  task: Tune C for the churn model with 5-fold cross-validation. Train the final model with the
+    best value and report its AUC on the test set.
+- title: Web Services with FastAPI
+  focus: Serve the predictions of a model to other applications through an API.
+  checks:
+  - I can save a model with pickle and load it in another script.
+  - I can serve predictions from a FastAPI endpoint.
+  - I can validate a request with Pydantic.
+  task: Move the churn training code from the notebook to a script that saves the model. Serve
+    the model with FastAPI and get a prediction for one customer with curl.
+- title: Docker
+  focus: Package the service so it runs the same way on any machine.
+  checks:
+  - I can lock the dependencies of a project with uv.
+  - I can write a Dockerfile for a web service.
+  - I can run a container and send a request to it.
+  task: Build a Docker image for the churn service. Run the container and check that it returns
+    the same prediction as before.
+- title: Decision Trees
+  focus: Train a model that learns if-then rules from the data.
+  checks:
+  - I can explain how a decision tree picks a split.
+  - I can tell from the train and validation AUC that a tree overfits.
+  - I can tune max_depth and min_samples_leaf.
+  task: Train a decision tree on the churn data. Tune its depth and leaf size, then compare its
+    validation AUC with logistic regression.
+- title: Random Forest
+  focus: Combine many trees into one model with a higher accuracy than a single tree.
+  checks:
+  - I can explain how a random forest combines its trees.
+  - I can train a random forest with scikit-learn.
+  - I can tune n_estimators and max_depth on the validation set.
+  task: Train a random forest on the churn data. Plot the validation AUC against the number of
+    trees for three values of max_depth.
+- title: Gradient Boosting with XGBoost
+  focus: Train trees one after another, where each tree corrects the errors of the previous ones.
+  checks:
+  - I can explain how boosting differs from a random forest.
+  - I can track the train and validation AUC during XGBoost training.
+  - I can tune eta, max_depth, and min_child_weight.
+  - I can pick the best model on validation data and check it on the test set.
+  task: Train XGBoost on the churn data and tune eta. Compare it with the decision tree and the
+    random forest, then report the test AUC of the best model.
+- title: Convolutional Neural Networks
+  focus: Classify images with a neural network.
+  checks:
+  - I can explain what convolutional layers and dense layers do.
+  - I can load an image and prepare it for a network in PyTorch.
+  - I can classify an image with a pre-trained network.
+  task: Churn data has no images, so use the clothing dataset from the course for this block and
+    the next one. Classify ten images with a pre-trained MobileNetV2 and note what it gets wrong.
+- title: Transfer Learning
+  focus: Train an image classifier on a small dataset by reusing a pre-trained network.
+  checks:
+  - I can train a new head on top of a frozen pre-trained network.
+  - I can pick the learning rate by validation accuracy.
+  - I can reduce overfitting with dropout.
+  - I can save the checkpoint with the best validation accuracy.
+  task: Train a clothing classifier on top of MobileNetV2 in PyTorch. Try three learning rates
+    and save the best checkpoint.
+- title: Serverless with AWS Lambda
+  focus: Deploy a model without managing a server.
+  checks:
+  - I can export a PyTorch model to ONNX.
+  - I can build a Docker image for a Lambda function and invoke it locally.
+  - I can expose a Lambda function through API Gateway.
+  task: Package the churn model as a Lambda container image. Invoke it locally for one customer
+    and compare the prediction with the FastAPI service.
+- title: Kubernetes
+  focus: Run a model service on a cluster that restarts it and scales it.
+  checks:
+  - I can create a local cluster with kind.
+  - I can write a Deployment and a Service.
+  - I can scale a service with a HorizontalPodAutoscaler.
+  task: Load the image of the churn service into a kind cluster. Apply a Deployment and a Service,
+    forward the port, and get a prediction.
+closing: When every item is ticked, repeat the path on a dataset of your own and deploy the model
+  as a web service for your portfolio. The free Machine Learning Zoomcamp teaches all 16 concepts
+  in nine modules. It has a midterm project and a capstone project like this one.
 links:
 - label: Machine Learning Zoomcamp (free)
   url: https://datatalks.club/courses/ml-zoomcamp

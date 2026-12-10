@@ -1,72 +1,159 @@
 # The Stock Markets Analytics Zoomcamp Roadmap Tracker: a printable worksheet,
-# drawn as a PDF by the website at /downloads/sma-zoomcamp-roadmap-tracker.pdf.
-# The modules follow the five modules of the 2026 Stock Markets Analytics Zoomcamp.
+# drawn as a PDF by the website for /resources/sma-zoomcamp-roadmap-tracker.
+# One block per concept, in the order of the five modules of the
+# 2026 Stock Markets Analytics Zoomcamp.
 course_slug: sma-zoomcamp
 category: Financial Analytics
-eyebrow: DataTalks.Club · Stock Markets Analytics Zoomcamp Roadmap · 2026
 title: Stock Markets Analytics Zoomcamp Roadmap Tracker
-lead: >-
-  Five modules that take you from raw market data to a trading strategy you
-  can simulate and rerun every day. Use it next to the free Stock Markets
-  Analytics Zoomcamp or any course you take.
+page_lead: If you follow the stock market and want to test your ideas with Python instead of watching
+  charts, start here. Use the tracker to check which skills you already have and which ones to
+  learn next.
+lead: 16 concepts you need to learn to analyze the stock market with Python, from downloading
+  daily prices to simulating a trading strategy.
 how_to:
-- Mark where you are in each module.
-- Tick a readiness check only when you can do it without notes.
-- Finish the mini task and put a link someone else can open in the evidence box.
+- Go through the blocks in order. Each block covers one concept.
+- Tick an item when you can do it without looking at your notes.
+- Finish each block with its mini task. Tick it when your code runs.
 modules:
-- title: Introduction and Data Sources
-  focus: Pull prices, indexes, and macro data from free APIs into pandas.
+- title: Market Data from Yahoo Finance
+  focus: Download daily prices for stocks, indexes, and ETFs into pandas.
   checks:
-  - I download daily OHLCV data for stocks, indexes, and ETFs with yfinance.
-  - I load macro series like GDP, CPI, and interest rates from FRED.
-  - I can say when a free API is enough and when paid data is worth it.
-  task: >-
-    Download S&P 500 history since 1950 with yfinance, find every correction of
-    5% or more between all-time highs, and report the median drawdown and
-    duration.
-- title: Working with the Data in pandas
-  focus: Clean, join, and enrich market data into one table ready for analysis.
+  - I can download the daily price history of a stock with yfinance.
+  - I can download the history of an index such as the S&P 500.
+  - I can explain what Open, High, Low, Close, and Volume mean.
+  - I can explain when a free API is enough and when paid data is worth the money.
+  task: Pick 10 large stocks, such as Microsoft, Apple, and Nvidia. Download their full daily
+    history with yfinance into one DataFrame with a Ticker column.
+- title: Macro Data from FRED
+  focus: Load the series that describe the economy around the stock prices.
   checks:
-  - I scrape a table from a web page with pandas.read_html and clean its columns.
-  - I add growth features, future growth targets, and TA-Lib indicators per ticker.
-  - I merge stock, index, and macro data into one DataFrame by date.
-  task: >-
-    Load recent IPOs, download their daily prices, and compute the Sharpe ratio
-    for each stock. Handle tickers that Yahoo Finance no longer has.
-- title: Analytical Modeling
-  focus: Predict future growth with hand rules and decision trees, and measure precision.
+  - I can load a series such as GDP or CPI from FRED with pandas-datareader.
+  - I can turn a monthly series into year-over-year growth.
+  - I can download the VIX volatility index.
+  task: Load the Fed funds rate, core CPI, and the 10-year Treasury yield from FRED. Compute the
+    year-over-year growth of core CPI.
+- title: Web Scraping
+  focus: Get the tables that no API gives you from web pages.
   checks:
-  - I split time-series data into train, validation, and test sets by date.
-  - I generate dummies and check their correlation with the target.
-  - I write hand rules, train a decision tree, and compare their precision on test.
-  task: >-
-    Tune the depth of a DecisionTreeClassifier from 1 to 12 on the course
-    dataset, pick the depth with the best test precision, and compare it with
-    your hand rules.
-- title: Trading Strategy and Simulation
-  focus: Turn predictions into trades and see what they would have earned.
+  - I can read a table from a web page with pandas.read_html.
+  - I can send a request with headers when a site rejects the default request.
+  - I can clean the column names and types of a scraped table.
+  task: Scrape the list of S&P 500 companies from Wikipedia. Find the year each of your 10 stocks
+    was added to the index.
+- title: Growth Features
+  focus: Describe how much each stock grew in the past and how much it grows next.
   checks:
-  - I train a Random Forest and change the probability threshold of a decision rule.
-  - I simulate investing a fixed amount on every positive prediction.
-  - I compare strategies by CAGR, number of trades, and trades per day.
-  task: >-
-    Raise the Random Forest threshold step by step and pick the rule that keeps
-    fewer than five trades a day. Report its CAGR and number of trades.
-- title: Advanced Strategies, Deployment, and Automation
-  focus: Refine the strategy and run the full pipeline from scripts on a schedule.
+  - I can compute the growth of a stock over the past 1, 7, and 30 days.
+  - I can compute the growth over the next 30 days with shift.
+  - I can turn future growth into a binary target.
+  - I can compute the features for each ticker separately.
+  task: For every stock add the growth over the past 1, 7, and 30 days. Add a column that equals
+    1 when the price is higher 30 days later. Count the rows where the target is 1.
+- title: Technical Indicators
+  focus: Add the indicators that traders read from price charts as features.
   checks:
-  - I rank daily predictions and simulate top-k trades with stop loss and take profit.
-  - I run fetch, transform, train, and predict from .py files with one command.
-  - I schedule the pipeline with cron and read its log when a run fails.
-  task: >-
-    Run the module's main.py from a virtual environment, schedule it with cron
-    after US market close, and read the daily top and bottom predictions in its
-    log.
-closing: >-
-  When all five modules are done, join the mini tasks into one algo-trading
-  project: your own data sources, one combined dataset, ML predictions, a
-  simulated strategy against a benchmark, and an automated daily run. Three
-  peers review it against the course criteria.
+  - I can compute moving averages of the closing price.
+  - I can compute momentum indicators such as RSI and MACD with TA-Lib.
+  - I can merge the indicators back into the price data by date and ticker.
+  task: Add the 10-day and 20-day moving averages, RSI, and MACD for every stock. Add a column
+    that says if the 10-day average is above the 20-day average.
+- title: One DataFrame
+  focus: Join stocks, indexes, and macro data into one table with one row per stock per day.
+  checks:
+  - I can merge daily stock data with index data by date.
+  - I can merge monthly and quarterly macro series into daily data.
+  - I can check the merged table for missing values.
+  task: Merge the stock features, the growth of the S&P 500, and the FRED series into one DataFrame.
+    Save it as a Parquet file.
+- title: Dummy Variables
+  focus: Convert categorical columns such as month and ticker into 0/1 columns.
+  checks:
+  - I can define which columns are numerical, categorical, and targets.
+  - I can generate dummy variables with pandas.get_dummies.
+  - I can check the correlation of every feature with the target.
+  task: Generate dummies for month, weekday, and ticker. List the five features with the highest
+    correlation with the 30-day target and the five with the lowest.
+- title: Temporal Split
+  focus: Train on the past and test on the future.
+  checks:
+  - I can split the data into train, validation, and test sets by date.
+  - I can explain why a random split doesn't work for time series.
+  - I can compare the share of positive targets in the three sets.
+  task: Split the DataFrame by date into 70% train, 15% validation, and 15% test. Print the first
+    and the last date of each part.
+- title: Simple Rules
+  focus: Predict growth with simple rules first, without a model.
+  checks:
+  - I can write a prediction as a rule on one or two features.
+  - I can measure the precision of a rule on the test set.
+  - I can count how many times a rule predicts growth.
+  task: Write a few simple rules, such as predicting growth when the S&P 500 grew over the last
+    week. Compute the precision of each rule on the test set and compare it with a rule that always
+    predicts growth.
+- title: Decision Trees
+  focus: Let a model find the rules for you.
+  checks:
+  - I can train a DecisionTreeClassifier that predicts if a stock grows.
+  - I can tune the depth of the tree.
+  - I can list the most important features of the tree.
+  - I can compare the precision of the tree with my simple rules.
+  task: Train decision trees with max_depth from 1 to 12. Pick the depth with the best precision
+    and compare it with your best simple rule.
+- title: Random Forest
+  focus: Combine many trees into one model that predicts better.
+  checks:
+  - I can train a RandomForestClassifier.
+  - I can tune the depth and the number of trees.
+  - I can compare the precision of the forest with one decision tree.
+  task: Train a random forest on the same features. Try several values of max_depth and n_estimators,
+    then keep the model with the best precision.
+- title: Probability Thresholds
+  focus: Trade only on the predictions the model is most sure about.
+  checks:
+  - I can predict the probability of growth with predict_proba.
+  - I can turn a probability into a decision with a threshold.
+  - I can show how precision and the number of trades change when I raise the threshold.
+  task: Create predictions from the random forest for the thresholds 0.50, 0.55, and 0.60. For
+    each one report the precision and the number of positive predictions.
+- title: Trading Simulation
+  focus: Calculate how much money your predictions would have made.
+  checks:
+  - I can simulate investing a fixed amount on every positive prediction.
+  - I can subtract trading fees from the result.
+  - I can compute the CAGR of a strategy.
+  - I can compare a strategy with a benchmark such as the S&P 500.
+  task: Simulate investing $100 on every positive prediction on the test set, with a fee of 0.2%
+    for buying and selling. Report the net revenue and the CAGR of each of your predictions.
+- title: Advanced Simulation
+  focus: Limit the number of trades and the loss on each of them.
+  checks:
+  - I can rank the predictions of each day and trade only the top ones.
+  - I can add a stop loss to a simulated trade.
+  - I can add a take profit to a simulated trade.
+  - I can search for the simulation parameters with the best CAGR.
+  task: Simulate one day at a time and buy the top 3 predictions of each day. Sell each one at
+    the stop loss, at the take profit, or at the end of the holding period. Compare the CAGR with
+    the simple simulation.
+- title: From Notebooks to Scripts
+  focus: Move the code out of notebooks so the whole pipeline runs with one command.
+  checks:
+  - I can move notebook code into .py files for data, transformations, and training.
+  - I can install the dependencies from requirements.txt into a virtual environment.
+  - I can save the downloaded data to files so the next run can load it.
+  - I can run the whole pipeline with one command.
+  task: Write a main.py that downloads fresh data, transforms it, and trains the model. Make it
+    print the top 3 predictions for the last day, then run it from a virtual environment.
+- title: Scheduling with Cron
+  focus: Run the pipeline every day without starting it yourself.
+  checks:
+  - I can schedule a script with cron.
+  - I can write the output of every run to a log file.
+  - I can find out from the log why a run failed.
+  task: Schedule main.py to run every weekday evening after the US market closes. The next morning
+    read the predictions in the log.
+closing: When every item is ticked, combine the mini tasks into one trading strategy project for
+  your portfolio. The free Stock Markets Analytics Zoomcamp teaches all 16 concepts in five modules
+  and ends with a project like this one.
 links:
 - label: Stock Markets Analytics Zoomcamp (free)
   url: https://datatalks.club/courses/sma-zoomcamp
