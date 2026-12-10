@@ -79,37 +79,5 @@ steps:
     body: >-
       Join with the single-use invitation we email you. It expires after 24
       hours.
-faq:
-  - question: Is it free?
-    answer: >-
-      Yes. Slack comes with the free DataTalks.Club account, which also gives
-      you access to the courses and homework.
-  - question: Do I need to be taking a course?
-    answer: >-
-      No. Anyone who works with data or wants to learn can join. Course
-      participants request access the same way.
-  - question: What are the rules?
-    answer: >-
-      Ask in public channels rather than in direct messages, post each question
-      once in the channel that fits it, and follow the
-      [Community Guidelines](/docs/general/guidelines/), including the
-      [Code of Conduct](/docs/general/guidelines/code-of-conduct/) and the
-      [promotion rules](/docs/general/guidelines/promotion/).
-  - question: How do I get a fast answer?
-    answer: >-
-      Check your course FAQ first, post the question itself rather than asking
-      to ask, and put the error, code and logs in a thread as text, not
-      screenshots. The [Slack guide](/docs/general/slack/) has the full list of
-      habits and channels.
-  - question: My invitation doesn't work. What now?
-    answer: >-
-      Open your [request page](/community/slack/). If the invitation expired
-      while your approval stands, get a new one there. Otherwise use the
-      contact link on that page and the community team will help.
-  - question: I'm already a member. Can I invite someone?
-    answer: >-
-      Yes. [Create a member invitation](/community/slack/invite/) and share it
-      privately. You vouch for that person with your own reputation, so invite
-      only people you know.
 close_title: Join 100,000+ peers in Slack
 close_text: Request access with your free account. The community team reviews every request.
