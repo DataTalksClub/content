@@ -1,7 +1,7 @@
 # DataTalks.Club content
 
 This repository is the editorial source for DataTalks.Club articles, podcast
-episodes, podcast transcripts, and books.
+episodes, podcast transcripts, books, and people profiles.
 
 ## Layout
 
@@ -11,6 +11,7 @@ podcasts/sNN/eMM.yaml     One YAML metadata file per podcast episode
 podcasts/sNN/eMM-transcript.yaml
                           Optional transcript sibling for that episode
 books/yyyy/               Dated YAML record per book
+people/                   Markdown people profiles with YAML front matter
 migration/                Immutable migration and post-migration manifests
 migration/editorial-overlays/
                           Strict manifests for post-migration editorial fields
@@ -20,6 +21,7 @@ migration/podcast-removals.yaml
 images/posts/             Article images at their legacy paths
 images/podcast/           Podcast images at their legacy paths
 images/books/             Book images at their legacy paths
+images/authors/           Author and guest profile portraits at their legacy paths
 ```
 
 Articles remain Markdown because their bodies are long-form editorial content.
