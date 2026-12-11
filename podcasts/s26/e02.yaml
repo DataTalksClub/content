@@ -1,0 +1,34 @@
+slug: s26e02-from-ad-hoc-sql-to-ai-agents
+legacy_path: /podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html
+episode: 2
+season: 26
+guests:
+- madhugurramkonda
+ids:
+  youtube: yvCRnYpspdc
+links:
+  youtube: https://www.youtube.com/watch?v=yvCRnYpspdc
+  spotify: https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50
+duration_seconds: 3494
+short: From Ad-Hoc SQL to AI Agents
+title: From Ad-Hoc SQL to AI Agents
+description: Madhu Gurramkonda explains how his team moved from writing one-off SQL queries to running AI agents
+  for business analytics. He covers how the team keeps its data and instructions up to date, checks answers before
+  people see them, and gets feedback from business users.
+transcript: e02-transcript.yaml
+resources:
+- title: Madhu Gurramkonda on LinkedIn
+  url: https://www.linkedin.com/in/madhu-gurramkonda/
+image: images/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.png
+summary: 'Madhu Gurramkonda joins Alexey Grigorev to discuss how his team at Amazon Fuse went from answering ad
+  hoc SQL requests to building analytics agents. They talk about how the team gives agents access to governed
+  data and updates the dataset knowledge files when a schema changes.
+
+
+  Madhu describes an LLM judge that evaluates generated queries and their results. If the agent cannot answer
+  a question or the judge blocks a result, a human picks it up. He also explains how business users tested the
+  agents with hard questions they ask at work and how that helped them decide when to trust the answers.
+
+
+  Madhu speaks in a personal capacity. His views are his own.'
+audio_url: https://anchor.fm/s/41286f68/podcast/play/131191541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F64b5b534-dd8c-ce10-5075-01a58d27a48b.mp3

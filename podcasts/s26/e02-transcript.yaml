@@ -1,0 +1,1058 @@
+podcast: s26e02-from-ad-hoc-sql-to-ai-agents
+segments:
+- header: Welcome and introduction to Madhu Gurramkonda
+- line: 'Today we have a special guest, Madhu. Madhu leads data analytics and AI at Amazon Fuse in Seattle. Over
+    about 18 years, he has worked in BI engineering and program management, and his team moved from answering
+    business questions with ad hoc SQL to AI agents in production with a validator that checks every answer against
+    live data before anyone uses it. That is what we are going to talk about today: moving from ad hoc SQL to
+    AI agents. Probably everyone who is listening right now can relate.'
+  sec: 48
+  time: 0:48
+  who: Alexey
+- line: 'Maybe you tried to do this yourself, or maybe you heard it from friends: isn''t the idea of having an
+    agent run SQL on your data warehouse very appealing? Then you can handle all these ad hoc requests and not
+    constantly bug analysts, because analysts are busy with other things. That way you can enable the business
+    to ask these questions themselves. In many cases, these setups are not always successful, so we want to spend
+    some time talking about how to make this successful. Welcome to our event.'
+  sec: 92
+  time: '1:32'
+  who: Alexey
+- line: Thank you so much, Alexey, for having me. I'm really honored to be here. Looking at the platform you guys
+    have built, big kudos to you and the team for bringing all the data practitioners and learners across the
+    world together in one platform. I'm really excited to share my experience with your global audience here.
+  sec: 132
+  time: '2:12'
+  who: Madhu
+- line: 'Yeah, thank you, and thanks for reaching out. It''s always nice when people reach out and invite themselves,
+    because for me finding guests is not always easy, so thanks for helping me do that. Let''s start with your
+    background. I already see that you have been in the field for quite some time, 18 years, so you have seen
+    a lot of things. Tell us about your career journey so far: how did it start, and how did it go?'
+  sec: 153
+  time: '2:33'
+  who: Alexey
+- header: Career background and Amazon Fuse B2B partnerships
+- line: 'Sure. As you called out, right now I lead a data engineering, analytics, and AI team at Amazon. I''ve
+    been with Amazon for about 10 years now. Before that, I worked at two other companies: Nielsen Media Research,
+    which is one of the TV audience measurement companies across the world, and Time Warner Cable. In both companies,
+    and even at Amazon, I have largely been playing data roles.'
+  sec: 179
+  time: '2:59'
+  who: Madhu
+- line: In between, I also played a technical program manager role at Amazon within the same team. I would say
+    the last four years that I've been in this capacity of leading the data team have been the most exciting and
+    rewarding period of my entire career. Call it the AI journey or call it the transformation of the entire data
+    industry. I'm really excited, and I think that's the topic we wanted to cover here. I'm really excited to
+    share my experiences, both good and bad, so people can learn from them.
+  sec: 208
+  time: '3:28'
+  who: Madhu
+- line: What is Amazon Fuse? I'm checking it right now. It says it's a B2B partner platform and marketing channel
+    that lets qualified enterprises such as mobile operators, TV providers, and device manufacturers bundle and
+    bill Amazon subscriptions directly to customers. I have Amazon Prime, and on Amazon Prime I can use Apple
+    TV. Is this because of Fuse?
+  sec: 243
+  time: '4:03'
+  who: Alexey
+- line: No, if you are getting your Amazon Prime through your mobile operator...
+  sec: 268
+  time: '4:28'
+  who: Madhu
+- line: No, I am not.
+  sec: 274
+  time: '4:34'
+  who: Alexey
+- line: Yeah, so anywhere in the world, if you see a Prime subscription bundled through your phone plan, that's
+    us. That's Amazon Fuse. We have those partnerships across the world, and they started 10 years ago. I was
+    one of the founding members of the team. I was very fortunate to start the team and now see how it transformed
+    the whole industry.
+  sec: 275
+  time: '4:35'
+  who: Madhu
+- line: 'Nice. The story is how good Prime is: for students it''s free, and of course as a student why would you
+    not use it? Then you kind of get hooked on the good things, and after you graduate, yeah, I didn''t cancel.
+    Is that the logic behind this decision? Do you offer it for free for students so that when they graduate,
+    they stay with you?'
+  sec: 300
+  time: '5:00'
+  who: Alexey
+- line: Yeah, the program that my team is in is not necessarily for students. It is for bringing Prime to all
+    the hard to reach customers who are not used to Amazon and who are not used to Prime. It's about giving them
+    that experience, how to experience Prime.
+  sec: 329
+  time: '5:29'
+  who: Madhu
+- line: Yeah. Among other things that we do at DataTalks.Club, we teach ML engineering and AI engineering. One
+    of the topics that constantly comes up is how to create an agent that will turn natural language into SQL
+    queries. Many people are thinking about this, many people have already implemented this, and I spoke with
+    a few people who implemented this. For the people who did implement it, it didn't always go well.
+  sec: 351
+  time: '5:51'
+  who: Alexey
+- line: The idea was always that we have business people and they're bugging our analysts with all these questions,
+    while analysts are busy doing product analytics or their usual job. They want to free the analysts and give
+    the business the tools to get answers as quickly as possible. Was that your story too? How did you come to
+    this idea?
+  sec: 382
+  time: '6:22'
+  who: Alexey
+- header: From ad-hoc SQL requests and query banks to AI agents
+- line: 'Yeah, it all started in probably 2022 and 2023. Until then, we were largely in the SQL cranking business:
+    we would get data requests from business users and business leaders, and my team would go ahead and write
+    a query. If the request was a complex request, it would be a complex query. As we got more and more requests,
+    they would just keep piling up, we would have a huge backlog, and our business users would be frustrated,
+    asking why it was taking so long. My team would be slogging, and the team members would also be frustrated
+    because there was just no end to these requests.'
+  sec: 412
+  time: '6:52'
+  who: Madhu
+- line: I want to quickly interrupt you, sorry. Was it the goal of the team to answer these ad hoc questions from
+    the business? In the setup where I worked before, each team would have an embedded analyst, and the problem
+    was that the analyst had their own goals and their own KPIs. Then somebody from the business comes and says
+    they need help calculating something, and the analyst says they're sorry and busy with other things, yet the
+    business people still need the answer.
+  sec: 463
+  time: '7:43'
+  who: Alexey
+- line: How do you manage this? They had to prioritize it. In your case, the team was explicitly created to answer
+    these ad hoc questions from the business, and there was no end to these questions.
+  sec: 497
+  time: '8:17'
+  who: Alexey
+- line: No, my team was actually what you described as well. My team had a few data engineers and a few BI engineers.
+    All of them had their actual projects where they needed to build long term scalable data sets and long term
+    scalable metrics. They would always be bugged by business users saying they needed urgent data quickly to
+    make a decision. The first step we took was setting up a rotational on call, where one person would be on
+    call to take these ad hoc requests while the rest of the team focused on the long term projects.
+  sec: 509
+  time: '8:29'
+  who: Madhu
+- line: Did nobody want to do this full time?
+  sec: 553
+  time: '9:13'
+  who: Alexey
+- line: Exactly. One person on call was not enough, because the requests you would get were insanely complex and
+    the volume was also very high. That's when we realized that with all the queries we had written so far, we
+    used to keep a query bank. We had a huge repository of queries.
+  sec: 557
+  time: '9:17'
+  who: Madhu
+- line: I have so many flashbacks with this query bank, because I remember talking to an analyst and saying I
+    needed help figuring something out. Then the analyst said she was sorry and busy, and she sent me this query
+    bank, which was a Confluence page with just a lot of SQL queries. She said the answer was somewhere in there,
+    and that I would need to find two queries and combine them because she was busy.
+  sec: 582
+  time: '9:42'
+  who: Alexey
+- line: Correct, that was the case. We used to have this query bank, and if a new team member joined and had to
+    work on any of those ad hoc requests that were done in the past, they would just take two queries, combine
+    them together, and get the data. Sometimes it worked, sometimes it didn't work, and sometimes users would
+    ask for different cuts and different slices. We would just keep writing queries and queries, and our backlogs
+    were piling up. We were not able to reduce our backlogs, and we were not able to speed up our throughput rate.
+  sec: 613
+  time: '10:13'
+  who: Madhu
+- line: When AI came, we thought everyone was saying we could have an agent, so let's put an agent on top of all
+    these queries we have written so far and see how it works. Of course, as expected, it would just spit out
+    all kinds of garbage. It would make up table names, it would make up column names, and it would give random
+    information that we had never put anywhere in the system. This was also in 2023, when the LLMs were not as
+    good as today.
+  sec: 652
+  time: '10:52'
+  who: Madhu
+- line: Yeah, I can imagine that was different.
+  sec: 682
+  time: '11:22'
+  who: Alexey
+- line: Yeah, that was the state. Of course, we had a few steps and a few foundations that we implemented after
+    that, which got us to where we are today. That was the starting point, I would say.
+  sec: 685
+  time: '11:25'
+  who: Madhu
+- header: 'Early POC: training on SQL queries and structured instructions'
+- line: How did you go about that? You tested this and it was not working. Did you wait until it was better, or
+    can you give us a timeline of how the project developed?
+  sec: 698
+  time: '11:38'
+  who: Alexey
+- line: Yeah, when it didn't work, the next thing we did was think, okay, let's create...
+  sec: 715
+  time: '11:55'
+  who: Madhu
+- line: How did you know it worked? I imagine in 2023 you could get somewhere, even if it wouldn't be ideal. It
+    was already GPT 3 or 3.5, I guess. It wasn't a total disaster, was it? Was it going somewhere?
+  sec: 724
+  time: '12:04'
+  who: Alexey
+- line: 'Yes, going somewhere is the right word, I would say. First, we just trained it on all the SQL queries
+    that we had, and it was spitting out garbage. Then what we did was create an instruction list and put it in
+    the system prompt, saying that if somebody asks a question with words like this, go query this particular
+    table and this particular column. It started working: it would do some basic joins, and in some places it
+    would still be incorrect, but it started working.'
+  sec: 740
+  time: '12:20'
+  who: Madhu
+- line: Is that the query bank you had? I imagine it was like my case when I asked an analyst for data, and she
+    gave me the query bank and said the answer is somewhere in here, go figure it out. Did you basically tell
+    the same thing to the agent? The answer is somewhere here, so use this as an example, come up with a SQL query
+    that looks plausible, try to execute it, and see what happens.
+  sec: 783
+  time: '13:03'
+  who: Alexey
+- line: Correct, run it in the database, bring the results back, and convert them to natural language. We started
+    seeing the first somewhat accurate results, not 100% accurate, in the first quarter of 2024. In 2023 we saw
+    some success towards the end, and in 2024 we saw there was real promise here, so we had to double down on
+    it.
+  sec: 813
+  time: '13:33'
+  who: Madhu
+- line: Was it more like a side project, since I guess it wasn't your main focus? Was it just a little POC?
+  sec: 839
+  time: '13:59'
+  who: Alexey
+- line: Correct. At that point in time, there was not enough excitement in leadership about investing in AI. This
+    was a side project, and we were doing it like a hackathon project.
+  sec: 844
+  time: '14:04'
+  who: Madhu
+- line: Yeah.
+  sec: 857
+  time: '14:17'
+  who: Alexey
+- line: You're right, that's how we started.
+  sec: 858
+  time: '14:18'
+  who: Madhu
+- line: Okay, so what next?
+  sec: 861
+  time: '14:21'
+  who: Alexey
+- line: When we saw that putting these instructions in a packaged, very structured format was working, we expanded
+    it to a few more data sets. Then we realized that there were some foundations we were missing. At the time,
+    for all the changes we were making in the data sets or in the code, we didn't have CI/CD. We were still managing
+    it like regular SQL queries.
+  sec: 863
+  time: '14:23'
+  who: Madhu
+- line: We realized that in order to manage all these changes and for the agents to keep learning from the changes
+    we were making, we needed to get our foundations right. That's when we said we needed to take a step back
+    and create an actual code platform, just like software development teams would do. Then we implemented CI/CD
+    on top of the data sets we have.
+  sec: 897
+  time: '14:57'
+  who: Madhu
+- line: Okay, so you had these query banks, and the problem was that when you go and update the query bank, imagine
+    it is something like an internal wiki or Confluence. It would not automatically trigger the agent to reingest
+    all these things, would it? You needed a better approach.
+  sec: 926
+  time: '15:26'
+  who: Alexey
+- line: Exactly. We also figured out that the query bank was querying from random different data sources from
+    upstream and downstream. We figured out that we needed a select set of single source of truth datasets, so
+    we first did that. We created the single source of truth datasets that are very specific for our business
+    use cases. Then, on top of those datasets, we built CI/CD.
+  sec: 944
+  time: '15:44'
+  who: Madhu
+- line: After that, we moved our entire systems into native AWS, which helped us put everything together in one
+    place. So we had single source of truth datasets, we had sample queries, and we had CI/CD.
+  sec: 944
+  time: '15:44'
+  who: Madhu
+- line: That is what got our foundations right. Then we built AI agents on top of it. We started with one agent,
+    and it would understand the changes we had made, the table structures we had created, and what each column
+    meant. That is when agents started answering our questions with higher and higher accuracy.
+  sec: 989
+  time: '16:29'
+  who: Madhu
+- header: 'Current two-part architecture: user-facing vs internal agents'
+- line: Okay. Can you describe what it looks like right now, what kind of components are there, and how it works?
+  sec: 1015
+  time: '16:55'
+  who: Alexey
+- line: Yes. Over a period of time, what I was describing was in 2024, and as we moved into 2025 and 2026, the
+    clarity we got was that there are two different kinds of stacks that we need here. One is the user facing
+    stack, which is all the tools that our users will face, for example chatbots or self service tools. The other
+    one is for our internal efficiency gains, so we built two different stacks.
+  sec: 1025
+  time: '17:05'
+  who: Madhu
+- line: One is user facing, where we have different agents for different purposes. If somebody just wants to get
+    their questions answered, it would be a chatbot. If somebody wants to do a report on top of it, they can generate
+    a report with natural language prompts. There are also some permutations and combinations they can do with
+    data to forecast what their output would look like if they were to do XYZ things. All of these are part of
+    the user facing stack, so for this we built three agents.
+  sec: 1025
+  time: '17:05'
+  who: Madhu
+- line: Internally, for our efficiency gains, we created another repository of all our SOP files converted into
+    skill files. We created our on call agent, our developer agent, a platform testing agent, and an LLM as judge
+    agent. This is all helping us internally to accelerate our development, accelerate our analysis, and accelerate
+    the way we do things for our customers.
+  sec: 1025
+  time: '17:05'
+  who: Madhu
+- line: 'Okay, so there are two components: one is the user facing component, and the other is the thing behind
+    it. User facing is all the UX and UI, plus things like asking a follow up, such as, "Now you have the data,
+    do you want to run the prediction?" On the back end, you have all the skills, all the SOP files, and all the
+    agents. If it is okay to share, can you give an example of a typical question a business person asks, and
+    walk us through the steps that the agent takes to give the answer?'
+  sec: 1140
+  time: '19:00'
+  who: Alexey
+- line: Yeah, absolutely. Let me give it to you from a user experience perspective. Let's say I have a user from
+    India who wants to understand the growth in their partnership. They want to understand how their partner grew
+    in the last three years.
+  sec: 1189
+  time: '19:49'
+  who: Madhu
+- line: For context, didn't you say you work with telecom operators and bundle Prime into the deals? So someone
+    could ask, "With this operator, how is it going?" That could be the question.
+  sec: 1206
+  time: '20:06'
+  who: Alexey
+- line: Correct. It is as simple as that. Previously, when a user came to us, they would ping us on Slack or raise
+    an intake request saying they needed this data. In the last two years, that is no longer the case. First,
+    they go chat with our chat agent.
+  sec: 1222
+  time: '20:22'
+  who: Madhu
+- line: Previously we used to have a web interface similar to ChatGPT or Claude, where they can ask questions
+    in natural language, such as, "For my partnership, tell me what the growth has been like, in which areas it
+    has grown, and in which areas it has not grown enough." In the back end, that triggers our orchestration agent
+    today. It knows who this user is, that this user is from India, and that this user is interested in this specific
+    partnership.
+  sec: 1222
+  time: '20:22'
+  who: Madhu
+- header: User profiles, memory, and dataset knowledge base files
+- line: Do you also keep a profile of the user? Does that help the agent get more correct queries?
+  sec: 1278
+  time: '21:18'
+  who: Alexey
+- line: Correct. The agent knows who the user is, what partnerships they own, and what they have asked in the
+    past. So it has all that historical context about this user.
+  sec: 1288
+  time: '21:28'
+  who: Madhu
+- line: So there is a user profile plus the memory part. I guess there is a profile that does not really change
+    much because they probably work on specific projects, so it does not update very often. Then there is another
+    part, which is what this user has asked in the past, so this is more like the memory part.
+  sec: 1300
+  time: '21:40'
+  who: Alexey
+- line: Correct. Memory converted into context is what we call it. Then the orchestration agent understands what
+    kind of question it is. Given that this is specific to a data analysis question, it calls our data agent.
+  sec: 1321
+  time: '22:01'
+  who: Madhu
+- line: 'The data agent breaks that down into multiple parts: since it is specific to the India region, it applies
+    the India filter, and since it is specific to a particular partnership, it applies the partnership filter.
+    Then, based on the question and the knowledge base instructions we have given, it knows to query that particular
+    dataset and those particular columns. It does those joins and applies those filters in the back end, runs
+    the query, fetches the result, and brings it back in natural language. It gives the result to the orchestration
+    agent, which gives it to the user, and then the user can read it and ask follow up questions.'
+  sec: 1321
+  time: '22:01'
+  who: Madhu
+- line: You said that based on the knowledge of the database, it can create this SQL statement with joins and
+    whatnot. What does it use? First of all, I guess you have this query bank that you can use, but do you have
+    some sort of metadata storage? Does it have access to all the tables or only some tables? How exactly does
+    it understand that the query it is writing is going to be a correct query?
+  sec: 1387
+  time: '23:07'
+  who: Alexey
+- line: Correct. This is where our knowledge base files come into the picture. For each of our datasets, we have
+    created a knowledge base file describing what the table is, what each column does, and what the sample queries
+    look like. It is one file per dataset. When the user asks a question and the orchestration agent passes the
+    question to the data agent, it knows specifically which knowledge base file to look into because we have an
+    index of them, and then based on the knowledge base file, it goes and queries.
+  sec: 1423
+  time: '23:43'
+  who: Madhu
+- line: Okay, that is amazing. Basically, you have these knowledge base files. Each file is a description of a
+    specific table or a specific set of tables, with the description of the schemas that these tables follow plus
+    sample example queries on how to query this data. Is this the thing you have to maintain? I guess if things
+    change in the schema, you have to update them in the knowledge base, so how do you actually keep this in sync?
+  sec: 1466
+  time: '24:26'
+  who: Alexey
+- header: CI/CD updates and LLM-as-a-judge validation
+- line: Yes, that is where our CI/CD comes into the picture. This is the important foundation we just talked about.
+    As soon as you make a change to a dataset, such as adding a new column or editing an existing column, that
+    change triggers a change request to our data agent for the knowledge base file. It sees that you are making
+    a change to that particular column and that it requires an update in the knowledge base file. So it creates
+    a pull request by itself and sends it to us to review.
+  sec: 1504
+  time: '25:04'
+  who: Madhu
+- line: Then we look at that review request and see that we are changing this and it has to update the knowledge
+    base file as well. One of our team members goes ahead and approves those pull requests, and it merges those
+    changes.
+  sec: 1504
+  time: '25:04'
+  who: Madhu
+- line: That is really cool. Does your team own the whole infrastructure and the tables for this? I imagine if
+    one team is managing the databases and another team is managing this, it is very easy to get desynchronized,
+    where that team is doing something and you are not getting updates. In your case, everything is centralized,
+    so you can have CI/CD processes because your team is updating the tables and can also update these knowledge
+    base files. That is pretty cool.
+  sec: 1551
+  time: '25:51'
+  who: Alexey
+- line: 'Correct. I have two different teams: one is the data engineering team, and the other one is the BI engineering
+    team. They do coordinate, and it is all under one umbrella. So I do not have the challenge of some other team
+    making changes while we are completely unaware of it.'
+  sec: 1582
+  time: '26:22'
+  who: Madhu
+- line: Okay, so a user comes to the platform, and you know who this user is, which department and which partners
+    they work with, plus their past queries. Then the orchestrator understands that this question is about a report
+    and forwards the request to the data agent, which has access to the knowledge base files. The agent figures
+    out what it needs for this query and puts it together. Does it do any sort of tests before reporting it to
+    the user? I guess there could be a loop where the goal for the data agent is to get the answer, and if the
+    query does not run, does it iterate?
+  sec: 1598
+  time: '26:38'
+  who: Alexey
+- line: That is where our LLM as judge agent comes into the picture. As soon as the data agent runs the queries
+    and comes up with some results, it passes them to the next agent, which is called LLM as judge.
+  sec: 1646
+  time: '27:26'
+  who: Madhu
+- line: We have pretrained the LLM as judge agent with all the queries that we wrote in the past from the query
+    bank and with those manually vetted answers. It shows the use case we had and the query that humans wrote
+    back in the day.
+  sec: 1663
+  time: '27:43'
+  who: Madhu
+- line: It also shows what the results look like. So it applies its judgment, compares these results with the
+    LLM judge results, and compares the query joins with the previous queries we have written. Then it gives a
+    score on whether it is accurate or not, on a scale of 10, checking if it is passing above eight or nine.
+  sec: 1682
+  time: '28:02'
+  who: Madhu
+- line: If it is good, it goes ahead and sends the results to the orchestration agent. If it is not, it logs a
+    record in our system saying it created an incorrect query. Then we go train the data agent with the knowledge
+    base and make sure that those are fixed for the next cycles.
+  sec: 1707
+  time: '28:27'
+  who: Madhu
+- line: What is the user experience when this happens, when the judge corrects the data agent? What do they see?
+  sec: 1729
+  time: '28:49'
+  who: Alexey
+- line: It asks follow up questions. It gives follow up prompts to the users saying, "This particular data that
+    you are looking for is not available. Instead of that, do you want to get this information, which is similar?"
+  sec: 1739
+  time: '28:59'
+  who: Madhu
+- line: The users might say, "Okay, I am fine, I will just go with the similar data points, I do not need exact
+    data points." Sometimes they might insist that they need exact data points. At that time, it says, "It is
+    not available, so I am sorry, we have informed the team and they will get back to you." That is when our human
+    on call agents come into the picture.
+  sec: 1754
+  time: '29:14'
+  who: Madhu
+- line: The human on call agents pick up that request and do that manually. Then they respond saying, "Here are
+    the answers for you, and I am also going ahead and updating the agent instructions so that next time you ask
+    this, it will automatically serve you directly from the agent."
+  sec: 1754
+  time: '29:14'
+  who: Madhu
+- header: Escalating to human on-call when the judge blocks a query
+- line: Okay, so in your team you still have the human on call. I hope that they are less overloaded than previously.
+  sec: 1792
+  time: '29:52'
+  who: Alexey
+- line: Absolutely. Their responsibilities have changed though. Now they don't cater to user requests right off
+    the bat. The first responder is the agent. If the agent doesn't have the answers or if the LLM judge blocks
+    the agent...
+  sec: 1801
+  time: '30:01'
+  who: Madhu
+- line: I think I cannot hear you anymore.
+  sec: 1823
+  time: '30:23'
+  who: Alexey
+- line: That's when they come in to check. So their responsibilities have changed.
+  sec: 1825
+  time: '30:25'
+  who: Madhu
+- line: Can you repeat, please? I think there was a lag.
+  sec: 1830
+  time: '30:30'
+  who: Alexey
+- line: Can you hear me? The on call agent now?
+  sec: 1838
+  time: '30:38'
+  who: Madhu
+- line: Yeah, I think now the connection stabilized.
+  sec: 1844
+  time: '30:44'
+  who: Alexey
+- line: Okay. We were talking about the on call agent and the human on call.
+  sec: 1848
+  time: '30:48'
+  who: Madhu
+- line: Okay. On call's responsibilities have changed. What it used to be was they would just respond to user
+    requests previously. Now they respond to agent requests. If the agent is not able to answer the user question
+    or if the LLM as judge is blocking the response of the on call agent, that's when these on call humans jump
+    in and see what's going on.
+  sec: 1859
+  time: '30:59'
+  who: Madhu
+- line: If they see any gap in the on call agent's response, they go train the on call agent. That's what the
+    on call's responsibilities are now.
+  sec: 1859
+  time: '30:59'
+  who: Madhu
+- line: I'm getting a bit confused because you have a lot of agents. First, we have the data agent. Is the data
+    agent kind of the first line of support, taking care of the response? Then there is the LLM as a judge. Does
+    the judge check that the result the data agent produces makes sense?
+  sec: 1893
+  time: '31:33'
+  who: Alexey
+- line: If the judge says everything is fine, does the user get the answer and that's the end of it? But if the
+    judge says the answer is not good, is there an on call agent, or is it escalated directly to the human? How
+    does it work?
+  sec: 1893
+  time: '31:33'
+  who: Alexey
+- line: Remember I said we have two different stacks.
+  sec: 1938
+  time: '32:18'
+  who: Madhu
+- line: Yes, yes.
+  sec: 1942
+  time: '32:22'
+  who: Alexey
+- line: One is the user facing stack, and the other one is the internal facing stack.
+  sec: 1943
+  time: '32:23'
+  who: Madhu
+- line: Yes.
+  sec: 1946
+  time: '32:26'
+  who: Alexey
+- line: The data agent and the LLM as judge agent are on the user facing stack.
+  sec: 1947
+  time: '32:27'
+  who: Madhu
+- line: Mhm.
+  sec: 1953
+  time: '32:33'
+  who: Alexey
+- line: When the LLM as judge blocks the response to users, that's when it calls our other stack of agents, which
+    is purely internal facing. It informs that stack, saying, "Hey, I hit an issue with the user there and I'm
+    not able to respond." The on call agent sees what is going on and informs the human on call, saying, "Hey,
+    it seems our user is facing this issue and we might need to do something about it." Those are the two different
+    stacks.
+  sec: 1953
+  time: '32:33'
+  who: Madhu
+- line: Okay. I'm still getting used to it, but I think it's clearer. I'm really curious about the judge.
+  sec: 1995
+  time: '33:15'
+  who: Alexey
+- line: Yes.
+  sec: 2004
+  time: '33:24'
+  who: Madhu
+- header: How the LLM judge evaluates queries online
+- line: How did you create this judge? Usually we use judges for offline evaluation. Offline meaning that we want
+    to develop an agent and we want to know how well this agent works. Before we go live, we want to have this
+    gold standard dataset to evaluate how well the agent behaves, and I think you mentioned this gold standard
+    dataset. In your dataset, do you have the queries that were written before by humans plus the answers to these
+    queries?
+  sec: 2005
+  time: '33:25'
+  who: Alexey
+- line: Then you can use it offline to see if you can deploy this agent or not, but do you also have it online
+    as part of the pipeline? Is this the same judge? How did you create this judge? What did you use, and how
+    do you keep it up to date? How does it actually work?
+  sec: 2005
+  time: '33:25'
+  who: Alexey
+- line: Yeah. The LLM as judge also has a predefined set of queries and a set of outputs as well. If a user asks,
+    let's say, an acquisition question, it also has the sample output. When the data agent returns an answer,
+    it checks against those queries that the LLM judge has, and it also checks against the data it has. It also
+    has our other outputs, such as the reports we have generated and the non AI traditional dashboards and reports.
+  sec: 2067
+  time: '34:27'
+  who: Madhu
+- line: It makes sure that the numbers tie to those reports and dashboards, which ensures the actual data agent's
+    response is correct, and that's when the LLM as judge approves the response to the users.
+  sec: 2067
+  time: '34:27'
+  who: Madhu
+- line: Yeah. What is the work of the human on call? How exactly does the human get the data to review, and in
+    which cases do you escalate to a human? Do you also send good queries for the humans to check?
+  sec: 2132
+  time: '35:32'
+  who: Alexey
+- line: Humans are largely involved when the LLM as judge blocks the results.
+  sec: 2152
+  time: '35:52'
+  who: Madhu
+- line: Okay.
+  sec: 2158
+  time: '35:58'
+  who: Alexey
+- line: Sometimes users also report, saying, "Hey, I got the response, but that is incorrect." Then we go ahead
+    and update the LLM as judge validation results, asking why it did not flag the issue a user is calling out.
+    Then we know we need to add additional validation points in the LLM as judge to make sure that it catches
+    those kinds of issues in the future.
+  sec: 2159
+  time: '35:59'
+  who: Madhu
+- line: Do you send good queries to the on call human just to check that they are correct? I mean good queries,
+    queries that the judge did not block and queries that users did not report, to make sure that they're actually
+    good. Do you do anything like that?
+  sec: 2191
+  time: '36:31'
+  who: Alexey
+- line: No, we don't record good queries. We are recording only bad queries because at this point in time we are
+    actually trusting the agents to create quick queries on the fly, and it is largely pulling the right inputs
+    if it has sample queries. So we don't store any good queries. We are storing the bad queries and the bad outputs
+    to make sure that we train both the data agent and the LLM as judge agent.
+  sec: 2212
+  time: '36:52'
+  who: Madhu
+- line: I assume it wasn't always the case, was it? At the beginning, didn't you want to have trust in your agent?
+  sec: 2241
+  time: '37:21'
+  who: Alexey
+- line: Correct. If you're talking about 2024, we were doing...
+  sec: 2248
+  time: '37:28'
+  who: Madhu
+- line: Yeah, let's say we can rewind this particular implementation that you have, since at some point it was
+    a bit different. My question is, let's say I want to set up a system like that right now for a similar use
+    case. I have business users who ask questions about whatever business problems they want answers to, and I
+    want to design a system that does exactly that.
+  sec: 2252
+  time: '37:32'
+  who: Alexey
+- line: Yeah.
+  sec: 2286
+  time: '38:06'
+  who: Madhu
+- line: All the architectural parts that I need to have are more or less clear to me. You need to have the user
+    profile, the memory part, the orchestrator, and the data agent. The data agent has access to these knowledge
+    base files, and then there is a judge. The judge has the gold standard dataset with good proven answers. I
+    guess I will have to spend a lot of time preparing this, which is probably going to be the most difficult
+    part.
+  sec: 2287
+  time: '38:07'
+  who: Alexey
+- line: Then there's also this human on call agent. If I'm just starting this thing, to what extent do I want
+    to involve this human on call, and how much do I want to check? In this case, the important part would be
+    to make sure that our business users actually trust the output of the agent. If at the beginning they have
+    to flag everything and double check everything, wouldn't they say they don't really want to use the agent?
+    To what extent and how can we involve the human on call in this?
+  sec: 2287
+  time: '38:07'
+  who: Alexey
+- header: Building trust through business-user hackathons
+- line: Yeah. If you were to design this from the beginning today, just as we were designing it in 2024 or even
+    early 2025, the users would say exactly what you just said. They would say, "I would rather not take my chances
+    with this agent, and I would rather get the data directly from you guys in person instead of self service
+    because I just don't trust this." So we did a bunch of hackathons with these business users. We went and asked
+    the business users to break it.
+  sec: 2357
+  time: '39:17'
+  who: Madhu
+- line: We told them to ask all the complex questions that they would ask on a repetitive basis and see what the
+    agent responds with. We did that multiple times with multiple user groups, and then we trained it. It was
+    not an easy implementation. We had a lot of back and forth with the users, and we had to gain their trust
+    by repeating multiple cycles of testing with them. You can call it user acceptance testing, and after they
+    started seeing those results as part of those hackathons, that's when they started gaining confidence.
+  sec: 2357
+  time: '39:17'
+  who: Madhu
+- line: To your question, the on call agent back in the day would validate every single output. We would see what
+    the users were getting, what queries were written by the agent, and what the output was. Again, this was in
+    2024. Now we don't look into any of that agent's good responses or good queries. The on call agent is pulled
+    in only when something bad happens, when somebody reports an issue, or when the LLM as judge reports an issue.
+  sec: 2357
+  time: '39:17'
+  who: Madhu
+- line: Yeah, this approach with user research, the hackathons with business users as you call them, is really
+    nice. You just approach them and say, "Hey, this is the system we work on, can you break it for us, please?"
+  sec: 2468
+  time: '41:08'
+  who: Alexey
+- line: Yes.
+  sec: 2481
+  time: '41:21'
+  who: Madhu
+- line: Then at the beginning, I guess they managed, but with time it became more and more difficult for them
+    to actually break it.
+  sec: 2482
+  time: '41:22'
+  who: Alexey
+- line: Correct. We also set some boundaries as well, saying, "Here are the areas that we have trained the agent
+    on." If you're asking outside of them, yes, you can get wrong answers, but the number of times you would need
+    data outside those boundaries is very limited. The use cases are very limited. Your 80% of the use cases are
+    already pre trained, so go break it on those 80% of the use cases.
+  sec: 2490
+  time: '41:30'
+  who: Madhu
+- line: How difficult was it to convince these users to actually give you their time, because I imagine business
+    users are busy with other things? Since they also needed answers, was it not difficult for you to convince
+    them?
+  sec: 2515
+  time: '41:55'
+  who: Alexey
+- line: Correct. They needed answers, because as I said initially, we had a huge backlog piling up. Now, either
+    they have to wait for 10 days, 15 days, or sometimes even months to get the answers, or they can start trying
+    these new agents and see if they help them get answers on the fly. They can also change the request in the
+    chat anytime they want. When it comes to humans, they can't keep changing back and forth because it would
+    create cycles for both them and us.
+  sec: 2534
+  time: '42:14'
+  who: Madhu
+- line: For these hackathons, would you put many of them at the same time in the same room or on the same call,
+    or would you approach them individually and just have a call with them?
+  sec: 2568
+  time: '42:48'
+  who: Alexey
+- line: Yeah, we broke it down by region. We have the EMEA region, we have the India and APAC region, and we have
+    the Americas region, and their problems are somewhat similar by region.
+  sec: 2581
+  time: '43:01'
+  who: Madhu
+- line: The way they look at data and the way they make business decisions using data is a bit nuanced for those
+    regions. So we categorized them by region and then conducted these hackathons.
+  sec: 2594
+  time: '43:14'
+  who: Madhu
+- line: Okay. Was it not difficult for you to gather the people to be there?
+  sec: 2608
+  time: '43:28'
+  who: Alexey
+- line: 'We would give them enough time, and we also did something else: we recruited data champions per region.
+    We identified one person to start championing data in their region.'
+  sec: 2616
+  time: '43:36'
+  who: Madhu
+- line: Mhm.
+  sec: 2633
+  time: '43:53'
+  who: Alexey
+- line: That person helps us with organizing these events and rallying the people around in those regions. That
+    is what has helped us.
+  sec: 2634
+  time: '43:54'
+  who: Madhu
+- header: Multi-agent orchestration and on-the-fly HTML dashboards
+- line: Okay, interesting. If there were only one data agent, there would be no need for the orchestrator, would
+    there? What other agents does the orchestrator orchestrate?
+  sec: 2649
+  time: '44:09'
+  who: Alexey
+- line: Correct. We have a few other use cases. As I said, we also have some forecasting use cases, which we don't
+    want the data agent to handle, and it uses different systems as well. Some of the users are finance users
+    too. When the request comes to us, the orchestration agent decides whether it is more of a finance request
+    and sends it to the finance forecasting agent, or whether it is more of a data request and sends it to the
+    data agent.
+  sec: 2660
+  time: '44:20'
+  who: Madhu
+- line: We also have some informational agents about our broader organization, which our tech team manages. It
+    calls our tech team's information agents as well for questions about what is going on in the tech systems
+    or how something works. That is where the orchestration agent comes into the picture.
+  sec: 2660
+  time: '44:20'
+  who: Madhu
+- line: Okay. The orchestrator needs to know which agents are responsible for what kind of queries, and then it
+    simply delegates the execution.
+  sec: 2709
+  time: '45:09'
+  who: Alexey
+- line: Correct. We also support multiple businesses that have totally different users, different data, and different
+    analyses. That's why we also have two different agents, and the user permissions are also different. We have
+    one data agent for one business and another data agent for another business, and the orchestration agent knows
+    which one to call based on the user and the request.
+  sec: 2719
+  time: '45:19'
+  who: Madhu
+- line: Okay. You mentioned users can report a query, is that correct? They get an answer from this agent and
+    then they report it, but how do they know that the number is wrong?
+  sec: 2747
+  time: '45:47'
+  who: Alexey
+- line: First, the users have a business sense. If it is off by, let's say, 0.1% or 0.2%, they might not notice,
+    but if it is off by 20% or 30%, they would know right off the bat. That's one.
+  sec: 2761
+  time: '46:01'
+  who: Madhu
+- line: You expect to see 100,000, but you see 10,000. Then you realize something is off, don't you?
+  sec: 2777
+  time: '46:17'
+  who: Alexey
+- line: Correct, they would know right off the bat. We also have other traditional dashboards and traditional
+    reports that are still going out, which are non AI and very deterministic. They also have access to those
+    dashboards and reports, and when they see two different numbers, they call it out. That's one of the fundamental
+    tenets for our agents. We have to make sure that we are producing one single output regardless of a dashboard,
+    a report, or an agent.
+  sec: 2784
+  time: '46:24'
+  who: Madhu
+- line: Can the agent also bring up these dashboards?
+  sec: 2818
+  time: '46:58'
+  who: Alexey
+- line: Right now our dashboards are in a different stack, so we are bringing the dashboards into this stack as
+    well. Once that happens, the agent will also be able to see what is in the dashboard so that it can make sure
+    it is validating against that number. Yes, that is something that we are working on right now.
+  sec: 2824
+  time: '47:04'
+  who: Madhu
+- line: I don't know if you use ChatGPT regularly. For probably one month or so, they added widgets to ChatGPT,
+    and it makes it very interactive. There are little dashboards or little widgets in ChatGPT, which is super
+    amusing and interesting. I guess there is so much you can do with these kinds of things. Imagine the user
+    asks something and then you just bring them a dashboard; this is pretty cool.
+  sec: 2842
+  time: '47:22'
+  who: Alexey
+- line: Oh yeah, what we are doing internally is creating HTML based dashboards on the fly now. If a user is interacting
+    in the web interface or even in a Slack interface, based on the questions, the answers, and the visualizations,
+    since Slack can't render all the visualizations, we create an HTML dashboard on the fly. Users just click
+    that link, and it opens the dashboard in a browser.
+  sec: 2874
+  time: '47:54'
+  who: Madhu
+- header: Internal on-call agent for upstream data pipelines
+- line: Okay, we have a few questions from people who are joining, so thanks for the questions. The question is
+    about the on call agent. How does the on call agent work? I think we partly covered that, but I'm still a
+    bit confused because we have the judge, the on call agent, and also the human on call agent. How does this
+    escalation pipeline work from the moment the data agent reports something and the judge says, "Hey, it's not
+    correct"?
+  sec: 2904
+  time: '48:24'
+  who: Alexey
+- line: Well, the on call agent's responsibility is to make sure that our data pipelines are running.
+  sec: 2936
+  time: '48:56'
+  who: Madhu
+- line: Okay. So it's not related to the data agent. It's a separate entity that controls that the data ending
+    up in the warehouse is correct.
+  sec: 2944
+  time: '49:04'
+  who: Alexey
+- line: Correct. As I said, there are two different stacks. One is the user facing stack. When somebody reports
+    that a number is incorrect, the on call agent jumps in to see why it is incorrect first.
+  sec: 2954
+  time: '49:14'
+  who: Madhu
+- line: Are the pipelines running fine? Did we get the data from upstream correctly or not? Are there any changes
+    or defects that somebody else is working on that are still in the pipeline and have not been merged yet? It
+    does all these kinds of initial validations before it pulls in the actual human on call.
+  sec: 2972
+  time: '49:32'
+  who: Madhu
+- line: I understand. Okay, the idea here is that our data agent got some data and this data was wrong. Why was
+    the data wrong? Is it because there is a problem with the pipeline, a problem with the source data, or a problem
+    with the query? Then the on call agent figures this out, doesn't it?
+  sec: 2989
+  time: '49:49'
+  who: Alexey
+- line: If the problem is with the query, that's okay. If the problem is with the data, it's more serious. Then
+    the agent starts investigating and checking whether some data was dropped somewhere, doesn't it?
+  sec: 2989
+  time: '49:49'
+  who: Alexey
+- line: Correct. Depending on what the on call agent finds out, it will either create a ticket for our upstream
+    teams or inform our human on call, saying, "Hey, there is something going on here. It needs your attention."
+  sec: 3027
+  time: '50:27'
+  who: Madhu
+- line: Are the human on call analysts or engineers?
+  sec: 3044
+  time: '50:44'
+  who: Alexey
+- line: Both. We didn't have analysts per se. We had BI engineers and data engineers, so both of them are engineers.
+    Now we have removed that distinction. We are calling all of them full stack data engineers.
+  sec: 3050
+  time: '50:50'
+  who: Madhu
+- line: Full stack engineers.
+  sec: 3069
+  time: '51:09'
+  who: Alexey
+- line: That's what we are calling them right now.
+  sec: 3072
+  time: '51:12'
+  who: Madhu
+- line: Is it an official Amazon title, or is it just how you call them?
+  sec: 3074
+  time: '51:14'
+  who: Alexey
+- line: It's how we call them internally in my team. It's not an official Amazon title.
+  sec: 3078
+  time: '51:18'
+  who: Madhu
+- line: When you hire, is it still BI engineer and data engineer?
+  sec: 3083
+  time: '51:23'
+  who: Alexey
+- line: Correct. Now we are looking for the full skill set. Do you have analytical skills? Do you have data engineering
+    skills? Do you have AI engineering skills too?
+  sec: 3086
+  time: '51:26'
+  who: Madhu
+- line: Yeah, I think it's happening across the board. I spoke with a backend developer the other day, and she
+    was saying, "I don't really care what kind of stack I use these days."
+  sec: 3098
+  time: '51:38'
+  who: Alexey
+- line: Yeah, at this point, whether you are able to write two lines of code in a very specific way doesn't matter.
+    Knowing how to leverage all these AI systems and pull the right information out to the users is what matters
+    to us right now.
+  sec: 3109
+  time: '51:49'
+  who: Madhu
+- line: Okay, the question continues. Now I have more clarity on how the on call agent works. The next question
+    is whether it is designed to handle multiple services, and I think the answer is yes. It has an overview of
+    all the pipelines that are active, doesn't it?
+  sec: 3128
+  time: '52:08'
+  who: Alexey
+- line: Correct. The on call agent is designed to see our entire platform. It sees all the incoming data, all
+    the outgoing data, all the processing, and all the jobs. It also sees what kind of changes we have made in
+    the past, so it has information on all of that.
+  sec: 3144
+  time: '52:24'
+  who: Madhu
+- line: 'The question continues: are incidents and cases managed through a queue or a table based system? I don''t
+    know what a queue or table based system means here for managing incidents. Maybe you can answer how exactly
+    these incidents are managed.'
+  sec: 3161
+  time: '52:41'
+  who: Alexey
+- line: If the on call agent finds out that there is an issue from the upstream team and they have not sent the
+    data to us, it will look for that incident ticket from upstream. Then it will even go ahead and comment on
+    that incident saying, "Hey, we are also affected as one of your downstreams."
+  sec: 3182
+  time: '53:02'
+  who: Madhu
+- line: If the issue is within our own team, for example the pipeline is blocked because dependencies are not
+    met or timelines have been exceeded, it creates an incident within our team. It says, "Hey, something is going
+    on here. I looked into it, and the dependencies are not met, so I need you humans to go and look into it."
+    That's when it creates incidents for our own team as well.
+  sec: 3205
+  time: '53:25'
+  who: Madhu
+- header: Team structure, MCP access, and hardest engineering challenges
+- line: How many people are working on this system? Maybe the question is how many people you needed to make this
+    work and how many people work on this actively now. I guess at first there was an active phase of development,
+    and now it's maybe more in maintenance.
+  sec: 3231
+  time: '53:51'
+  who: Alexey
+- line: Correct. I would say we are still in an active phase of development, though a lot of systems that we built
+    over the last two or three years have gone into maintenance mode, as you rightly mentioned. In total, we are
+    a little more than 10 people.
+  sec: 3255
+  time: '54:15'
+  who: Madhu
+- line: As I said, we have all data engineers and BI engineers combined now. All the engineers are the same to
+    me in the team. Now we are doing different development because some users want questions answered on Slack,
+    while some users want questions answered in other AI tools they are using. Now we are building MCP servers
+    where there is one agent in the backend.
+  sec: 3270
+  time: '54:30'
+  who: Madhu
+- line: With the MCP servers, they can access our agent from any system they want. They can access it from Slack,
+    from email, or from other AI tools they're using. We are giving them multiple ingress points and multiple
+    channels for the same agent, which is something we're working on right now.
+  sec: 3270
+  time: '54:30'
+  who: Madhu
+- line: Very interesting. I have one last question for you. What was the most difficult part to work on and get
+    working in this project?
+  sec: 3313
+  time: '55:13'
+  who: Alexey
+- line: One is securing headcount and securing investments for this development. You have existing, challenging
+    business use cases, and you need to continue to serve the business because you can't slow down with the requests
+    of business users. At the same time, you also need to have this long term thinking about how you want to build
+    these systems and engines. At the same time, AI is evolving so fast on a daily basis, so how do you make sure
+    you don't end up building throwaway work?
+  sec: 3326
+  time: '55:26'
+  who: Madhu
+- line: This kind of thinking, convincing business leaders, and securing the development investments is what has
+    been challenging for me personally. Technically, there were a few challenges as well. However, this was the
+    biggest challenge I would say I have faced throughout this project.
+  sec: 3326
+  time: '55:26'
+  who: Madhu
+- line: Organizational challenges.
+  sec: 3396
+  time: '56:36'
+  who: Madhu
+- line: Yeah, because I was expecting you would say evals was the most difficult part, or convincing stakeholders.
+    I was expecting that kind of answer, so it was a very different one.
+  sec: 3397
+  time: '56:37'
+  who: Alexey
+- line: From my role perspective, since I largely interact with the business leaders, if you asked my team members,
+    they would definitely say building the LLM as a judge was one of the most difficult tasks we have done. It
+    has to make sure that it approves the output to the users, and sometimes it also has to have the power to
+    block the data to users. It has to do it on the fly without creating latency. That was one of the challenges
+    as well, so depending on who you ask in my team, if you ask my developers, they would say LLM as a judge was
+    the most difficult part. Since you asked me, getting all these investments right was the challenge for me.
+  sec: 3409
+  time: '56:49'
+  who: Madhu
+- header: Stakeholder adoption and closing thoughts
+- line: Was it difficult to get stakeholders to trust this data, or were they on board?
+  sec: 3453
+  time: '57:33'
+  who: Alexey
+- line: It took time. As I mentioned, it took a few hackathons. It took them breaking it and seeing, "Okay, it's
+    trustworthy to start using." It took some adoption time, and the entire buzz around AI also helped them because
+    they were feeling they had to start using it because it's AI.
+  sec: 3459
+  time: '57:39'
+  who: Madhu
+- line: 'Yeah, thanks a lot. What I got from this talk is a very detailed description of the system that you have.
+    It''s very detailed, and you really explained well how it works. One thing I''m really going to take away
+    from this is this hackathon, because I think it''s a really cool idea to get people''s trust: you just come
+    sit with them and say, "Let''s break it." Then I assume after a few iterations, they can no longer break it.'
+  sec: 3482
+  time: '58:02'
+  who: Alexey
+- line: Yeah, they can't.
+  sec: 3518
+  time: '58:38'
+  who: Madhu
+- line: Then once they cannot break it, they're like, "Okay, wait a minute, that means I can actually use it and
+    I can trust this data." Then they start using it. If there's anything I want to take away from this, it is
+    this trick or approach, because I think it's a really powerful idea. Thanks a lot for sharing this.
+  sec: 3520
+  time: '58:40'
+  who: Alexey
+- line: Of course. Thank you for all the questions. It was very thought provoking as I was explaining and going
+    through all those memories I had of building all these teams and systems. Thank you for bringing back all
+    these memories.
+  sec: 3539
+  time: '58:59'
+  who: Madhu
+- line: Thank you too. Well, it sounds like a very fun project. I wish you a lot of success and fun continuing
+    with this, and again, thanks a lot for sharing it. I also want to thank the people who joined us today and
+    asked questions. Thanks a lot.
+  sec: 3558
+  time: '59:18'
+  who: Alexey
+- line: Thank you. Thank you, Alexey, again for having me. It was an honor and a pleasure to share my knowledge
+    and experience here. I'm happy to do this more.
+  sec: 3576
+  time: '59:36'
+  who: Madhu
+- line: Yeah, we'll see you around, and enjoy the rest of your day.
+  sec: 3588
+  time: '59:48'
+  who: Alexey
