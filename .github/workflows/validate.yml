@@ -69,3 +69,35 @@ jobs:
           path: .tmp/migration-baseline/.tmp/attestation/*.json
           if-no-files-found: error
           retention-days: 30
+
+  # The production content sync parses this repository with the importers of
+  # the website release production serves, and goes "partial" while one of them
+  # refuses a file (11 Dec 2026: newsletter.yaml moved its issue_parts to
+  # example_title/example_url 63 minutes before the importer did).  Run those
+  # importers over the pushed commit first, so a file they refuse fails here
+  # with the sync's own message.  It needs the network and production's answer,
+  # which is why it is its own job and not part of `make check`.
+  importer:
+    name: Content parses with the production importer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      UV_FROZEN: "1"
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install Python
+        run: uv python install 3.13
+
+      - name: Sync locked dependencies
+        run: uv sync --frozen
+
+      - name: Check the commit with the website's content importers
+        run: uv run --frozen python scripts/validate_importer.py

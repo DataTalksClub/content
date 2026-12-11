@@ -154,6 +154,20 @@ uv run ruff check .
 uv run ruff format --check .
 ```
 
+The website's content importers check the repository too. Its production
+content sync parses this repository with the importers of the website release
+production serves, so a push that needs a newer importer fails every sync until
+that release lands. Each push therefore runs `scripts/validate_importer.py` in
+CI ("Validate content", job "Content parses with the production importer"):
+it runs the importers of the commit production serves over the committed tree
+and fails with the sync's own message for a file they refuse. When changing the
+shape of a structured file (`newsletter.yaml`, `slack.yaml`,
+`podcast-platforms.yaml`), push the website's parser change first, wait until
+`https://datatalks.club/health/ready` reports its commit, then push the content.
+`make validate-importer` runs the same check by hand;
+`make validate-importer ARGS="--ref main"` checks with the website's main
+branch instead.
+
 Every podcast must provide `description` as a non-empty string scalar. The
 validator rejects missing, blank, null, numeric, boolean, sequence, and mapping
 descriptions. It also rejects embedded podcast transcript arrays, missing or

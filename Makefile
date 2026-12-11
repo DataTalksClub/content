@@ -1,10 +1,17 @@
-.PHONY: sync validate validate-removals validate-repairs validate-editorial-overlay validate-source-correction verify-source attest attest-source-correction article-faq-report article-faq-apply podcast-summaries test lint format-check check
+.PHONY: sync validate validate-importer validate-removals validate-repairs validate-editorial-overlay validate-source-correction verify-source attest attest-source-correction article-faq-report article-faq-apply podcast-summaries test lint format-check check
 
 sync:
 	uv sync --frozen
 
 validate:
 	uv run python scripts/validate_content.py
+
+# Check the committed content with the website's content importers, as the
+# production content sync runs them: what they refuse fails here first.  Needs
+# the network.  ARGS="--ref main" checks with the website's main branch instead
+# of the commit production serves.
+validate-importer:
+	uv run --frozen python scripts/validate_importer.py $(ARGS)
 
 validate-removals:
 	uv run python -m scripts.removal_manifest
