@@ -10,7 +10,7 @@ heading: Privacy
 
 ## 1. Who Is Responsible
 
-DataTalks.Club, Schönensche Str. 13, 10439 Berlin, Germany, represented by Alexey Grigorev. Contact: [alexey@datatalks.club](mailto:alexey@datatalks.club).
+DataTalks.Club, Schonensche Straße 13, 10439 Berlin, Germany, represented by Alexey Grigorev. Contact: [alexey@datatalks.club](mailto:alexey@datatalks.club).
 
 ## 2. What This Site Stores When You Join a Waitlist
 
@@ -26,7 +26,7 @@ Page views are measured only through the DataTalks.Club website's consent-based 
 
 ## 5. Who Processes the Data
 
-Amazon Web Services EMEA SARL stores the waitlist in the EU (Ireland, region eu-west-1) and runs the service that receives the form. This site is hosted on the DataTalks.Club platform, which processes your IP address and browser details in its server logs to deliver the pages and to keep the service secure. Amazon Web Services does the same for the service that receives the form. These logs are not linked to your waitlist entry. Emails are sent through Amazon SES.
+The waitlist is stored in the DataTalks.Club website database, hosted by Contabo in the EU, and the website itself receives the form. This site is hosted on the DataTalks.Club platform, which processes your IP address and browser details in its server logs to deliver the pages and to keep the service secure. These logs are not linked to your waitlist entry. Emails are sent through Relay, our own email service, which delivers through Amazon SES.
 
 Amazon is a US company or belongs to one. Where data reaches the USA, the transfer is covered by the EU-US Data Privacy Framework or by the EU standard contractual clauses.
 
@@ -42,4 +42,4 @@ Access, rectification, erasure, restriction, data portability and objection (Art
 
 ## 8. Last Updated
 
-17 November 2026.
+11 December 2026.
