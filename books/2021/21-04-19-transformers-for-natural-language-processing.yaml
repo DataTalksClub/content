@@ -17,15 +17,55 @@ archive:
 - name: Krzysztof Ograbek
   text: 'Denis Rothman thank you for doing this!! Maybe I''ll start with this question: Do transformers
     outperform RNNs in any kind of NLP tasks? What makes transformers so great?'
-  replies: []
+  replies:
+  - name: Denis Rothman
+    text: 'Krzysztof Ograbek There are to reasons transformers outperform RNNs:'
+  - name: Denis Rothman
+    text: 'Krzysztof Ograbek I mean there are "two" 🙂 main reasons: 1.optimal transport= RNNs carry all
+      of the information from word(or token) to word and pile the information up in a big backback. 2/
+      The architecture of RNNs is obsolete with variable sized layers. Transformers have fixed sized industrialized
+      layers. I explain this in chapter 1 of my book but also in this video:'
+  - name: Denis Rothman
+    text: Krzysztof Ograbek This is the link to the video [https://youtu.be/tQTpCvZ1-0w](https://youtu.be/tQTpCvZ1-0w)
+  - name: Denis Rothman
+    text: 'Krzysztof Ograbek Proof? Transformers have wiped RNNs off the top ranks of the SuperGlue Leaderboard:'
+  - name: Denis Rothman
+    text: Krzysztof Ograbek Here is the link to SuperGlue:[https://super.gluebenchmark.com/leaderboard/](https://super.gluebenchmark.com/leaderboard/)
 - name: Rodney Silva
   text: Denis Rothman Hi! How should a beginner implement Transformers? Using Hugging Face,Google Trax,MS
     Azure or implement from scratch to control maintenance?
-  replies: []
+  replies:
+  - name: Denis Rothman
+    text: Rodney Silva A beginner should begin by understanding the original Transfomer model explained
+      in Chapter 1 of my book. Even with a piece of paper and a pencil! Or a spreadsheet!
+  - name: Denis Rothman
+    text: Rodney Silva Implementing in a real-life project is something else entirely. If it's a low level
+      non-strategic project and isn't really necessary and the project has only a small budget because
+      of that, you can implement almost anything you find since the interest of the solution will be limited!
+      Now if you are implementing Transformers in a critical project, that's something else...
+  - name: Denis Rothman
+    text: Rodney Silva The first question is what is the goal of the project. To really understand it.
+      Then to go hunting for the right data with standard software approaches. This can take anywhere
+      from 1 month to 6 months, a year, and maybe two years! In the meantime, you need to find a reason
+      for your customer or employer to keep you on the project so it stays alive! If you understand the
+      project, you can begin with a useful user interface that enables the users to visualize, understand
+      their data and run short but productive tasks. ...
+  - name: Denis Rothman
+    text: Rodney Silva If you can get your project in cruise mode as described above then you have plenty
+      of time to build a transformer prototype of the project with the model you find best suited for
+      the project in terms of SLA (Service Level Agreement) with the customer. SLA is standard IT practice
+      that is well documented and contractual.
 - name: Mert Bozkır
   text: Denis Rothman What do you think about  future of Natural Language Processing? What will the location
     of the Transformers in future ?
-  replies: []
+  replies:
+  - name: Denis Rothman
+    text: 'Mert Bozkır Your question : What do you think about future of Natural Language Processing?
+      What will the location of the Transformers in future ? My answer: I see transformer-driven NLP (until
+      a new model comes up) on Cloud platforms such as AWS, Googe Cloud or IBM Cloud or another giant
+      such as Microsoft Azure. Why? They have reliable scalable servers! I doubt anybody can match without
+      the power to back up the sales. The smaller solutions will survive but not be critical unless they
+      are partners of the tech giants. NLP will spread out to every area of human activity.'
 - name: Lalit Pagaria
   text: Denis Rothman Isn't Transformers constraints by compute resources? What is way forward for startups
     with less resources?
@@ -33,59 +73,17 @@ archive:
 - name: Vladimir Finkelshtein
   text: When do you think we will see transformers for non-NLP tasks? There seem to be papers and attempts
     with transformers for vision, but no breakthrough, or at least no mainstream adoption of it.
-  replies: []
+  replies:
+  - name: Denis Rothman
+    text: Vladimir Finkelshtein Now, let's take your question a bit further for non-NLP transformers.
+      I see powerful solutions being kept secret by tech giants. For example, in terms of recommenders,
+      China has access to far more data in terms of volumes and information than anybody in the world.
+      They are advancing toward a digital society and are many years ahead of the West. For example, they
+      have a national digital currency that is expanding with information (like VISA with its tens of
+      thousands of transactions per minute but China is more like 300 000 transactions per minute). You
+      can easily perceive the patterns you can draw from that with sequences of customer behavior.
 - name: Denis Rothman
   text: I'm live so you can ask any question you wish.
-  replies: []
-- name: Denis Rothman
-  text: 'Krzysztof Ograbek There are to reasons transformers outperform RNNs:'
-  replies: []
-- name: Denis Rothman
-  text: 'Krzysztof Ograbek I mean there are "two" 🙂 main reasons: 1.optimal transport= RNNs carry all
-    of the information from word(or token) to word and pile the information up in a big backback. 2/ The
-    architecture of RNNs is obsolete with variable sized layers. Transformers have fixed sized industrialized
-    layers. I explain this in chapter 1 of my book but also in this video:'
-  replies: []
-- name: Denis Rothman
-  text: Krzysztof Ograbek This is the link to the video [https://youtu.be/tQTpCvZ1-0w](https://youtu.be/tQTpCvZ1-0w)
-  replies: []
-- name: Denis Rothman
-  text: 'Krzysztof Ograbek Proof? Transformers have wiped RNNs off the top ranks of the SuperGlue Leaderboard:'
-  replies: []
-- name: Denis Rothman
-  text: Krzysztof Ograbek Here is the link to SuperGlue:[https://super.gluebenchmark.com/leaderboard/](https://super.gluebenchmark.com/leaderboard/)
-  replies: []
-- name: Denis Rothman
-  text: Rodney Silva A beginner should begin by understanding the original Transfomer model explained
-    in Chapter 1 of my book. Even with a piece of paper and a pencil! Or a spreadsheet!
-  replies: []
-- name: Denis Rothman
-  text: Rodney Silva Implementing in a real-life project is something else entirely. If it's a low level
-    non-strategic project and isn't really necessary and the project has only a small budget because of
-    that, you can implement almost anything you find since the interest of the solution will be limited!
-    Now if you are implementing Transformers in a critical project, that's something else...
-  replies: []
-- name: Denis Rothman
-  text: Rodney Silva The first question is what is the goal of the project. To really understand it. Then
-    to go hunting for the right data with standard software approaches. This can take anywhere from 1
-    month to 6 months, a year, and maybe two years! In the meantime, you need to find a reason for your
-    customer or employer to keep you on the project so it stays alive! If you understand the project,
-    you can begin with a useful user interface that enables the users to visualize, understand their data
-    and run short but productive tasks. ...
-  replies: []
-- name: Denis Rothman
-  text: Rodney Silva If you can get your project in cruise mode as described above then you have plenty
-    of time to build a transformer prototype of the project with the model you find best suited for the
-    project in terms of SLA (Service Level Agreement) with the customer. SLA is standard IT practice that
-    is well documented and contractual.
-  replies: []
-- name: Denis Rothman
-  text: 'Mert Bozkır Your question : What do you think about future of Natural Language Processing? What
-    will the location of the Transformers in future ? My answer: I see transformer-driven NLP (until a
-    new model comes up) on Cloud platforms such as AWS, Googe Cloud or IBM Cloud or another giant such
-    as Microsoft Azure. Why? They have reliable scalable servers! I doubt anybody can match without the
-    power to back up the sales. The smaller solutions will survive but not be critical unless they are
-    partners of the tech giants. NLP will spread out to every area of human activity.'
   replies: []
 - name: Denis Rothman
   text: 'Vladimir Finkelshtein Your question: When do you think we will see transformers for non-NLP tasks?
@@ -109,15 +107,6 @@ archive:
     text: As for vision, for example this paper ([https://arxiv.org/abs/2010.11929](https://arxiv.org/abs/2010.11929))
       claims that transformers achieve almost SOTA or SOTA performance with significantly reduced training
       resources. So perhaps scalability can play a role in adopting transformers there.
-- name: Denis Rothman
-  text: Vladimir Finkelshtein Now, let's take your question a bit further for non-NLP transformers. I
-    see powerful solutions being kept secret by tech giants. For example, in terms of recommenders, China
-    has access to far more data in terms of volumes and information than anybody in the world. They are
-    advancing toward a digital society and are many years ahead of the West. For example, they have a
-    national digital currency that is expanding with information (like VISA with its tens of thousands
-    of transactions per minute but China is more like 300 000 transactions per minute). You can easily
-    perceive the patterns you can draw from that with sequences of customer behavior.
-  replies: []
 - name: Denis Rothman
   text: 'Lalit Pagaria Your question:Isn''t Transformers constraints by compute resources? What is way
     forward for startups with less resources? My answer: Let''s go beyond the hype and into the real topic!

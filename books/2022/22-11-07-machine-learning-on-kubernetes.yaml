@@ -31,15 +31,14 @@ archive:
     text: K8S provides a compatibility layer to move through clouds. or If you are on-premise (regulations
       e.g.), K8S provides cloud like benefits of scaling to the on-premise workloads
 - name: Ross Brigoli
-  text: Good question. Apart from cost and vendor lock-ins, Kubernetes allows you to use the same environment
+  text: 'Good question. Apart from cost and vendor lock-ins, Kubernetes allows you to use the same environment
     for both development, experiments and production. This means unified experience and standard deployment
     and operational tasks. You can take advantage of the open source observability tools that work well
     in Kubernetes. Kubernetes runs on the edge devices as well, wether its on a vehicle or satellites.
-  replies: []
-- name: Ross Brigoli
-  text: There are products that can manage multiple Kubernetes instances and Kubernetes deployments in
-    one place. Traditional software engineering teams are already gaining benefits from this through DevOps.
-    Why not bring this benefits to data science and ML workloads.
+
+    There are products that can manage multiple Kubernetes instances and Kubernetes deployments in one
+    place. Traditional software engineering teams are already gaining benefits from this through DevOps.
+    Why not bring this benefits to data science and ML workloads.'
   replies: []
 - name: Alexey Grigorev
   text: What do you think of KServe and other tools on top of Kubernetes? Are they making our life easier
@@ -81,10 +80,9 @@ archive:
     \ like AWS Lambda which might seem easier and faster? \n4. Finally, what workflow tools do you best\
     \ recommend for deploying ML workflows on Kubernetes and does your book touch on that? I know there\
     \ are a few but I’d like to know the pros and cons and your best recommendations. \nThank you!"
-  replies: []
-- name: Machine Learning in Production
-  text: Great questions onyeka okonji.
-  replies: []
+  replies:
+  - name: Machine Learning in Production
+    text: Great questions onyeka okonji.
 - name: Machine Learning in Production
   text: '1- The book does not use terraform. Kubernetes is our abstraction layer for this book
 

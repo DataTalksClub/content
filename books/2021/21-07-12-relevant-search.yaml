@@ -99,12 +99,11 @@ archive:
     text: 'improvement areas: dense vector retrieval (like embeddings) is an active area of data structures
       research. Like the “Approximate nearest neighbors” topic'
 - name: Doug Turnbull
-  text: Shameless plug, if you like my book, be sure to also check out [AI Powered Search](http://aipoweredsearch.com)
+  text: 'Shameless plug, if you like my book, be sure to also check out [AI Powered Search](http://aipoweredsearch.com)
     which I’ve contributed 2 chapters to so far (on Learning to Rank and gathering search training data
     from clicks)
-  replies: []
-- name: Doug Turnbull
-  text: and ping me if you’re curious about working with me at Shopify!
+
+    and ping me if you’re curious about working with me at Shopify!'
   replies: []
 - name: Wendy Mak
   text: at what point would you decide it's worthwhile to add your custom ML on top of elasticsearch?

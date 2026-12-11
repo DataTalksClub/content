@@ -218,33 +218,20 @@ archive:
     \ from GenAI services for potential data leaks or sensitive information.\n6. User Training: Educate\
     \ employees on responsible use of public GenAI tools and the risks of sharing sensitive data.\n7.\
     \ Contractual Safeguards: Ensure service agreements include robust data protection clauses, clarifying\
-    \ data ownership and deletion policies."
-  replies: []
-- name: Mario Lazo
-  text: 'I also want to give an excerpt from the book... about AI-Powered Data Anonymization Techniques
-
-    Here is an example of AI-powered data anonymization techniques:
-
-    a) Differential Privacy: This technique adds carefully calibrated noise to data or analysis results
-    to ensure individual records cannot be identified, while maintaining overall statistical accuracy.
-    Apple has used this to gather user insights privately.
-
-    b) Generative Adversarial Networks (GANs): GANs can generate synthetic datasets that preserve the
-    statistical properties of the original data without containing actual individual records. This synthetic
-    data can be used for AI training and analysis without privacy concerns.
-
-    c)  Automated Feature Engineering: AI models automatically identify and transform data features to
-    enhance privacy while preserving analytical value.
-
-    d) Federated Learning: While not strictly anonymization, this technique keeps personal data on user
-    devices and only shares model updates, reducing exposure of sensitive data.
-
-    e) Data Masking: Replaces original values with artificial but realistic data that cannot be reverse
-    engineered.
-
-    f) Data Generalization: Reduces precision of data (e.g. exact age to age range) to make it less identifiable.
-
-    g) Data Swapping: Interchanges values of selected records to protect against identification.'
+    \ data ownership and deletion policies.\nI also want to give an excerpt from the book... about AI-Powered\
+    \ Data Anonymization Techniques\nHere is an example of AI-powered data anonymization techniques:\n\
+    a) Differential Privacy: This technique adds carefully calibrated noise to data or analysis results\
+    \ to ensure individual records cannot be identified, while maintaining overall statistical accuracy.\
+    \ Apple has used this to gather user insights privately.\nb) Generative Adversarial Networks (GANs):\
+    \ GANs can generate synthetic datasets that preserve the statistical properties of the original data\
+    \ without containing actual individual records. This synthetic data can be used for AI training and\
+    \ analysis without privacy concerns.\nc)  Automated Feature Engineering: AI models automatically identify\
+    \ and transform data features to enhance privacy while preserving analytical value.\nd) Federated\
+    \ Learning: While not strictly anonymization, this technique keeps personal data on user devices and\
+    \ only shares model updates, reducing exposure of sensitive data.\ne) Data Masking: Replaces original\
+    \ values with artificial but realistic data that cannot be reverse engineered.\nf) Data Generalization:\
+    \ Reduces precision of data (e.g. exact age to age range) to make it less identifiable.\ng) Data Swapping:\
+    \ Interchanges values of selected records to protect against identification."
   replies: []
 - name: Jayaram
   text: 'Hi Mario, Justin,

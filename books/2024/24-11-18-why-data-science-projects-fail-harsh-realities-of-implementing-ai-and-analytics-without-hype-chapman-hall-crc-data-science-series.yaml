@@ -111,49 +111,37 @@ archive:
 - name: Doug Gray
   text: 'We highly recommend you read the book as it is replete with great stories and examples of why
     projects fail (and succeed)--- but the The TOP 10 List that I put together originally and served as
-    my contribution to the book''s foundation is as follows:'
-  replies: []
-- name: Doug Gray
-  text: 1. Not understanding the business problem
-  replies: []
-- name: Doug Gray
-  text: 2. Data issues
-  replies: []
-- name: Doug Gray
-  text: 3. Misapplying the model
-  replies: []
-- name: Doug Gray
-  text: 4. Solving a problem that is not a business priority (focus on high value business problems, questions,
+    my contribution to the book''s foundation is as follows:
+
+    1. Not understanding the business problem
+
+    2. Data issues
+
+    3. Misapplying the model
+
+    4. Solving a problem that is not a business priority (focus on high value business problems, questions,
     decisions)
-  replies: []
-- name: Doug Gray
-  text: 5. Communication (or lack thereof)
-  replies: []
-- name: Doug Gray
-  text: 6. Change management issues
-  replies: []
-- name: Doug Gray
-  text: 7. Unrealistic expectations (on business value realization, timeline, scope, etc)
-  replies: []
-- name: Doug Gray
-  text: 8. Project management issues (Only 20% of IT projects achieved scope, timeline, and budget (Standish
+
+    5. Communication (or lack thereof)
+
+    6. Change management issues
+
+    7. Unrealistic expectations (on business value realization, timeline, scope, etc)
+
+    8. Project management issues (Only 20% of IT projects achieved scope, timeline, and budget (Standish
     Group CHAOS report, and most DS projects evolve into IT projects to put them in to Production mode)
-  replies: []
-- name: Doug Gray
-  text: 9. Excessive focus on models and technologies
-  replies: []
-- name: Doug Gray
-  text: 10. Getting the model from Sandbox to Production System (Models make the enterprise smarter, models
+
+    9. Excessive focus on models and technologies
+
+    10. Getting the model from Sandbox to Production System (Models make the enterprise smarter, models
     embedded in production systems make the enterprise more economically efficient--- Tom Davenport, and
     THAT is the end game, goal.
-  replies: []
-- name: Doug Gray
-  text: Building models is easy. Building models into enterprise grade production systems embedded in
-    business processes is 10-100X more difficult, complex, costly--- Doug Gray (this was confirmed in
-    a recent MIT research report)
-  replies: []
-- name: Doug Gray
-  text: BONUS--- 11. Leadership and 12. Culture
+
+    Building models is easy. Building models into enterprise grade production systems embedded in business
+    processes is 10-100X more difficult, complex, costly--- Doug Gray (this was confirmed in a recent
+    MIT research report)
+
+    BONUS--- 11. Leadership and 12. Culture'
   replies: []
 - name: Till
   text: '&gt; then a stunning 80% (or more) of analytics projects will continue to fail
@@ -164,10 +152,9 @@ archive:
     text: As Doug wrote, for us personally, luckily not. We've both been fortunate to work for analytically
       mature organisations
 - name: Doug Gray
-  text: Wali, I hope this addresses your question---
-  replies: []
-- name: Doug Gray
-  text: 80% is a rate confirmed in numerous published articles, studies, and research reports, yes---
+  text: 'Wali, I hope this addresses your question---
+
+    80% is a rate confirmed in numerous published articles, studies, and research reports, yes---'
   replies: []
 - name: Doug Gray
   text: But the rate is higher for analytically immature orgs like 90%, and lower for analytically mature
@@ -182,12 +169,11 @@ archive:
     text: But many examples in the book come from colleagues stories that run the gamut from large Fortune
       500 companies to start ups that also range from analytically immature to mature.
 - name: Doug Gray
-  text: A failure rate of 10-20% is to be expected given how difficult this is, and 0% would imply that
+  text: 'A failure rate of 10-20% is to be expected given how difficult this is, and 0% would imply that
     your org is not stretching or taking enough risk and experimenting
-  replies: []
-- name: Doug Gray
-  text: We focus on avoidable failures--- failures we can avert using lessons learned as we describe in
-    detail in the book
+
+    We focus on avoidable failures--- failures we can avert using lessons learned as we describe in detail
+    in the book'
   replies: []
 - name: Doug Gray
   text: 'Ahmed, we need to remove the stigma of failure and realize Failure is Feedback--- fail fast and
@@ -442,7 +428,21 @@ archive:
     I think defining the right success metrics is always a tricky part of any AI project. Could you share
     any frameworks or practical tips for identifying the most meaningful metrics, especially in projects
     where the business impact might not be immediately measurable?'
-  replies: []
+  replies:
+  - name: Doug Gray
+    text: Ahmed Yassin Metrics should reflect quantities or statistics the business (leadership, managers,
+      shareholders, board members) cares about deeply and that impact financial performance and or economic
+      efficiency of the business. Most businesses have KPIs--- Key Performance Indicators that measure
+      the health of the business--- in retail COGs, inventory costs, and labor costs are big drivers,
+      in airlines flight crew labor and jet fuel costs are the biggest two operating expenses on the income
+      statement. The data should be in ERP systems, financial statements/systems, HR systems, and may
+      need to be consolidated into a data warehouse, lake, lakehouse, or mesh so it can be analyzed. Sometimes
+      you need to conduct experiments and collect the data to measure the status quo approach to a new
+      and improved DS/AI solution approach to see how KPIs are affected and to what magnitude. Our advice
+      is to work closely with business leaders, managers, subject matter/domain experts that understand
+      the underlying business processes and the metrics used to measure how well or not the system is
+      performing. DS/AI folks should not have to come up with metrics on their own--- work alongside the
+      people that do the work.
 - name: Aizzaac
   text: 'Doug Gray Evan Shellshear
 
@@ -451,31 +451,44 @@ archive:
   - name: Evan Shellshear
     text: That's excellent and a core issue we raise in the book and Doug's response below nails this
       one.
-- name: Doug Gray
-  text: Aizzaac Technologies in and of themselves are not unrealistic, but rather how they are applied
-    and or an unrealistic expectation of their application complexity or the benefits that will be gained
-    are unrealistic. Technologies should not drive the project--- the business problem, question, or decision
-    is the primary consideration--- then you figure out what is the most appropriate technology/modeling
-    methodology to address the situation at hand. Sometimes complexity (or cost) inhibits a solution---
-    so we use a heuristic algorithm instead of say an optimal solution to reduce compute time and get
-    a "good answer quickly instead of the "optimal answer that is super costly." Some teams may say "let's
-    do a a computer vision project"--- that is not the best place to start--- rather "let's automate inspection
-    of our tractor trailers to verify broken seals or locks, damage, or obscured ID tags... and let's
-    experiment with computer vision to see if we can get a good result to solve that problem"--- that
-    is a better approach. IMO.
-  replies: []
-- name: Doug Gray
-  text: Aizzaac Practioner DS folks should have a deep understanding of DS projects to ensure their validity
-    and correct application. Practitioner business people or leaders do not need to have a deep technical
-    understanding but they should understand generally how the model is working to achieve the results
-    to avoid "black box" syndrome--- "before and after the model" experiments comparing results, gamification
-    "can you beat the model's performance?", story boarding walkthroughs, and lots of testing and validation
-    can help non-technical folks be confident in the model results being produced.
-  replies: []
-- name: Doug Gray
-  text: Aizzaac We addressed the failure rates using these top ten factors in the book, backed up by research
-    and real-world case study stories---
-  replies: []
+  - name: Doug Gray
+    text: Aizzaac Technologies in and of themselves are not unrealistic, but rather how they are applied
+      and or an unrealistic expectation of their application complexity or the benefits that will be gained
+      are unrealistic. Technologies should not drive the project--- the business problem, question, or
+      decision is the primary consideration--- then you figure out what is the most appropriate technology/modeling
+      methodology to address the situation at hand. Sometimes complexity (or cost) inhibits a solution---
+      so we use a heuristic algorithm instead of say an optimal solution to reduce compute time and get
+      a "good answer quickly instead of the "optimal answer that is super costly." Some teams may say
+      "let's do a a computer vision project"--- that is not the best place to start--- rather "let's automate
+      inspection of our tractor trailers to verify broken seals or locks, damage, or obscured ID tags...
+      and let's experiment with computer vision to see if we can get a good result to solve that problem"---
+      that is a better approach. IMO.
+  - name: Doug Gray
+    text: Aizzaac Practioner DS folks should have a deep understanding of DS projects to ensure their
+      validity and correct application. Practitioner business people or leaders do not need to have a
+      deep technical understanding but they should understand generally how the model is working to achieve
+      the results to avoid "black box" syndrome--- "before and after the model" experiments comparing
+      results, gamification "can you beat the model's performance?", story boarding walkthroughs, and
+      lots of testing and validation can help non-technical folks be confident in the model results being
+      produced.
+  - name: Doug Gray
+    text: Aizzaac We addressed the failure rates using these top ten factors in the book, backed up by
+      research and real-world case study stories---
+  - name: Doug Gray
+    text: Aizzaac Data in and of itself has no value--- data used to solve a problem, answer a question,
+      make a decision can generate business value and economic impact. Figure out what are the "big rocks"
+      and "big opportunities" your firm is facing--- frame those as business problems, questions, or decisions---
+      use your financial statements to apply revenue and cost figures--- for example the cost of excess
+      inventory, input costs like labor and fuel--- prioritize these based on magnitude, and then find
+      the data needed to model these scenarios--- the data takes on value when used to solve a problem---
+      or answer a question or make a decision.
+  - name: Doug Gray
+    text: Aizzaac Avoid shiny object syndrome by not leading with technical solutions--- do not become
+      enamored with the latest new new thing, like ChatGPT in and of itself--- focus on the most valuable,
+      high impact business problems, questions, decisions--- the model or technology you use is secondary---
+      focus on how are we creating something new to enhance the customer experience or change customer
+      behavior or transform operations--- the technical solution is secondary, never primary, it is a
+      means to an end, not an end in itself.
 - name: Doug Gray
   text: '1. Not understanding the business problem
 
@@ -507,10 +520,9 @@ archive:
     [11:47 AM] Doug Gray
 
     8. Project management issues (Only 20% of IT projects achieved scope, timeline, and budget (Standish
-    Group CHAOS report, and most DS projects evolve into IT projects to put them in to Production mode)'
-  replies: []
-- name: Doug Gray
-  text: '1. Aizzaac Not understanding the business problem
+    Group CHAOS report, and most DS projects evolve into IT projects to put them in to Production mode)
+
+    1. Aizzaac Not understanding the business problem
 
     [11:45 AM] Doug Gray
 
@@ -551,37 +563,6 @@ archive:
     10. Getting the model from Sandbox to Production System (Models make the enterprise smarter, models
     embedded in production systems make the enterprise more economically efficient--- Tom Davenport, and
     THAT is the end game, goal'
-  replies: []
-- name: Doug Gray
-  text: Aizzaac Data in and of itself has no value--- data used to solve a problem, answer a question,
-    make a decision can generate business value and economic impact. Figure out what are the "big rocks"
-    and "big opportunities" your firm is facing--- frame those as business problems, questions, or decisions---
-    use your financial statements to apply revenue and cost figures--- for example the cost of excess
-    inventory, input costs like labor and fuel--- prioritize these based on magnitude, and then find the
-    data needed to model these scenarios--- the data takes on value when used to solve a problem--- or
-    answer a question or make a decision.
-  replies: []
-- name: Doug Gray
-  text: Aizzaac Avoid shiny object syndrome by not leading with technical solutions--- do not become enamored
-    with the latest new new thing, like ChatGPT in and of itself--- focus on the most valuable, high impact
-    business problems, questions, decisions--- the model or technology you use is secondary--- focus on
-    how are we creating something new to enhance the customer experience or change customer behavior or
-    transform operations--- the technical solution is secondary, never primary, it is a means to an end,
-    not an end in itself.
-  replies: []
-- name: Doug Gray
-  text: Ahmed Yassin Metrics should reflect quantities or statistics the business (leadership, managers,
-    shareholders, board members) cares about deeply and that impact financial performance and or economic
-    efficiency of the business. Most businesses have KPIs--- Key Performance Indicators that measure the
-    health of the business--- in retail COGs, inventory costs, and labor costs are big drivers, in airlines
-    flight crew labor and jet fuel costs are the biggest two operating expenses on the income statement.
-    The data should be in ERP systems, financial statements/systems, HR systems, and may need to be consolidated
-    into a data warehouse, lake, lakehouse, or mesh so it can be analyzed. Sometimes you need to conduct
-    experiments and collect the data to measure the status quo approach to a new and improved DS/AI solution
-    approach to see how KPIs are affected and to what magnitude. Our advice is to work closely with business
-    leaders, managers, subject matter/domain experts that understand the underlying business processes
-    and the metrics used to measure how well or not the system is performing. DS/AI folks should not have
-    to come up with metrics on their own--- work alongside the people that do the work.
   replies: []
 - name: Aizzaac
   text: Doug Gray How can organizations balance the need for innovation with the need for practical, business-oriented

@@ -20,33 +20,28 @@ archive:
 - name: Angelica Lo Duca
   text: Hi to everyone, just to trigger the discussion. Do you think Generative AI is helpful in data
     storytelling?
-  replies: []
-- name: Yi Huei
-  text: 'I think definitely yes! Generative AI helps people who are not good at Data storytelling, coding
-    or data visualization.
+  replies:
+  - name: Yi Huei
+    text: 'I think definitely yes! Generative AI helps people who are not good at Data storytelling, coding
+      or data visualization.
 
-    But it also let user to limit their imagination for creating or establishing their own ideas.'
-  replies: []
-- name: Yi Huei
-  text: ps. I just start to read this book " [Data Storytelling with Altair and AI](/books/20240902-data-storytelling-with-altair-and-ai.html)"--truly
-    amazing!
-  replies: []
+      But it also let user to limit their imagination for creating or establishing their own ideas.'
+  - name: Yi Huei
+    text: ps. I just start to read this book " [Data Storytelling with Altair and AI](/books/20240902-data-storytelling-with-altair-and-ai.html)"--truly
+      amazing!
 - name: Yi Huei
   text: I also wonder if anyone use AI to create dashboard-if yes, could you please share the expereinces
     with us?
-  replies: []
-- name: Angelica Lo Duca
-  text: I like the idea that AI can increase imagination and creativity if you use it as a companion or
-    friend with whom you can  discuss. My boss says that AI means Augmented Intelligence and not Artificial
-    Intelligence. For example, I have used AI to improve a poetry I wrote!
-  replies: []
-- name: Angelica Lo Duca
-  text: Following the same line, you can use AI not only to create your dashboard but to organize the
-    visualizations based on the audience, or even to ask AI which metrics you should monitor in your case
-  replies: []
-- name: Angelica Lo Duca
-  text: AI is a wonderful assistant which you can ask everything without shame
-  replies: []
+  replies:
+  - name: Angelica Lo Duca
+    text: I like the idea that AI can increase imagination and creativity if you use it as a companion or
+      friend with whom you can  discuss. My boss says that AI means Augmented Intelligence and not Artificial
+      Intelligence. For example, I have used AI to improve a poetry I wrote!
+  - name: Angelica Lo Duca
+    text: Following the same line, you can use AI not only to create your dashboard but to organize the
+      visualizations based on the audience, or even to ask AI which metrics you should monitor in your case
+  - name: Angelica Lo Duca
+    text: AI is a wonderful assistant which you can ask everything without shame
 - name: Yi Huei
   text: Thank you, Angelica! I also would like to know how your company deals with AI mapping/drawing?
     Because this issue is very polarised in Taiwan, some people think it's helpful, others think it's

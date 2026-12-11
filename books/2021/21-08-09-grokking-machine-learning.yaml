@@ -386,18 +386,17 @@ archive:
       content for hours, as this can be a lengthy process.
   - name: Alexey Grigorev
     text: Thanks for sharing it! Sounds quite fun
-- name: Luis Serrano
-  text: 'Thank you Alexey Grigorev for the invitation, and thank you all so much for your great questions!
-    It''s an honor to be a part of this group!
+  - name: Luis Serrano
+    text: 'Thank you Alexey Grigorev for the invitation, and thank you all so much for your great questions!
+      It''s an honor to be a part of this group!
 
-    Here is my contact for anyone who''d like to stay in touch, or has any further questions/comments!
+      Here is my contact for anyone who''d like to stay in touch, or has any further questions/comments!
 
-    email: luisgui.serrano@gmail.com
+      email: luisgui.serrano@gmail.com
 
-    [Webpage](http://serrano.academy)
+      [Webpage](http://serrano.academy)
 
-    [LinkedIn](https://www.linkedin.com/in/luisgserrano/)'
-  replies: []
+      [LinkedIn](https://www.linkedin.com/in/luisgserrano/)'
 summary: 'It''s time to dispel the myth that machine learning is difficult. Grokking Machine Learning
 
   teaches you how to apply ML to your projects using only standard Python code and high school-level

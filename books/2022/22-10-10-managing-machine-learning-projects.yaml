@@ -92,26 +92,25 @@ archive:
     \ labeling, annotation reviwer and required infrastructure.\nAlso do you recommend assigning managing\
     \ the project to a manager rather than a technical. Probably for his soft skills in leadership, conflicts\
     \ handling, non-perfectiones mentality."
-  replies: []
-- name: Simon Thompson
-  text: 'Hello Abdulrahman,
+  replies:
+  - name: Simon Thompson
+    text: 'Hello Abdulrahman,
 
-    there are different types of deep learning projects. Some are not that different because they are
-    dealing with relatively manageable data resources, and managable training resources. To be honest
-    training a model using an isolation forest using data that''s squeezed out of a spark query that takes
-    5hrs to run isn''t that different from running a model on an A100... However, once we get into big
-    scale training with a bunch of GPUs and training runs lasting days then things are very different
-    and a very different management problem is on the table.
+      there are different types of deep learning projects. Some are not that different because they are
+      dealing with relatively manageable data resources, and managable training resources. To be honest
+      training a model using an isolation forest using data that''s squeezed out of a spark query that
+      takes 5hrs to run isn''t that different from running a model on an A100... However, once we get
+      into big scale training with a bunch of GPUs and training runs lasting days then things are very
+      different and a very different management problem is on the table.
 
-    Deep learning projects do have a big issue about artefact management and tracking in comparison to
-    statistical ML projects as well. Managing transfer models, training regimes, hyper parameters and
-    evaluation results can become non-trivial. It''s easy to get into a place where you have a model but
-    can''t rebuild it or reproduce it. This is a bad place.
+      Deep learning projects do have a big issue about artefact management and tracking in comparison
+      to statistical ML projects as well. Managing transfer models, training regimes, hyper parameters
+      and evaluation results can become non-trivial. It''s easy to get into a place where you have a model
+      but can''t rebuild it or reproduce it. This is a bad place.
 
-    You are right about handling training data resources and acquiring training data as well. Work on
-    vision and text projects now includes creating data augmentations as well as the labelling and annotation
-    steps - all of this has to be accounted for and executed.'
-  replies: []
+      You are right about handling training data resources and acquiring training data as well. Work on
+      vision and text projects now includes creating data augmentations as well as the labelling and annotation
+      steps - all of this has to be accounted for and executed.'
 - name: Simon Thompson
   text: '&gt; Also do you recommend assigning managing the project to a manager rather than a technical.
     Probably for his soft skills in leadership, conflicts handling, non-perfectiones mentality.
@@ -121,11 +120,10 @@ archive:
     valuable and wise leaders will lean on their skills to organise and support the team.
 
     Send your technical leaders on a people management course and a project management course - "T" shaped
-    people are really valuable!'
-  replies: []
-- name: Simon Thompson
-  text: Thanks to everyone for the questions. Please feel free to email me at <mailto:simon.2.thompson@gmail.com|simon.2.thompson@gmail.com>
-    if you want to talk further. Or follow @AiSimonThompson on Twitter
+    people are really valuable!
+
+    Thanks to everyone for the questions. Please feel free to email me at <mailto:simon.2.thompson@gmail.com|simon.2.thompson@gmail.com>
+    if you want to talk further. Or follow @AiSimonThompson on Twitter'
   replies: []
 - name: Rohit
   text: HI Simon Thompson, one of the challenges we face is how we can deploy and monitor our model after
@@ -198,15 +196,13 @@ archive:
   - name: Tim Becker
     text: thank you!
 - name: Simon Thompson
-  text: Hi there
-  replies: []
-- name: Simon Thompson
-  text: Thank you to everyone for writing questions so far - I hope the answers are interesting and I
-    will check back tomorrow ! Apologies for not checking the discussion until now but WORK IS CRAZY at
-    the moment!
-  replies: []
-- name: Simon Thompson
-  text: 'If anyone would like to listen to a presentation about the book there is one online here : [https://www.brighttalk.com/webcast/9059/553113?utm_source=brighttalk-portal&amp;utm_medium[…]m=search-result-1&amp;utm_campaign=webcasts-search-results-feed](https://www.brighttalk.com/webcast/9059/553113?utm_source=brighttalk-portal&amp;utm_medium=web&amp;utm_content=managing%20machine%20learning&amp;utm_term=search-result-1&amp;utm_campaign=webcasts-search-results-feed)'
+  text: 'Hi there
+
+    Thank you to everyone for writing questions so far - I hope the answers are interesting and I will
+    check back tomorrow ! Apologies for not checking the discussion until now but WORK IS CRAZY at the
+    moment!
+
+    If anyone would like to listen to a presentation about the book there is one online here : [https://www.brighttalk.com/webcast/9059/553113?utm_source=brighttalk-portal&amp;utm_medium[…]m=search-result-1&amp;utm_campaign=webcasts-search-results-feed](https://www.brighttalk.com/webcast/9059/553113?utm_source=brighttalk-portal&amp;utm_medium=web&amp;utm_content=managing%20machine%20learning&amp;utm_term=search-result-1&amp;utm_campaign=webcasts-search-results-feed)'
   replies: []
 - name: Alexey Grigorev
   text: '&gt; Understanding an ML project’s requirements

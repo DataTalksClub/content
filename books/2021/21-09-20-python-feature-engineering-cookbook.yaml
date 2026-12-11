@@ -210,22 +210,21 @@ archive:
   text: '- If you have timeseries data with a high frequency and you guess that consecutive data points
     are highly correlated, how do you check this and would you disregard some of the highly correlated
     data points for training?'
-  replies: []
-- name: Soledad Galli
-  text: 'Hello Tim Becker, outliers: you can cap the maximum and minimum values, I think this is what
-    I do most often. Or you can remove them from the training data. But you would probably get outliers
-    in the test, live data and then you need to decide what to do with those if you removed them from
-    the train set. If you cap, then that is handled automatically by the feature engineering pipeline.
-    When to cap or to clip depends on the data, and the model that you are training. Tree based models
-    are robust to outliers, so no need to do much about them. Linear models are, so in that case you may
-    chose to remove them. In some cases outliers are important, for example if you are investigating credit
-    risk and a person has been in court already, it is a bad indicator, yet that happens very rarely,
-    so a positive in that variable is indeed an outlier that you don''t want to remove. You can choose
-    to leave in the model and see what happens or perhaps better to create a rule to treat those cases
-    separately (outside the model). Bottom line, I don''t think there is a single way to treat outliers,
-    it depends on the nature of the data and the outcome we are after, as well as the mathematical models
-    we are using.'
-  replies: []
+  replies:
+  - name: Soledad Galli
+    text: 'Hello Tim Becker, outliers: you can cap the maximum and minimum values, I think this is what
+      I do most often. Or you can remove them from the training data. But you would probably get outliers
+      in the test, live data and then you need to decide what to do with those if you removed them from
+      the train set. If you cap, then that is handled automatically by the feature engineering pipeline.
+      When to cap or to clip depends on the data, and the model that you are training. Tree based models
+      are robust to outliers, so no need to do much about them. Linear models are, so in that case you
+      may chose to remove them. In some cases outliers are important, for example if you are investigating
+      credit risk and a person has been in court already, it is a bad indicator, yet that happens very
+      rarely, so a positive in that variable is indeed an outlier that you don''t want to remove. You
+      can choose to leave in the model and see what happens or perhaps better to create a rule to treat
+      those cases separately (outside the model). Bottom line, I don''t think there is a single way to
+      treat outliers, it depends on the nature of the data and the outcome we are after, as well as the
+      mathematical models we are using.'
 - name: Soledad Galli
   text: 'Feature drift: again, no single answer. Depends on the data, and what you are trying to model.
     I think the first thing would be to understand why the drift happened and if we expect this drift
@@ -236,23 +235,20 @@ archive:
     depression debt indicators signaled risk of default. Several years after the depression, people acquire
     a lot of debt (not that I agree with that economic model) and they did not default. So debt indicator
     was no longer a signal for risk of default. What do you expect to happen in the next 5 years? a crisis,
-    say a pandemic? then you could model using the old data. Stability? then I would discard the old data.'
-  replies: []
-- name: Soledad Galli
-  text: My examples are a bit easy and binary, but I guess you get the yest :)
-  replies: []
-- name: Soledad Galli
-  text: Seasonality inspection, I think visual inspection + domain knowledge is what is done more often.
-    If your features have seasonality you can create new features capturing aspects of that seasonality
-    (regression in time, seasonal dummies, seasonal lag). I have not done that myself, so you need to
-    come back with that questions in a few weeks from now if you would like more details, because we are
-    preparing a new course on the topic :)
-  replies: []
-- name: Soledad Galli
-  text: You can check autocorrelation with autocorrelation plots. I am not sure I would disregard data.
-    I think you can apply filters to decrease a bit the variation if it is too much so that the autocorrelation
+    say a pandemic? then you could model using the old data. Stability? then I would discard the old data.
+
+    My examples are a bit easy and binary, but I guess you get the yest :)
+
+    Seasonality inspection, I think visual inspection + domain knowledge is what is done more often. If
+    your features have seasonality you can create new features capturing aspects of that seasonality (regression
+    in time, seasonal dummies, seasonal lag). I have not done that myself, so you need to come back with
+    that questions in a few weeks from now if you would like more details, because we are preparing a
+    new course on the topic :)
+
+    You can check autocorrelation with autocorrelation plots. I am not sure I would disregard data. I
+    think you can apply filters to decrease a bit the variation if it is too much so that the autocorrelation
     is to high at some points, and also create lag features to capture that correlation and use it to
-    your advantage if you want to forecast.
+    your advantage if you want to forecast.'
   replies: []
 - name: Sandhya G
   text: "Soledad Galli What are some suggestions on dealing with large number of features which do not\

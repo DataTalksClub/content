@@ -27,39 +27,36 @@ archive:
   text: Also, in case of different spellings for the same words, and the use of characters such as -à,è,ü,ö
     and others is there a tool or method to compare and categorize the words into the same, without translating
     the words into the same language and then analysing?
-  replies: []
-- name: Jens Albrecht
-  text: 'Hi Asmita, our book focuses on best practises how to work with the tools different NLP libraries
-    provide. It still gives some theoretical background on the concepts used, though.
+  replies:
+  - name: Jens Albrecht
+    text: 'Hi Asmita, our book focuses on best practises how to work with the tools different NLP libraries
+      provide. It still gives some theoretical background on the concepts used, though.
 
-    And yes, there is a blueprint for the treatment of different spellings. Just have a look at the notebook
-    of Chapter 3 on Git and search for "character normalization": [https://github.com/blueprints-for-text-analytics-python/blueprints-text/blob/master/ch04/Data_Preparation.ipynb](https://github.com/blueprints-for-text-analytics-python/blueprints-text/blob/master/ch04/Data_Preparation.ipynb)'
-  replies: []
+      And yes, there is a blueprint for the treatment of different spellings. Just have a look at the
+      notebook of Chapter 3 on Git and search for "character normalization": [https://github.com/blueprints-for-text-analytics-python/blueprints-text/blob/master/ch04/Data_Preparation.ipynb](https://github.com/blueprints-for-text-analytics-python/blueprints-text/blob/master/ch04/Data_Preparation.ipynb)'
 - name: Max Payne
   text: Does you book deal with 'Personally identifiable information'? In either case, any thoughts on
     this field and tips if possible?
-  replies: []
+  replies:
+  - name: Christian Winkler
+    text: 'Max Payne: We don''t explicitly address data privacy and anonymization. That could be part
+      of the data acquisition process, but it is very complicated and depends on legislation in different
+      countries. Pseudonymization might be a good idea to enable aggregation later. We have quite a few
+      commercial projects where aggregation in the first step solves these issues - but that of course
+      depends on the use case. Apart from data privacy, copyright law in different countries might also
+      be something worth considering.'
 - name: Quynh Le
   text: Hi Jens Albrecht, Sidharth Ramachandran, and Christian Winkler thanks for writing the book! Could
     you share with us about the fields you see the most applications of NLP?
-  replies: []
+  replies:
+  - name: Christian Winkler
+    text: 'Quynh Le: Very interesting question, this probably depends on the field you are most interested
+      in. If you concentrate on enterprise data, uncovering the structure of large document archives might
+      be exciting. In the social sciences, you can avoid performing surveys using NLP and user-generated
+      data. Apart from all these applications, the recent achievements in contextualization using transfer
+      learning are really impressing.'
 - name: Christian Winkler
   text: Good morning everybody!
-  replies: []
-- name: Christian Winkler
-  text: 'Max Payne: We don''t explicitly address data privacy and anonymization. That could be part of
-    the data acquisition process, but it is very complicated and depends on legislation in different countries.
-    Pseudonymization might be a good idea to enable aggregation later. We have quite a few commercial
-    projects where aggregation in the first step solves these issues - but that of course depends on the
-    use case. Apart from data privacy, copyright law in different countries might also be something worth
-    considering.'
-  replies: []
-- name: Christian Winkler
-  text: 'Quynh Le: Very interesting question, this probably depends on the field you are most interested
-    in. If you concentrate on enterprise data, uncovering the structure of large document archives might
-    be exciting. In the social sciences, you can avoid performing surveys using NLP and user-generated
-    data. Apart from all these applications, the recent achievements in contextualization using transfer
-    learning are really impressing.'
   replies: []
 - name: Asmita
   text: Hi Christian Winkler Jens Albrecht Sidharth Ramachandran, What is your opinion on automating NLP
@@ -90,16 +87,15 @@ archive:
     Thank you in advance.'
   replies: []
 - name: Christian Winkler
-  text: Thanks for your question, Nikhil Shrestha. You could use semantic embeddings like word2vec for
+  text: 'Thanks for your question, Nikhil Shrestha. You could use semantic embeddings like word2vec for
     supporting information retrieval. Another option would be to use something more full-fledged like
     txtai.
-  replies: []
-- name: Christian Winkler
-  text: Good question, Asmita! I think it depends on the kind of task you are automating. Nowadays, language
+
+    Good question, Asmita! I think it depends on the kind of task you are automating. Nowadays, language
     models based on transfer learning can achieve human performance (some are even superior to humans).
     However, irony and sarcasm is still difficult to interpret. In the unsupervised or semi-supervised
-    regime, there is no real loss, it just makes interpretation easier. That's also what we see in our
-    daily projects - we are using AI more as a tool to supercharge humans.
+    regime, there is no real loss, it just makes interpretation easier. That''s also what we see in our
+    daily projects - we are using AI more as a tool to supercharge humans.'
   replies: []
 - name: Nikhil Shrestha
   text: Thank you Christian Winkler for swift reply on the question, will check the resources and update

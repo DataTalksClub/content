@@ -15,13 +15,23 @@ archive:
 - name: Krzysztof Ograbek
   text: Laurence Moroney Is this a book for all coders, regardless of their years of experience or programming
     languages they use?
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Krzysztof Ograbek -- The first half of the book is about learning how to train models, and it
+      will require you to know a bit of python. Not expert-level by any means, but it would be helpful.
+      The second half of the book deals with deploying models to Android (Kotlin), iOS (Swift) and the
+      browser (JavaScript), so will need you to understand a little of them.
 - name: Darya Petrashka
   text: 'Hi, Laurence Moroney thanks a lot for this wonderful opportunity! My question is: after studying
     properly the NLP section would it be possible to create a meaning-extract NLP algorithm that accepts
     a natural language phrase like "Show me sales by the company N" and ''translates'' it to a query for
     the database?'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Darya Petrashka -- The NLP section is primarily focussed on the underlying basics of NLP, leading
+      to two outcomes -- classifying text for sentiment, and generating new text, so not NLP-&gt;SQL type
+      querying, sorry. I think there are a number of *products* that can do that, but I teach generally
+      the underlying principles in ML
 - name: Matthew Emerick
   text: 'Hey, Laurence Moroney!  Thanks for doing this.
 
@@ -36,47 +46,32 @@ archive:
   replies: []
 - name: Matthew Emerick
   text: Are there any supplemental books you recommend that go well with your writings?
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: 'Matthew Emerick -- Almost no math! The point of the book is so that the usual math/calculus
+      barrier that prevents people from learning ML is removed.
+
+      How much theory? -- Only enough to help you get to the point of being able to code. For example,
+      I''ll teach (lightly) what a convolutional filter is, but from a code perspective (i.e. multiply
+      these values by these) and not a math perspective (no greek letters!)
+
+      Resources to go deeper: Aurelien Geron''s book and/or Andrew Ng''s Coursera courses
+
+      Supplemental books: Anything that will help you with the language parts (basic Python, basic Android/Kotlin,
+      basic iOS/Swift etc)'
 - name: David Cox
   text: Laurence Moroney Looks like a fun read! In particular, I’d be curious to hear more about how/why
     you chose the deployment options you did later in the book?
-  replies: []
-- name: Laurence Moroney
-  text: Krzysztof Ograbek -- The first half of the book is about learning how to train models, and it
-    will require you to know a bit of python. Not expert-level by any means, but it would be helpful.
-    The second half of the book deals with deploying models to Android (Kotlin), iOS (Swift) and the browser
-    (JavaScript), so will need you to understand a little of them.
-  replies: []
-- name: Laurence Moroney
-  text: Darya Petrashka -- The NLP section is primarily focussed on the underlying basics of NLP, leading
-    to two outcomes -- classifying text for sentiment, and generating new text, so not NLP-&gt;SQL type
-    querying, sorry. I think there are a number of *products* that can do that, but I teach generally
-    the underlying principles in ML
-  replies: []
-- name: Laurence Moroney
-  text: 'Matthew Emerick -- Almost no math! The point of the book is so that the usual math/calculus barrier
-    that prevents people from learning ML is removed.
-
-    How much theory? -- Only enough to help you get to the point of being able to code. For example, I''ll
-    teach (lightly) what a convolutional filter is, but from a code perspective (i.e. multiply these values
-    by these) and not a math perspective (no greek letters!)
-
-    Resources to go deeper: Aurelien Geron''s book and/or Andrew Ng''s Coursera courses
-
-    Supplemental books: Anything that will help you with the language parts (basic Python, basic Android/Kotlin,
-    basic iOS/Swift etc)'
-  replies: []
-- name: Laurence Moroney
-  text: David Cox -- Deployment is what generally differentiates TF from other ML frameworks. It's ecosystem
-    allows you to deploy optimized ML to servers (via TF-Serving), iOS/Android (via TF-Lite), Browser/Node
-    (via TF.js) and microcontrollers (via TF-Lite Micro). The goal was to give the developer a broad understanding
-    and a grounding in what they need to know to get their models deployed to these runtimes.
-  replies: []
-- name: Laurence Moroney
-  text: David Cox -- I ended up not being able to put TF-Lite Micro into the book for microcontrollers,
-    as that would have required many chapters to cover properly, and Pete Warden / Daniel Situnayake's
-    book covers that brilliantly
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: David Cox -- Deployment is what generally differentiates TF from other ML frameworks. It's ecosystem
+      allows you to deploy optimized ML to servers (via TF-Serving), iOS/Android (via TF-Lite), Browser/Node
+      (via TF.js) and microcontrollers (via TF-Lite Micro). The goal was to give the developer a broad
+      understanding and a grounding in what they need to know to get their models deployed to these runtimes.
+  - name: Laurence Moroney
+    text: David Cox -- I ended up not being able to put TF-Lite Micro into the book for microcontrollers,
+      as that would have required many chapters to cover properly, and Pete Warden / Daniel Situnayake's
+      book covers that brilliantly
 - name: David Cox
   text: Got it! This was very helpful. The know-how to deploy ML models is often a critical skill I see
     many data science students lacking when they join our team. Excited to see you talking about that
@@ -89,13 +84,13 @@ archive:
   text: Laurence Moroney, thank you for presenting your book. I wonder what is the specificity of this
     book compared to the number of books currently on the market, and is it intended for people with previous
     data science practice or new learner? Thank you for clarification.
-  replies: []
-- name: Laurence Moroney
-  text: Lamjed Debbich -- Hi! The goal of this book was primarily to bring ML into the hands of the traditional
-    software developer. As such half of it is an introduction to building common types of models for general,
-    vision, nlp and sequence, and the other half is in getting those models into people's hands with different
-    deployment technologies. So, someone who previously has data science might find it useful.
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Lamjed Debbich -- Hi! The goal of this book was primarily to bring ML into the hands of the
+      traditional software developer. As such half of it is an introduction to building common types of
+      models for general, vision, nlp and sequence, and the other half is in getting those models into
+      people's hands with different deployment technologies. So, someone who previously has data science
+      might find it useful.
 - name: Laurence Moroney
   text: I think it's really useful for new learners -- as it assumes no prior knowledge, particularly
     of data science.
@@ -112,17 +107,16 @@ archive:
     What do you mean by coders exactly?
 
     How is it differ than developers?'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Amr Alaa -- Haha , good question! I don't think there's a deeper meaning in it, other than I
+      know many people who are dabbling in code, but don't have a job title calling them a 'developer'
+      yet, so I wanted to focus on the book being for people who code, as opposed to somebody with a particular
+      job title 🙂
 - name: Rohan
   text: "Hello Laurence Moroney, \nI had a question about fit_generator method in Tensorflow. What does\
     \ steps_per_epoch argument do?  \nI have tried to look about it online but couldn't understand them.\
     \ \nAnd secondly, are we only supposed to ask questions about the book ?"
-  replies: []
-- name: Laurence Moroney
-  text: Amr Alaa -- Haha , good question! I don't think there's a deeper meaning in it, other than I know
-    many people who are dabbling in code, but don't have a job title calling them a 'developer' yet, so
-    I wanted to focus on the book being for people who code, as opposed to somebody with a particular
-    job title 🙂
   replies: []
 - name: Laurence Moroney
   text: Rohan - I'm not sure if that argument is fully used any more, I should check. But the idea behind
@@ -154,32 +148,29 @@ archive:
 - name: Seed Badran
   text: I am always looking for resources where I can practice building an End-to-end Machine Learning
     project(s), does the book cover such scope?
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Seed Badran -- I guess it depends on the project, but in general, yes.
 - name: Caíque Coelho
   text: 'Laurence Moroney is an honor to have this conversation directly with you! My million-dollar question
     is: is this book a good way for those looking to get their first job as data science? What are the
     fundamental points to be learned in the book to help me search for my first job in data science? I
     am currently looking for a migration from the software testing area to data science'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Caíque Coelho - It really depends on the requirements for the job. If the job requires hands-on
+      coding of models, as well as the usual data science stuff, then I think this book would be useful,
+      but in and of itself, it's probably not enough. A survey of employers looking for ML Programmers
+      had many wanting people who knew Computer Vision and/or NLP, and this book digs into those.
 - name: Bayram Kapti
   text: Laurence Moroney since you mentioned the book focuses on Android, IOS and web deployments for
     ML algorithms, does this mean only Client Side ML Deployment is included in your book vs Server Side
     ML?
-  replies: []
-- name: Laurence Moroney
-  text: Seed Badran -- I guess it depends on the project, but in general, yes.
-  replies: []
-- name: Laurence Moroney
-  text: Caíque Coelho - It really depends on the requirements for the job. If the job requires hands-on
-    coding of models, as well as the usual data science stuff, then I think this book would be useful,
-    but in and of itself, it's probably not enough. A survey of employers looking for ML Programmers had
-    many wanting people who knew Computer Vision and/or NLP, and this book digs into those.
-  replies: []
-- name: Laurence Moroney
-  text: Bayram Kapti They're not really the "focus" of the book. The first half of the book is on building
-    models. The second half is on deployments, including Android, iOS and Browser. It also has a chapter
-    on how to use TF-Serving for server side models accessible via REST or GPRC
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Bayram Kapti They're not really the "focus" of the book. The first half of the book is on building
+      models. The second half is on deployments, including Android, iOS and Browser. It also has a chapter
+      on how to use TF-Serving for server side models accessible via REST or GPRC
 - name: Bayram Kapti
   text: "Got it! Thank you! \nA follow up question on deployment, what would be your recommendation for\
     \ a startup to try ML algorithms for the first time for some optimization purposes? \nClient Side\
@@ -197,18 +188,20 @@ archive:
 - name: Gant
   text: Hey hey Laurence Moroney!!!   You know I already have a copy of the book 🙂   However, I'm interested
     in what was your favorite dataset from the book, and why?
-  replies: []
-- name: Laurence Moroney
-  text: Gant -- Hey hey! We'll have to have you do an AMA too! 🙂 I think my favorite dataset, being completely
-    biased, is my horse-or-human one. It's a *really* tough one to build a good model from, but when it
-    works it's really cool. The images are all CGI, I synthesised them myself, and they greatly prove
-    the concept of feature detection in CNNs because the computer can use features learned from a CGI
-    image (like a horse's ear or a human hand) to classify real, non-synthesised images!
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Gant -- Hey hey! We'll have to have you do an AMA too! 🙂 I think my favorite dataset, being
+      completely biased, is my horse-or-human one. It's a *really* tough one to build a good model from,
+      but when it works it's really cool. The images are all CGI, I synthesised them myself, and they
+      greatly prove the concept of feature detection in CNNs because the computer can use features learned
+      from a CGI image (like a horse's ear or a human hand) to classify real, non-synthesised images!
 - name: Kenny
   text: Laurence Moroney For a developer who wants to get into machine learning and AI, what change in
     mindset is required to do well?  Is there a different fundamental approach to solving problems?  Thanks!
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Kenny -- I think so -- It's as much about good data selection to train a model, as good code
+      selection for definining one. It's definitely a new mindset, but IMHO, a good one!
 - name: Eric Sims
   text: 'Laurence Moroney Your book looks very interesting! I''m particularly interested in learning how
     to convert Python models to JavaScript. I want to get back to JavaScript. I tried learning it a few
@@ -218,16 +211,11 @@ archive:
     The other thing I''m keen to understand is federated learning. How would you recommend even starting
     with it? Could I use a couple of local devices to create a tiny "federation" and experiment at my
     kitchen table? Or am I totally misunderstanding what I have read on Wikipedia and elsewhere? 😅'
-  replies: []
-- name: Laurence Moroney
-  text: Kenny -- I think so -- It's as much about good data selection to train a model, as good code selection
-    for definining one. It's definitely a new mindset, but IMHO, a good one!
-  replies: []
-- name: Laurence Moroney
-  text: Eric Sims Thanks! I do have a couple of chapters on TensorFlow.js in my book, but all of Gant's
-    book is about JS! 🙂 Right now TF-Federated is a bit difficult to get started with as it is very experimental
-    and doesn't yet have a mobile runtime (you simulate the devices using Python)
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Eric Sims Thanks! I do have a couple of chapters on TensorFlow.js in my book, but all of Gant's
+      book is about JS! 🙂 Right now TF-Federated is a bit difficult to get started with as it is very
+      experimental and doesn't yet have a mobile runtime (you simulate the devices using Python)
 - name: Rohan
   text: "Hello again, Laurence Moroney \nWhile working with Natural Language Processing problems with\
     \ Tensorflow, I have been getting stuck at choosing the correct model architecture for the project.\
@@ -255,58 +243,58 @@ archive:
 
     Which one do you think will dominate the next phase of developing satisfying needs of rapid development
     and growth?'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Amr Alaa The 3 on TFLite are -- 1 on the tech, 1 on an Android scenario, 1 on an iOS scenario.
+      For TFJS, I needed some extra time to discuss it, because we don't just do inference in JS, we also
+      do training, and there are some special considerations you need to take into account when training
+      in the browser. I think both can be huge for the future, but only time will tell.
 - name: Rohan
   text: 'Laurence Moroney I wonder if the book covers contents from your course on Coursera " TensorFlow
     Advanced Techniques". 🤔
 
     And does it also covers topics such as TensorFlow serving?'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Rohan -- It predates 'Advanced Techniqes', so it doesn't cover that. There is a chapter on TF-Serving
+      though
+  - name: Laurence Moroney
+    text: Rohan -- For NLP layers, it really depends. I did find, however, that for NLP solutions, good
+      vocabulary management, good, clean, datasets etc had much more of an impact on my final results
+      than a neural architecture search for the best layer types and hyperparameters. That's one of the
+      things I discuss in the book. 🙂
 - name: Ramit Surana
   text: Laurence Moroney Does the book explore any ideas on building large scale NLP models like GPT3
     using Tensorflow? What's your take on it? Is it possible for small scale companies/groups to build
     and serve models with billions of parameters by scraping the internet for data in future. Thanks.
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Ramit Surana -- No, I don't focus on large scale NLP models, more on the fundamentals of how
+      NLP works, using smaller datasets for classification. I do a text generation algorithm though, trained
+      on Traditional Irish songs, so you can write your own! 🙂
 - name: Chirag Aggarwal
   text: "Laurence Moroney I wonder if book covers the deployment of DL model over a web based tool developed\
     \ using tensorflow-python and tensorflow.js both. So that someone can better understand stand how\
     \ to use them in production environment and when to use which one. \nThanks\nChirag"
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Chirag Aggarwal - Yes. There's a chapter on TF-Serving with a basic scenario of putting a model
+      on a server and using TF-Serving to wrap it in a REST/gRPC interface. There are several chapters
+      on JavaScript, making models, using models, and transfer learning with models.
 - name: A McCauley
   text: Hi Laurence Moroney  - what are your favourite types of projects to work on with AI? E.g. such
     as working with images/ video etc . Which do you have the most fun with or feel most passionate about?
     😊
-  replies: []
-- name: Laurence Moroney
-  text: A McCauley -- I can't say I have a particular favorite data type with AI projects, to me I'm more
-    excited about particular difficult projects to solve, like medical diagnosis (be it based on image
-    or NLP), but recently I've been exploring more about how models come up with their decisions, with
-    a view to turning the black box into a glass box, and stuff around images here is fascinating. For
-    example, when doing a 'Class Activation Map' for the famous Cats v Dogs dataset, I found the main
-    thing my model was making a decision on was the eyes. I had hundreds (maybe thousands) of feature
-    extractor filters, but in the end, the eyes have it (sic!), and being able to show and prove that
-    was awesome.
-  replies: []
-- name: Laurence Moroney
-  text: Chirag Aggarwal - Yes. There's a chapter on TF-Serving with a basic scenario of putting a model
-    on a server and using TF-Serving to wrap it in a REST/gRPC interface. There are several chapters on
-    JavaScript, making models, using models, and transfer learning with models.
-  replies: []
-- name: Laurence Moroney
-  text: Ramit Surana -- No, I don't focus on large scale NLP models, more on the fundamentals of how NLP
-    works, using smaller datasets for classification. I do a text generation algorithm though, trained
-    on Traditional Irish songs, so you can write your own! 🙂
-  replies: []
-- name: Laurence Moroney
-  text: Rohan -- It predates 'Advanced Techniqes', so it doesn't cover that. There is a chapter on TF-Serving
-    though
-  replies: []
-- name: Laurence Moroney
-  text: Amr Alaa The 3 on TFLite are -- 1 on the tech, 1 on an Android scenario, 1 on an iOS scenario.
-    For TFJS, I needed some extra time to discuss it, because we don't just do inference in JS, we also
-    do training, and there are some special considerations you need to take into account when training
-    in the browser. I think both can be huge for the future, but only time will tell.
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: A McCauley -- I can't say I have a particular favorite data type with AI projects, to me I'm
+      more excited about particular difficult projects to solve, like medical diagnosis (be it based on
+      image or NLP), but recently I've been exploring more about how models come up with their decisions,
+      with a view to turning the black box into a glass box, and stuff around images here is fascinating.
+      For example, when doing a 'Class Activation Map' for the famous Cats v Dogs dataset, I found the
+      main thing my model was making a decision on was the eyes. I had hundreds (maybe thousands) of feature
+      extractor filters, but in the end, the eyes have it (sic!), and being able to show and prove that
+      was awesome.
 - name: Laurence Moroney
   text: Ricky McMaster -- In some ways AI/ML doesn't really change the ethics of responsibility with data
     and/or with how the work we create is used. I think the fact that AI can lead to more powerful solutions
@@ -317,34 +305,27 @@ archive:
   - name: Ricky McMaster
     text: Good to know.  That's kind of reassuring, in a way - the need for oversight, actively maintained
       by responsible management, is enduring.
-- name: Laurence Moroney
-  text: Rohan -- For NLP layers, it really depends. I did find, however, that for NLP solutions, good
-    vocabulary management, good, clean, datasets etc had much more of an impact on my final results than
-    a neural architecture search for the best layer types and hyperparameters. That's one of the things
-    I discuss in the book. 🙂
-  replies: []
 - name: Rohan
   text: "Laurence Moroney I think that building a model and working with data is an art. But data is present\
     \ in different format and working with them can be very daunting sometimes. Transforming the given\
     \ data into an insightful information is not everyones cup of tea. \nWhat would you suggest if a person\
     \ has difficulties working on a dataset?  \U0001F605\n(The person cannot leave this field. \U0001F602\
     )"
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Rohan -- I think as tooling evolves, where one can see how tuning input data affects output
+      performance, that this part of the job will get a bit easier. Often there's a lot of burden now
+      where you'll have a thesis that a particular format, slice, function, on data can impact a model
+      positively, but then you still have to go through the process of building the model, adjusting the
+      architecture to how the data is formatted, training, testing etc, before you can get any results
+      to prove/disprove your thesis. As that process gets faster and easier, and then becomes automated
+      and scriptable (think AutoML for data management too), then I think that part of the process will
+      get much easier to do, and you can focus more on solutions and less on massaging data.
 - name: Ricky McMaster
   text: Hi again Laurence Moroney, on the subject of text generation... the stuff I've read from GPT-3
     is fun, and impressive in its own way, but do you foresee a point where it could be used in a genuinely
     creative context?  At least one use might be in literary works with elements of pastiche, but are
     there other contexts you can think of, or are aware of?
-  replies: []
-- name: Laurence Moroney
-  text: Rohan -- I think as tooling evolves, where one can see how tuning input data affects output performance,
-    that this part of the job will get a bit easier. Often there's a lot of burden now where you'll have
-    a thesis that a particular format, slice, function, on data can impact a model positively, but then
-    you still have to go through the process of building the model, adjusting the architecture to how
-    the data is formatted, training, testing etc, before you can get any results to prove/disprove your
-    thesis. As that process gets faster and easier, and then becomes automated and scriptable (think AutoML
-    for data management too), then I think that part of the process will get much easier to do, and you
-    can focus more on solutions and less on massaging data.
   replies: []
 - name: Laurence Moroney
   text: Ricky McMaster -- I'll say 'never say never', but when you do text generation, or indeed any type
@@ -374,12 +355,11 @@ archive:
     \ learning at all. We do use early stopping technique to stop the training but, what do you think\
     \ the person should keep in mind while building the model? \nWhat are your observations while tweaking\
     \ those hyper- parameters \U0001F913"
-  replies: []
-- name: Laurence Moroney
-  text: Rohan -- Stalls can be a result of too small a learning rate, so maybe it's good to adjust that.
-    Or, it could be because of sparse or too little data. Have you tried Keras Tuner to do a hyperparamter
-    search?
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Rohan -- Stalls can be a result of too small a learning rate, so maybe it's good to adjust that.
+      Or, it could be because of sparse or too little data. Have you tried Keras Tuner to do a hyperparamter
+      search?
 - name: Krzysztof Ograbek
   text: Laurence Moroney you used Python to train models but other languages to deploy them. Why don't
     you use Python to deploy? Is it because of performance? Are there more reasons?
@@ -388,12 +368,11 @@ archive:
   text: Laurence Moroney I'm just curious about your predictions, what's the next 3-5 years will look
     like. Is there any language that may soon take over training models from Python? Is Python going anywhere
     or its position is strong enough?
-  replies: []
-- name: Laurence Moroney
-  text: Krzysztof Ograbek -- Because of *where* they are deployed. For example. the primary languages
-    to build Android apps are Java and Kotlin. Or for iOS it's Objective-C or Swift. Thus models, created
-    with TF in Python need to be executed elsewhere, and we need to be able to interface with them.
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Krzysztof Ograbek -- Because of *where* they are deployed. For example. the primary languages
+      to build Android apps are Java and Kotlin. Or for iOS it's Objective-C or Swift. Thus models, created
+      with TF in Python need to be executed elsewhere, and we need to be able to interface with them.
 - name: Laurence Moroney
   text: Krzysztof Ograbek -- I think Python will be the primary one, but keep an eye on languages like
     Go or Kotlin.
@@ -416,7 +395,15 @@ archive:
     \ much of an effect. \nThe second thing which I wanted to know was, how do you decide the dimensions\
     \ of a picture while feeding it into the network, given that the dataset has pictures of different\
     \ dimensions which are very high!"
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Rohan -- Definitely give it a try. KT might be able to help find a model that doesn't have VG.
+      For deciding dimensions of a picture, there's a lot of trial and error of training time against
+      accuracy...or, I'd do something like a Class Activation Model to determine what the features are
+      that determine classificaiton of the image. For example, with the classic Cats v Dogs model, a good
+      classifier, when passed through a CAM ended up showing me that the eyes were the single most important
+      feature to distinguish...and if that was the case, maybe the eyes could have sufficient fidelity
+      in tiny images so as not to make a difference, so why train on larger ones? 🙂
 - name: Laurence Moroney
   text: 'Krzysztof Ograbek -- I generally like to explain that AI is the result of using programming techniques
     that have computers act on data the way the people would. For example, Computer Vision, a person would
@@ -431,15 +418,6 @@ archive:
   - name: Laurence Moroney
     text: Ideally both, but if you're a developer, it's best to start with the code.
 - name: Laurence Moroney
-  text: Rohan -- Definitely give it a try. KT might be able to help find a model that doesn't have VG.
-    For deciding dimensions of a picture, there's a lot of trial and error of training time against accuracy...or,
-    I'd do something like a Class Activation Model to determine what the features are that determine classificaiton
-    of the image. For example, with the classic Cats v Dogs model, a good classifier, when passed through
-    a CAM ended up showing me that the eyes were the single most important feature to distinguish...and
-    if that was the case, maybe the eyes could have sufficient fidelity in tiny images so as not to make
-    a difference, so why train on larger ones? 🙂
-  replies: []
-- name: Laurence Moroney
   text: By the way, small factoid for everybody reading -- one of the best things you can do for any book,
     to support it, is to give a review on amazon. A star rating is good, but a review is best. I've had
     books where sales were boosted even after a poor review! There's clearly something in their ranking/recommendation
@@ -453,12 +431,11 @@ archive:
 - name: Krzysztof Ograbek
   text: Laurence Moroney When doing an ML Project, how do you know, which algorithm to use? What are the
     factors? Is Deep Learning always a better choice than the traditional ML algorithms?
-  replies: []
-- name: Laurence Moroney
-  text: Krzysztof Ograbek -- Not always...it really depends on the problem. Things like CNNs for images
-    (mostly), LSTM/RNN/GRU for text etc. Generally, I would need to see what the problem I'm trying to
-    solve is, and explore solutions for similar ones to use as a starting point.
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Krzysztof Ograbek -- Not always...it really depends on the problem. Things like CNNs for images
+      (mostly), LSTM/RNN/GRU for text etc. Generally, I would need to see what the problem I'm trying
+      to solve is, and explore solutions for similar ones to use as a starting point.
 - name: Saurav Maheshkar
   text: 'Laurence Moroney it’s amazing to have the opportunity to talk to you. I have taken all of your
     courses with [deeplearning.ai](http://deeplearning.ai) and I love the way you taught and broke down
@@ -468,7 +445,18 @@ archive:
     models ? How do we incorporate methodologies like _CI/CD_, _Testing_ and _Deployment_ with the Tensorflow
     Ecosystem. Does Post-Training Optimization methods such as _Pruning_ and _Quantisation_ come under
     “*Full-Stack*” and what according to you is the future of the `tfmot` package ?'
-  replies: []
+  replies:
+  - name: Laurence Moroney
+    text: Saurav Maheshkar -- Thanks! 🙂 As for 'Full Stack' -- I don't think it's well defined yet, but
+      I will take a stab at definining it similarly to how we define full stack web developers -- and
+      that is someone who is involved, at least in part, in every part of the overall stack to solve a
+      problem. A full stack web developer, for example, is involved in coding the part of the solution
+      that lives on the server, but they're not necessarily an expert in infosec. They'll interface with
+      the people who are. They'll also be involved in coding the front end, and the UX, but they're not
+      necessarily a designer or a UXE. So, similarly, when it comes to ML, if you explore the life cycle
+      from data-&gt;feature engineering-&gt;model training-&gt;deployment-&gt;management, I think a full
+      stack ML Engineer will be involved in all of them to some extent, but the closer you get to the
+      center of that chart, the more they do.
 - name: Rohan
   text: "Laurence Moroney I have asked several technical questions. But I was curious about journey in\
     \ this field of AI. What excites you the most? \nYou are an inspiration to students like us. Any suggestions\
@@ -509,18 +497,6 @@ archive:
   - name: Seed Badran
     text: I can relate to this. It helps to know (for real) how others overcome their life challenges...
       Thanks for sharing 🙏
-- name: Laurence Moroney
-  text: Saurav Maheshkar -- Thanks! 🙂 As for 'Full Stack' -- I don't think it's well defined yet, but
-    I will take a stab at definining it similarly to how we define full stack web developers -- and that
-    is someone who is involved, at least in part, in every part of the overall stack to solve a problem.
-    A full stack web developer, for example, is involved in coding the part of the solution that lives
-    on the server, but they're not necessarily an expert in infosec. They'll interface with the people
-    who are. They'll also be involved in coding the front end, and the UX, but they're not necessarily
-    a designer or a UXE. So, similarly, when it comes to ML, if you explore the life cycle from data-&gt;feature
-    engineering-&gt;model training-&gt;deployment-&gt;management, I think a full stack ML Engineer will
-    be involved in all of them to some extent, but the closer you get to the center of that chart, the
-    more they do.
-  replies: []
 summary: 'If you’re looking to make a career move from programmer to AI specialist, this is the ideal
   place
 

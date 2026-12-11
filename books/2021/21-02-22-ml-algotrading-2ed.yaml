@@ -46,7 +46,12 @@ archive:
 - name: Hong-Ngoc Emily Tran
   text: Who should read the book? Can a normal banker with somewhat knowledge in Data Analytics use this
     book to understand what IT people are doing?
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: 'Hong-Ngoc Emily Tran - who should read the book: it''s useful if you''re an analyst who wants
+      to go beyond spreadsheet, a PM who wants to use ML, either to run things herself or by directing
+      specialists. The book is fairly hands-on with 150+ notebooks; you should be pretty familiar with
+      Python and the standard data science/ML libraries so you can focus on the domain-specific aspects.'
 - name: Rica
   text: Hi Stefan, thanks for doing this. What type of securities does machine learning for algorithmic
     trading cover?
@@ -74,7 +79,14 @@ archive:
     purpose beyond making a bunch of investment bankers very rich? ;)) -- sorry it''s only distantly related
     to the main content in your book, but I''ve never really got the point of the fancier things you can
     do on the stock/commodities/etc markets...'
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Wendy Mak good and fair question. I would agree that the financial sector has overall taken
+      on proportions as  a % of GDP that is quite a bit larger than its contribution to overall welfare.
+      There are some economic arguments how sophisticated investors make markets more efficient because
+      they help 'discover the right prices' that are signals for other activity, but I'm not sure that
+      justifies the outsized gains by some. Applies to other areas as well, though; I'm not sure the winner-take-all
+      results in some industries are the best outcome overall.
 - name: Vladimir Finkelshtein
   text: I imagine if one trains trading algorithms with neural networks, they will learn many spurious
     correlations. Is there some regularization for this?
@@ -91,16 +103,37 @@ archive:
     text: My statement about “most of the trading is algorithmic” refers to forex market (in which wiki
       says algo trading is 90%). You can disregard it, since it is probably not true for more volatile
       markets.
+  - name: Stefan Jansen
+    text: Vladimir Finkelshtein right, financial data is very noisy, precisely because markets are a competitive
+      arena to the extent that quite a few say it should be next to impossible to predict anything about
+      price movements at all. The best way out is of course access to (at least somewhat) exclusive data.
+      Even then, and even more so if you rely mostly on market data, denoising via feature engineering
+      (we cover e.g. Kalman filter etc) and regularlzation are key. In fact, complex models like deep
+      NN are often at a disadvantage since they cannot benefit from the abundance of data that we have
+      in other domains where they excel. In other words, success is unlikely going to rely on the biggest
+      model but rather on a good overall setup from good data to robust risk and transaction cost management.
 - name: Tino
   text: Hey Stefan! 👋 Thanks for sharing your knowledge!  🧠 How do you include the natural uncertainty
     when modelling stocks, trading, etc! Often individuals (Elon Musk, etc.) can have an unpredictable
     impact. Is there kind of a general approach to include this?
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Tino ML models perform best when there's a systematic relationship between the input data and
+      the target. They are least likely to do well when things fundamentally change. Fortunately, the
+      Gamestop &amp; Musk stories are not what dominates markets, just the news. So there's plenty of
+      room for models to add value (I think..).
 - name: Arni Westh
   text: Have you launched any algo trading systems trading live autonomously with real assets on the line?
     Imo, until this stage, all of these discussions tends to be rather academic - it's when you go live
     you learn about all details you didn't think about in simulation/backtesting...
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Arni Westh fair point, the book on Simons/Rentek in fact has some of the key figures of the
+      fund on record that the one thing that never worked was trying to replicate academic papers. I work
+      with clients and there are some examples in the wild that are working. It's often based on a strategy
+      that uses some specific data and has been developed manually before (and already created profits).
+      ML is very useful to then automate and scale such a strategy. There are many use cases, just as
+      there are many profitable traders that operate at limited scale, 'under the radar'.
 - name: Stefan Jansen
   text: "Alright, so here are a few points on your questions:\n1. On Aleix question of how I would describe\
     \ the use of ML for trading in the industry:\n- Finance, of course, has  very long history of using\
@@ -158,12 +191,6 @@ archive:
     or how to rally a bunch of reddit users (plus the HF that also played along). Tricky..'
   replies: []
 - name: Stefan Jansen
-  text: 'Hong-Ngoc Emily Tran - who should read the book: it''s useful if you''re an analyst who wants
-    to go beyond spreadsheet, a PM who wants to use ML, either to run things herself or by directing specialists.
-    The book is fairly hands-on with 150+ notebooks; you should be pretty familiar with Python and the
-    standard data science/ML libraries so you can focus on the domain-specific aspects.'
-  replies: []
-- name: Stefan Jansen
   text: Rica the book mostly uses equities simply because the data is most easily available. Free data
     is rare, but we do have examples that use minute-data (somewhat 'high-frequency') as well as intl
     equities and pairs trading with ETF. I would say though, that the most important part is demonstrating
@@ -192,42 +219,14 @@ archive:
   - name: nate8020
     text: Marco's work is high-caliber, this fragment of his book (Advances in Financial Machine Learning
       / Marcos Lopez de Prado) really grabbed my attention when his book came out.
-- name: Stefan Jansen
-  text: Wendy Mak good and fair question. I would agree that the financial sector has overall taken on
-    proportions as  a % of GDP that is quite a bit larger than its contribution to overall welfare. There
-    are some economic arguments how sophisticated investors make markets more efficient because they help
-    'discover the right prices' that are signals for other activity, but I'm not sure that justifies the
-    outsized gains by some. Applies to other areas as well, though; I'm not sure the winner-take-all results
-    in some industries are the best outcome overall.
-  replies: []
-- name: Stefan Jansen
-  text: Vladimir Finkelshtein right, financial data is very noisy, precisely because markets are a competitive
-    arena to the extent that quite a few say it should be next to impossible to predict anything about
-    price movements at all. The best way out is of course access to (at least somewhat) exclusive data.
-    Even then, and even more so if you rely mostly on market data, denoising via feature engineering (we
-    cover e.g. Kalman filter etc) and regularlzation are key. In fact, complex models like deep NN are
-    often at a disadvantage since they cannot benefit from the abundance of data that we have in other
-    domains where they excel. In other words, success is unlikely going to rely on the biggest model but
-    rather on a good overall setup from good data to robust risk and transaction cost management.
-  replies: []
-- name: Stefan Jansen
-  text: Tino ML models perform best when there's a systematic relationship between the input data and
-    the target. They are least likely to do well when things fundamentally change. Fortunately, the Gamestop
-    &amp; Musk stories are not what dominates markets, just the news. So there's plenty of room for models
-    to add value (I think..).
-  replies: []
-- name: Stefan Jansen
-  text: Arni Westh fair point, the book on Simons/Rentek in fact has some of the key figures of the fund
-    on record that the one thing that never worked was trying to replicate academic papers. I work with
-    clients and there are some examples in the wild that are working. It's often based on a strategy that
-    uses some specific data and has been developed manually before (and already created profits). ML is
-    very useful to then automate and scale such a strategy. There are many use cases, just as there are
-    many profitable traders that operate at limited scale, 'under the radar'.
-  replies: []
 - name: nate8020
   text: Stefan Jansen in your view, where is the greatest opportunity at the intersection of ML and Algo-Trading
     right now?
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: "nate8020 not sure there is one single greatest opportunity. There are several that range from\
+      \ -\n- coming up with ingenuous use cases of novel datasets to \n- NLP applications (given advances\
+      \ in the area and the limited use of text data thus far) and\n- using ML/DL in low-latency context"
 - name: Vinoth Kumar
   text: "Hi Stefan Jansen . \n1. From your experience in developing ML systems for trading, what are the\
     \ characteristics of a simple system and when does it become too complex. And do simple systems do\
@@ -237,7 +236,19 @@ archive:
     \ market. How can investors predict the future state of market or when they should fine tune their\
     \ allocation to various systems.\n4. What are some of the features that retailers usually miss in\
     \ their trading systems design."
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: "Vinoth Kumar\n- The system should match the kind of data and scale you're operating at. If\
+      \ you properly test your models you should notice pretty quickly when they over- or underfit. I\
+      \ don't think there's a general rule, it really depends on what you are trying you accomplish. \n\
+      - Clearly, the most profitable hedge funds that use ML also operate at scale in terms of AUM, staff,\
+      \ data and range of different strategies. Your best chance as a retail investor is to find a niche\
+      \ that you know or are learning something about that has not attracted too many sophisticated players\
+      \ yet. I'm not sure it's 'the system' as more the area you choose to play.\n- Overall market trends\
+      \ is a macro prediction that retail investors can do as well (or poorly) as anyone else. It's hard!\
+      \ But gotta keep trying \U0001F642\n- Retail investors may want neglect to have a nimble system\
+      \ that permits them to constantly come up with new ideas and migrate them from backtest to paper-\
+      \ and then livetrading, while closely monitoring the latter. It's always evolving."
 - name: Amr Alaa
   text: 'Hey Stefan Jansen, thanks for your answers here,
 
@@ -253,7 +264,16 @@ archive:
     had most of the parameters needed to do good profitting trades after using real accounts, right?
 
     I know it looks pretty silly, but why it is not working like this using modern learning techniques?'
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: 'Amr Alaa if you''re familiar with python &amp; ML using pandas/sklearn/tensorflow you should
+      be fine and off to the races.
+
+      - It''s hard because markets are very competitive. See previous answers.
+
+      - Think about how trading works - for me to make money, someone else tends to lose some. There''s
+      a lot of smart people at works because there''s a lot of money to be made. That''s why it''s hard.
+      Market players adapt very quickly to changes in the market, news etc.'
 - name: Tino
   text: 'Hey Stefan Jansen :) thanks for the great answer :)
 
@@ -266,34 +286,15 @@ archive:
     by domain experts and to apply less complex and reliable algorithms. Is there a hope that ML can find
     insights unknown to the experts? It seems like there are many regulatory and trust-related problems
     to use the latent features that ML offers in other domains.
-  replies: []
-- name: Stefan Jansen
-  text: Vladimir Finkelshtein when it comes to financial data, esp market data (prices, volumes, returns),
-    there is a lot of noise and complex models tend to overfit plus some domain expertise has developed
-    over the last decades when this was the only data (plus fundamentals). What's new is that now much
-    more data is available - from new to credit card payments, mobile phone location or supplier activity.
-    In this sense, finance is catching up to other industries and the evaluation of what works and what
-    doesn't is still underway. Clearly there are regulatory issues around privacy and also fair competition,
-    which are also still playing out.
-  replies: []
-- name: Stefan Jansen
-  text: "nate8020 not sure there is one single greatest opportunity. There are several that range from\
-    \ -\n- coming up with ingenuous use cases of novel datasets to \n- NLP applications (given advances\
-    \ in the area and the limited use of text data thus far) and\n- using ML/DL in low-latency context"
-  replies: []
-- name: Stefan Jansen
-  text: "Vinoth Kumar\n- The system should match the kind of data and scale you're operating at. If you\
-    \ properly test your models you should notice pretty quickly when they over- or underfit. I don't\
-    \ think there's a general rule, it really depends on what you are trying you accomplish. \n- Clearly,\
-    \ the most profitable hedge funds that use ML also operate at scale in terms of AUM, staff, data and\
-    \ range of different strategies. Your best chance as a retail investor is to find a niche that you\
-    \ know or are learning something about that has not attracted too many sophisticated players yet.\
-    \ I'm not sure it's 'the system' as more the area you choose to play.\n- Overall market trends is\
-    \ a macro prediction that retail investors can do as well (or poorly) as anyone else. It's hard! But\
-    \ gotta keep trying \U0001F642\n- Retail investors may want neglect to have a nimble system that permits\
-    \ them to constantly come up with new ideas and migrate them from backtest to paper- and then livetrading,\
-    \ while closely monitoring the latter. It's always evolving."
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Vladimir Finkelshtein when it comes to financial data, esp market data (prices, volumes, returns),
+      there is a lot of noise and complex models tend to overfit plus some domain expertise has developed
+      over the last decades when this was the only data (plus fundamentals). What's new is that now much
+      more data is available - from new to credit card payments, mobile phone location or supplier activity.
+      In this sense, finance is catching up to other industries and the evaluation of what works and what
+      doesn't is still underway. Clearly there are regulatory issues around privacy and also fair competition,
+      which are also still playing out.
 - name: Stefan Jansen
   text: 'Tino there are attempts to use hiearchical clustering and others to handle asset/risk allocation,
     see Lopez de Prado 2016: [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2708678](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2708678)
@@ -302,16 +303,6 @@ archive:
   replies:
   - name: Tino
     text: Stefan Jansen thanks for the answer :)
-- name: Stefan Jansen
-  text: 'Amr Alaa if you''re familiar with python &amp; ML using pandas/sklearn/tensorflow you should
-    be fine and off to the races.
-
-    - It''s hard because markets are very competitive. See previous answers.
-
-    - Think about how trading works - for me to make money, someone else tends to lose some. There''s
-    a lot of smart people at works because there''s a lot of money to be made. That''s why it''s hard.
-    Market players adapt very quickly to changes in the market, news etc.'
-  replies: []
 - name: Wendy Mak
   text: Hi Stefan, if I am not particularly interested in apply the algos to real trading, do you think
     the concepts introduced in your book still quite useful for other ML applications? e.g. I think you
@@ -319,13 +310,12 @@ archive:
   replies:
   - name: Amr Alaa
     text: Great question by the way
-- name: Stefan Jansen
-  text: Wendy Mak I try to give a fairly broad overview of ML with plenty of background on how things
-    work. Some have found it useful as a more general reference but really depends on your interests and
-    background. Check out the website [https://www.ml4trading.io/](https://www.ml4trading.io/) and the
-    repo [https://github.com/stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading)
-    where you can see in detail what to expect.
-  replies: []
+  - name: Stefan Jansen
+    text: Wendy Mak I try to give a fairly broad overview of ML with plenty of background on how things
+      work. Some have found it useful as a more general reference but really depends on your interests
+      and background. Check out the website [https://www.ml4trading.io/](https://www.ml4trading.io/) and
+      the repo [https://github.com/stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading)
+      where you can see in detail what to expect.
 - name: nate8020
   text: Stefan Jansen Say you set aside $100 (of real USD) of budget to build your own trading bot, what
     would be a good resource to put together such home-built service (APIs)?
@@ -360,31 +350,29 @@ archive:
     away from his books, they''re brilliant, but Stefan Jansen’s is definitely more up-to-date
 
     Could not possibly recommend this book enough.'
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Thanks Dan! Absolutely, I would not in my dreams attempt to compete with Marcos Lopez de Prado;
+      I think we have very different goals. Adv. in Fin ML is a collection of research and practical advice
+      from a leading practitioner and first and foremost delivers some very pointed insights straight
+      from the frontier. I'm trying to provide a much broader introduction and think it is best read as
+      a domain-specific intro to ML. I've done both trading and data science for while and when I was
+      teaching DS in NYC I noticed that there was a lot of interest from folks in investment but hardly
+      any specific material available. Personally I think it's helpful to have a good grasp of how algos
+      work I have included quite a bit of background and that's possibly why I've heard a few times that
+      folks have got something out of it about using ML more generally, esp in a time series context.
 - name: Vladimir Finkelshtein
   text: What is the current hype in algorithmic trading and is it justified or not in your opinion? I
     heard people got excited about LSTMs but that was a while ago.
-  replies: []
-- name: Stefan Jansen
-  text: Thanks Dan! Absolutely, I would not in my dreams attempt to compete with Marcos Lopez de Prado;
-    I think we have very different goals. Adv. in Fin ML is a collection of research and practical advice
-    from a leading practitioner and first and foremost delivers some very pointed insights straight from
-    the frontier. I'm trying to provide a much broader introduction and think it is best read as a domain-specific
-    intro to ML. I've done both trading and data science for while and when I was teaching DS in NYC I
-    noticed that there was a lot of interest from folks in investment but hardly any specific material
-    available. Personally I think it's helpful to have a good grasp of how algos work I have included
-    quite a bit of background and that's possibly why I've heard a few times that folks have got something
-    out of it about using ML more generally, esp in a time series context.
-  replies: []
-- name: Stefan Jansen
-  text: Vladimir Finkelshtein I guess hype is almost by definition not justified? I think it's a case
-    of overestimated in the short run, underestimated in the long run. It takes time to figure out how
-    to incorporate ML into trading processes since it's not about switching over from human to machine
-    in most cases; finding the right balance is a bit of work that takes many years. I'm sure in 10 years
-    ML and the use of a very broad range of data is going to be common place. May look different than
-    we imagine today but I think it's hard to see that crunching excel is going to grow and python &amp;
-    co will disappear instead.
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Vladimir Finkelshtein I guess hype is almost by definition not justified? I think it's a case
+      of overestimated in the short run, underestimated in the long run. It takes time to figure out how
+      to incorporate ML into trading processes since it's not about switching over from human to machine
+      in most cases; finding the right balance is a bit of work that takes many years. I'm sure in 10
+      years ML and the use of a very broad range of data is going to be common place. May look different
+      than we imagine today but I think it's hard to see that crunching excel is going to grow and python
+      &amp; co will disappear instead.
 - name: tony hung
   text: Hey Stefan Jansen Im currently working on a forecasting model and I’m curious if the book goes
     into detail about ARIMA and othe r deep Learning models. I don’t know much about finance ,and more
@@ -402,12 +390,21 @@ archive:
 - name: Vladimir Finkelshtein
   text: What are some other use cases of ML in algorithmic trading beyond traders making profit? (I am
     thinking of regulators here, but maybe something else?)
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: 'Vladimir Finkelshtein regulators would be interested in market manipulation through collusion,
+      cornering or things like insider trading . methods like anomaly detection come to mind. here''s
+      the SEC on the topic: [https://www.sec.gov/news/speech/bauguess-big-data-ai](https://www.sec.gov/news/speech/bauguess-big-data-ai)'
 - name: Doink
   text: Stefan Jansen how to detect pump and dump characteristics in a stock? And to spot parties which
     create FUD? Do you think Renaissance Finance or Two Sigma handle this? I had seen a kaggle competition
     of 2 sigma where they tried to do sentiment analysis of stocks via news but they removed that data.
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Doink for traders, detecting such schemes would be useful if they can profit from it. as such
+      they would be looking for profitable momentum situations based on volume velocity and who is participating.
+      regulators might be more interested in detecting such a scheme as and end to itself rather than
+      a means to profit. they are certainly trying.
 - name: Roman G
   text: I've heard a story about a system which detects insider trading at NASDAQ, which tries to estimate
     via ML how lucky you are. If you are too lucky, then a person in SEC takes a detailed look on your
@@ -434,40 +431,26 @@ archive:
     text: main pro of FIX is that you're not tied to a specific broker and migrate freely. main con is
       that it's quite complicated (market data tier2 stream for NASDAQ has so huge data rate so it's non-trivial
       even to receive it)
+  - name: Stefan Jansen
+    text: Roman G see above - not familiar with this story but clearly if your trades turn a profit too
+      many times you'll raise flags just like in a casino.
 - name: Chris Chia
   text: Hi Stefan, thanks for writing the book! Are there any recent papers or new ML/DL techniques that
     are still emerging, but you think could be particularly promising towards algorithmic trading?
-  replies: []
-- name: Stefan Jansen
-  text: 'Vladimir Finkelshtein regulators would be interested in market manipulation through collusion,
-    cornering or things like insider trading . methods like anomaly detection come to mind. here''s the
-    SEC on the topic: [https://www.sec.gov/news/speech/bauguess-big-data-ai](https://www.sec.gov/news/speech/bauguess-big-data-ai)'
-  replies: []
-- name: Stefan Jansen
-  text: Doink for traders, detecting such schemes would be useful if they can profit from it. as such
-    they would be looking for profitable momentum situations based on volume velocity and who is participating.
-    regulators might be more interested in detecting such a scheme as and end to itself rather than a
-    means to profit. they are certainly trying.
-  replies: []
-- name: Stefan Jansen
-  text: Roman G see above - not familiar with this story but clearly if your trades turn a profit too
-    many times you'll raise flags just like in a casino.
-  replies: []
-- name: Stefan Jansen
-  text: Chris Chia the book has tons of references, many of a recent nature. look up bryan kelly at yale/aqr,
-    for instance who has been pretty active, and the work he and co-authors cite.
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Chris Chia the book has tons of references, many of a recent nature. look up bryan kelly at
+      yale/aqr, for instance who has been pretty active, and the work he and co-authors cite.
 - name: Tino
   text: Stefan Jansen Is explainabilty a Big topic in trading? In credit risk for e.g. it is super important
     due to reportings for the regulator. Is it similar in trading?
-  replies: []
-- name: Stefan Jansen
-  text: Tino the datasets themselves are certainly subjects to compliance re privacy etc. On the modeling
-    side, I think explainability is more of an issue because decision makers (depending on the organization)
-    want to understand if a model aligns with their priors than for the reasons you mention for credit
-    decisions, for instance. It's certainly a hot topic, but getting the models to work well is probably
-    a higher priority.
-  replies: []
+  replies:
+  - name: Stefan Jansen
+    text: Tino the datasets themselves are certainly subjects to compliance re privacy etc. On the modeling
+      side, I think explainability is more of an issue because decision makers (depending on the organization)
+      want to understand if a model aligns with their priors than for the reasons you mention for credit
+      decisions, for instance. It's certainly a hot topic, but getting the models to work well is probably
+      a higher priority.
 summary: 'The explosive growth of digital data has boosted the demand for expertise in trading strategies
 
   that use machine learning (ML). This thoroughly revised and expanded second edition enables you

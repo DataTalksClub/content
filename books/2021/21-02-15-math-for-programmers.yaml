@@ -65,22 +65,19 @@ archive:
     you listed? Are they short questions to test understanding or small practical project styled etc?'
   replies: []
 - name: Paul Orland
-  text: Glad you're enjoying it so far!  Good question.  I've designed most of the exercises to be doable
-    in 1-15 minutes
-  replies: []
-- name: Paul Orland
-  text: They are supposed to be relatively quick checks of your understanding, to help you make sure you
-    are keeping up with the material.  Then, if one takes longer than a few minutes to figure out, it's
-    a good sign you should reread the chapter and think through the topic again.
-  replies: []
-- name: Paul Orland
-  text: Anything more involved is marked as a "mini project", indicating that it will take what you've
-    learned and go a bit beyond the material introduced in the text.
-  replies: []
-- name: Paul Orland
-  text: 'The way I come up with these is roughly: I think of some small example I could work through in
-    a paragraph, and rather than explaining it, I try to give a carefully worded hint so you can basically
-    connect the dots and figure it out yourself.'
+  text: 'Glad you''re enjoying it so far!  Good question.  I''ve designed most of the exercises to be
+    doable in 1-15 minutes
+
+    They are supposed to be relatively quick checks of your understanding, to help you make sure you are
+    keeping up with the material.  Then, if one takes longer than a few minutes to figure out, it''s a
+    good sign you should reread the chapter and think through the topic again.
+
+    Anything more involved is marked as a "mini project", indicating that it will take what you''ve learned
+    and go a bit beyond the material introduced in the text.
+
+    The way I come up with these is roughly: I think of some small example I could work through in a paragraph,
+    and rather than explaining it, I try to give a carefully worded hint so you can basically connect
+    the dots and figure it out yourself.'
   replies: []
 - name: Vladimir Finkelshtein
   text: Will there be a book called “Programming for mathematicians”? Asking for a friend.

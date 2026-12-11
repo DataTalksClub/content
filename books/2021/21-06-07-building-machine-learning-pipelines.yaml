@@ -440,11 +440,10 @@ archive:
   - name: Clara Matos
     text: and thank you for taking the time to answer the questions 😃
 - name: Hannes Hapke
-  text: 'Anyone interested in the internals of TFX, join the special interest discussions here: [https://github.com/tensorflow/tfx-addons](https://github.com/tensorflow/tfx-addons)'
-  replies: []
-- name: Hannes Hapke
-  text: We have a mailing list and bi-weekly meetings to chat about TFX, and addon components. The discussion
-    is open to anyone, beginners (very welcome) or experts of TFX
+  text: 'Anyone interested in the internals of TFX, join the special interest discussions here: [https://github.com/tensorflow/tfx-addons](https://github.com/tensorflow/tfx-addons)
+
+    We have a mailing list and bi-weekly meetings to chat about TFX, and addon components. The discussion
+    is open to anyone, beginners (very welcome) or experts of TFX'
   replies: []
 - name: Tim Becker
   text: "Hi Hannes Hapke I just finished chapter 2 of your book and it seems to be very useful. As you\

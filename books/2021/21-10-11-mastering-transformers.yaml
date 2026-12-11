@@ -65,12 +65,11 @@ archive:
   replies: []
 - name: xnot
   text: What are some of the most creative uses of Transformers you've seen?
-  replies: []
-- name: Savas Yıldırım
-  text: Hi xnot, thank you for the questions. Our expectation from the reader is that they should have
-    at least experience in machine learning &amp; AI and its culture and that they should have a good
-    programming background.
-  replies: []
+  replies:
+  - name: Savas Yıldırım
+    text: Hi xnot, thank you for the questions. Our expectation from the reader is that they should have
+      at least experience in machine learning &amp; AI and its culture and that they should have a good
+      programming background.
 - name: Savas Yıldırım
   text: It has many effective aspects. What surprises me the most and comes to my mind first is that it
     successfully processes two sentences, which is hardly handled with traditional approaches, at the
@@ -83,24 +82,23 @@ archive:
     1) Transformer was a breakthrough. Then a Reformer is proposed. What is ahead?
 
     2) Transformer was adopted for computer vision. Do you think it will have the same success as in NLP.'
-  replies: []
-- name: Savas Yıldırım
-  text: 'Hi Dr Abdulrahman Baqais. Thank you for your challenging questions.
+  replies:
+  - name: Savas Yıldırım
+    text: 'Hi Dr Abdulrahman Baqais. Thank you for your challenging questions.
 
-    1) There are some ideas to radically change the attention mechanism and tokenization mechanism. I
-    have seen many articles in this direction. But it will take time to reflect on the industry.  Nowadays
-    we see different models in addition to Reformer, which is mostly called efficient transformers, to
-    name a few  BigBird, Reformer, Performer, linformer, longformer, and so on... They mostly concern
-    computation and memory efficiency of the architecture.
+      1) There are some ideas to radically change the attention mechanism and tokenization mechanism.
+      I have seen many articles in this direction. But it will take time to reflect on the industry.  Nowadays
+      we see different models in addition to Reformer, which is mostly called efficient transformers,
+      to name a few  BigBird, Reformer, Performer, linformer, longformer, and so on... They mostly concern
+      computation and memory efficiency of the architecture.
 
-    2)
+      2)
 
-    It has been mentioned in a few articles that the transformer surpasses other architectures (CNN-based)
-    in image processing and signal processing , but again, this may change over time.
+      It has been mentioned in a few articles that the transformer surpasses other architectures (CNN-based)
+      in image processing and signal processing , but again, this may change over time.
 
-    There are models published for audio processing and CV on the HuggingFace Hub and they seem to be
-    very successful. Please check!'
-  replies: []
+      There are models published for audio processing and CV on the HuggingFace Hub and they seem to be
+      very successful. Please check!'
 - name: State Of The Art
   text: 'Hi Savas Yıldırım and Meysam Asgari-chenaghlu. i have few questions for you guys 🙂
 
@@ -109,35 +107,30 @@ archive:
     2. Do you think learning about transformers is enough like don''t we need knowledge about vectorizers,
     embeddings? like i see people not learning about languages or machine learning and they directly jump
     to advanced stuffs like applying Sota models or learning about sota models.'
-  replies: []
+  replies:
+  - name: Savas Yıldırım
+    text: Hi State Of The Art
 - name: Savas Yıldırım
-  text: Hi State Of The Art
-  replies: []
-- name: Savas Yıldırım
-  text: Thanks for the question
-  replies: []
-- name: Savas Yıldırım
-  text: 1. Transformer models discussed in the book can based on both libraries (framework) thanks to
-    HuggingFace transformers library. In addition to these libraries, many other important ones have been
-    utilized whenever needed, such as sentence-transformers, flairs, Bertviz etc.
-  replies: []
-- name: Savas Yıldırım
-  text: '2. It''s not enough 🙂  We are proceeding by putting the basic building blocks on top of each
-    other. To develop a good model, it is necessary to know all the building blocks.
+  text: 'Thanks for the question
+
+    1. Transformer models discussed in the book can based on both libraries (framework) thanks to HuggingFace
+    transformers library. In addition to these libraries, many other important ones have been utilized
+    whenever needed, such as sentence-transformers, flairs, Bertviz etc.
+
+    2. It''s not enough 🙂  We are proceeding by putting the basic building blocks on top of each other.
+    To develop a good model, it is necessary to know all the building blocks.
 
     We need to be familiar  (or even more) with deep learning approaches from a single Perceptron to GPT
     (175B parameters). Otherwise, We cannot produce new models and build effective SOTA models without
     understanding the transformation that AI has gone through.
 
     But still, a lot of work can be done without knowing them in detail. However, there can be a blockage
-    in creative and challenging problems.'
-  replies: []
-- name: Savas Yıldırım
-  text: Meanwhile,  we have become able to solve hard problems that were called unsolvable in the past,
-    with 2-3 lines of python code.
-  replies: []
-- name: Savas Yıldırım
-  text: 🙂
+    in creative and challenging problems.
+
+    Meanwhile,  we have become able to solve hard problems that were called unsolvable in the past, with
+    2-3 lines of python code.
+
+    🙂'
   replies: []
 - name: State Of The Art
   text: Thank you for the amazing reply. 🙂
@@ -217,17 +210,16 @@ archive:
     transformers, on notebooks that I came across, I haven''t seen people freeze all but the last layers.
     In fact, they just train all the layers. Is there any wisdom behind this or is it technically incorrect
     (since the HF model has already been pre-trained on a corpus)? What would you recommend?'
-  replies: []
-- name: Savas Yıldırım
-  text: Hi Max Payne, Transformers are trained in an end-to-end fashion contrary to CNN architecture.
-    We mostly add a task-specific thin layer on top of Transformers. Freezing would deteriorate the system's
-    performance. You can simply try by saying bert_model.trainble=false or some specific layers 0..12.
-    However please keep in mind that,  each layer has its own characteristic. While some layers encode
-    semantic information (mostly further ones), some layers (mostly initial layers) encode syntactic information.
-    For example, some are experts in reference relations (he-&gt;John) . Therefore, you can determine
-    the layers you will freeze according to the down task problem. Once again, freezing is not used much
-    in regular transformer model training. It is worth discussing why.
-  replies: []
+  replies:
+  - name: Savas Yıldırım
+    text: Hi Max Payne, Transformers are trained in an end-to-end fashion contrary to CNN architecture.
+      We mostly add a task-specific thin layer on top of Transformers. Freezing would deteriorate the
+      system's performance. You can simply try by saying bert_model.trainble=false or some specific layers
+      0..12. However please keep in mind that,  each layer has its own characteristic. While some layers
+      encode semantic information (mostly further ones), some layers (mostly initial layers) encode syntactic
+      information. For example, some are experts in reference relations (he-&gt;John) . Therefore, you
+      can determine the layers you will freeze according to the down task problem. Once again, freezing
+      is not used much in regular transformer model training. It is worth discussing why.
 - name: Timur Kamaliev
   text: 'Hi Savas Yıldırım and Meysam Asgari-chenaghlu! Thanks for your replies for the questions. And
     I also have one.
@@ -240,19 +232,18 @@ archive:
     Many thanks!
 
     [https://developer.nvidia.com/blog/using-deepspeed-and-megatron-to-train-megatron-turing[…]orlds-largest-and-most-powerful-generative-language-model/](https://developer.nvidia.com/blog/using-deepspeed-and-megatron-to-train-megatron-turing-nlg-530b-the-worlds-largest-and-most-powerful-generative-language-model/)'
-  replies: []
-- name: Savas Yıldırım
-  text: 'Hi Timur Kamaliev Thank you for your question. The contribution of such large models to the system
-    in terms of success is around 2% at most. However, it is important for us that the models should be
-    lighter and more accurate. It is very vital especially to use them on edge devices and other sorts
-    of limited devices. Therefore, models such as efficient transformers are more focused on the speed
-    and memory efficieny of the model.
+  replies:
+  - name: Savas Yıldırım
+    text: 'Hi Timur Kamaliev Thank you for your question. The contribution of such large models to the
+      system in terms of success is around 2% at most. However, it is important for us that the models
+      should be lighter and more accurate. It is very vital especially to use them on edge devices and
+      other sorts of limited devices. Therefore, models such as efficient transformers are more focused
+      on the speed and memory efficieny of the model.
 
-    Another important problem in Transformers is the input size (e.g. 512 tokens). Increasing it is more
-    vital than increasing the parameters at the moment. So what we are looking for is to be able to work
-    with longer inputs and produce lighter but successful models. That is, sounds like a parameter show
-    to me.'
-  replies: []
+      Another important problem in Transformers is the input size (e.g. 512 tokens). Increasing it is
+      more vital than increasing the parameters at the moment. So what we are looking for is to be able
+      to work with longer inputs and produce lighter but successful models. That is, sounds like a parameter
+      show to me.'
 summary: 'The book gives you an introduction to Transformers by showing you how to write your first hello-world
   program.
 
