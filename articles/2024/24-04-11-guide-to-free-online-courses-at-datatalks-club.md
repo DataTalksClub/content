@@ -91,7 +91,7 @@ Here's a table that summarizes the key information about each course. Use it to 
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coding skills, command line, basic SQL</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Pipelines, warehouses, orchestration, batch & streaming</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Docker, Postgres, BigQuery, dbt, Apache Spark, Apache Kafka, Apache Flink</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Python, DuckDB, dbt Core, Bruin, Docker</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Scalable data pipelines processing batch & streaming data</td>
 </tr>
 <tr>
@@ -217,8 +217,8 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 ## Data Engineering Zoomcamp
 
 <figure>
-<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png" alt="Data Engineering Zoomcamp 2026 curriculum overview diagram" title="Data Engineering Zoomcamp 2026 Course Curriculum - Complete 9-Week Data Pipeline Development Program" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption><p>Data Engineering Zoomcamp 2026 9-week curriculum covering infrastructure setup with Docker and Terraform, workflow orchestration, data warehousing with BigQuery, analytics engineering with dbt, batch processing with Apache Spark, and stream processing with Apache Kafka</p></figcaption>
+<img src="/images/posts/2023-11-18-data-engineering-zoomcamp/course-overview.png" alt="Data Engineering Zoomcamp 2026 curriculum overview diagram" title="Data Engineering Zoomcamp 2026 curriculum archive" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<figcaption><p>The 2026 curriculum covered infrastructure setup with Docker and Terraform, workflow orchestration, data warehousing with BigQuery, analytics engineering with dbt, batch processing with Apache Spark, and stream processing with Apache Kafka</p></figcaption>
 </figure>
 
 <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5em;">
@@ -229,7 +229,7 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Duration</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">9-week live cohort (January-March) or self-paced anytime</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">12 weeks, January 18 to April 12, 2027, or self-paced anytime</td>
 </tr>
 <tr>
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Cost</td>
@@ -249,7 +249,7 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 </tr>
 <tr>
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Tools/tech stack</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Docker, Postgres, BigQuery, dbt, Apache Spark, Apache Kafka, Apache Flink</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Python, DuckDB, dbt Core, Bruin, Docker</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6; font-weight: 600;">Who it's for</td>
@@ -270,11 +270,13 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 </tbody>
 </table>
 
-[Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is a free data engineering course that teaches you how to build production-grade data pipelines from start to finish. It follows a clear progression: infrastructure setup, workflow orchestration, data warehousing, analytics engineering, batch processing, streaming, and a final project.
+[Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is a free data engineering course that teaches you how to build production-grade data pipelines from start to finish. The 2027 cohort has six core modules and a final project.
 
-Throughout the 9-week program, you'll master essential tools like Docker for containerization, PostgreSQL and BigQuery for data warehousing, dbt for analytics engineering, Apache Spark for batch processing, and Apache Kafka for stream processing. The course culminates in a capstone project where you build an end-to-end data pipeline that demonstrates your ability to design, implement, and operate scalable data systems used in production environments.
+The core modules cover Python, SQL and ingestion with DuckDB, workflow orchestration, warehouses and lakehouses, analytics engineering with dbt Core, the AI data platform with Bruin, and shipping pipelines with Docker. Optional workshops cover Spark, streaming with Kafka and Flink, and Terraform. For the final project, you build an end-to-end data pipeline.
 
-[Join Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp){.button-primary}
+The cohort starts on Monday, 18 January 2027, with a launch stream at 17:00 Europe/Berlin. [2027 cohort page](/courses/de-zoomcamp/2027)
+
+[Join Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp#register){.button-primary}
 
 {% include course-structured-data/data-engineering-zoomcamp-structured-data.html %}
 
