@@ -1,43 +1,60 @@
 # The /newsletter page: one goal, the Subscribe action, drawn identically in
-# the hero and the closing panel. The issue parts list what each Monday issue
-# covers; the page shows the site's own current events, course launches and
-# articles under them, so nothing here describes a particular issue.
+# the hero and the closing panel. The issue parts describe what a typical
+# Monday issue contains, in order, each with one real example linked to the
+# public archive. Nothing here lists the site's current content.
 title: One email a week with everything happening in the Club
 lead: >-
   Every Monday: the week's live events, free course launches, new articles and
   community news from DataTalks.Club.
 proof: Read by 130,000+ data and AI practitioners.
 issue_intro: >-
-  Each issue has the same parts. Under each one is what is on the site right
-  now.
+  A typical issue has the same parts, in this order.
 issue_parts:
-  - part: events
-    title: Live events
+  - title: Sponsored spotlight
     body: >-
-      Podcast recordings, workshops and talks you can join for free and ask
-      questions in.
-  - part: courses
-    title: Free course launches
+      The opening block, usually a live session or course from the week's
+      sponsor.
+    example_title: "Demo of new features in Airflow 3.4, issue #306"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-306/
+  - title: Course news
     body: >-
-      When a Zoomcamp cohort opens and when it starts, plus its live sessions.
-  - part: articles
-    title: New articles
-    body: Guides and posts from the DataTalks.Club blog, as they're published.
+      Which cohorts open, which modules start, and when projects are due.
+    example_title: "Data Engineering Zoomcamp starts January 18, issue #306"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-306/
+  - title: Upcoming events
+    body: >-
+      Webinars, workshops, live Q&A sessions, and podcast recordings to join.
+    example_title: "Upcoming Events, issue #306"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-306/
+  - title: Recordings
+    body: >-
+      Workshop and session recordings to watch back.
+    example_title: "Course Launch recording, issue #304"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-304/
+  - title: Podcast
+    body: >-
+      New episodes and live recordings from the DataTalks.Club podcast.
+    example_title: "Building AI Evaluations You Can Actually Trust, issue #300"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-300/
+  - title: Reading
+    body: >-
+      One article or post worth reading, often from Alexey.
+    example_title: "AI Migrated My Apps from AWS to VPS, issue #306"
+    example_url: https://datatalksclub.github.io/newsletter/issues/weekly-306/
 community_note: >-
-  Plus community news: announcements and everything else happening in the
-  Club.
+  Many issues also carry job posts and the occasional survey.
 faq:
   - question: How often will I hear from you?
     answer: Once a week, on Monday.
   - question: Is it free?
     answer: >-
-      Yes. [Sponsors](/blog/sponsor-datatalks-club.html) keep the newsletter
+      Yes. [Sponsors](/blog/sponsor-datatalks-club.html) keep the community
       free, and we never share subscriber email addresses with them.
   - question: Can I unsubscribe?
-    answer: Yes, any time, with the unsubscribe link at the bottom of every email.
+    answer: Any time, with the unsubscribe link at the bottom of every email.
   - question: What do you do with my email address?
     answer: >-
-      We only use it to send you the newsletter. Our [privacy policy](/privacy)
-      has the details.
+      We use it to send you the newsletter. Our [privacy policy](/privacy) has
+      the details.
 close_title: Get the next issue on Monday
 close_text: Join 130,000+ data and AI practitioners.
