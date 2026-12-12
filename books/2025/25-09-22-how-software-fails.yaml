@@ -13,6 +13,223 @@ links:
   text: Buy on Amazon
 start: 2025-09-22 00:00:00
 title: How Software Fails
+archive:
+- name: Nayana Dasgupta
+  text: 'Hi Engin Yöyen ! Really interested in your book :blush: I’m curious about what you think about
+    the explosion and vibe coding and how programmers can manage the complexity created when using coding
+    agents? My fear is developers not fully understanding their own codebases?'
+  replies:
+  - name: Engin Yöyen
+    text: 'Hi Nayana Dasgupta, Let me begin by saying that I use LLM-assisted coding features as well,
+      including for production projects, and I do find that they help me solve problems faster and more
+      easily. That being said, it often happens that I don’t get the exact results I want from coding
+      agents. Because of this, I see LLM-assisted coding as an extension—a tool—rather than a replacement
+      for engineers.
+
+      We already have many strong engineering practices to manage growing complexity, and I will continue
+      to rely on these practices while using LLMs accordingly. That said, I would never support code generated
+      solely by prompts, without human review or intervention, being pushed directly into production (exception
+      being projects that are very trivial that does not contains any user data, does not have any side-effect,
+      etc.).'
+  - name: Engin Yöyen
+    text: So in that sense, I do share your fear that more we use those tools, more people will develop
+      trust and that will lead a lot of security issues.
+  - name: Engin Yöyen
+    text: 'In summary, for most projects, my approach would be maintain human decision authority, that
+      is: AI suggests, humans decide. Never let agents make architectural choices or handle error conditions
+      autonomously.'
+  - name: Engin Yöyen
+    text: In the book there is the explanation of "normalization of deviance", which is how organizations
+      gradually accept lower standards  without recognizing they're moving toward catastrophe. This is
+      exactly what happens with AI coding, teams gradually accept code they don't understand because "it
+      works," until that becomes the new normal standard. which ends up with a catastrophe.
+  - name: Nayana Dasgupta
+    text: 'Thank you so much for your reply! I hadn’t heard of normalisation of deviance before, but it
+      definitely makes sense and I’m guessing that’s also the cause of all the news stories regarding
+      lower safety standards at Boeing :pensive: As you say, keeping standards rigorous will be the best
+      solution :crossed_fingers:'
+- name: Nayana Dasgupta
+  text: 'Second question: how do you recommend learning how to reduce system complexity in practice? (I.e
+    turning the concepts into practical things you can execute in your codebases)'
+  replies:
+  - name: Engin Yöyen
+    text: Nayana Dasgupta There are various approaches. A lot of them can be decided before starting a
+      project some are while one work on the projects. For instance, how component of systems depends
+      on one another plays a critical role, as well as localization of errors. There is an example in
+      the book, where a simple 64 bit number to 16 bit number conversion brings down a whole rocket(Ariane
+      5). As an engineer understanding this error is rather simple. But when one look at the error closely,
+      one notices that it is not an engineering failure that brought down a rocket but rather complex
+      interaction between one and another.
+  - name: Engin Yöyen
+    text: 'you can think this like an air-bag in a car. You do not want your air bag to be disabled because
+      you are streaming music in the car (They are also not designed as such :slightly_smiling_face: )
+      But there is a decoupling of data path ways in a car, those non-critical functionalities(media,
+      opening and closing windows, etc) are controlled and communicated via different data gateways. This
+      is done to have critical system functions independent.'
+  - name: Engin Yöyen
+    text: 'Too not drift too much from your question, given the context of the book, I would recommend:
+      1) Controlled failure injection 2) focus on recovery metrics 3)  Run monthly failure scenarios 4)
+      Build psychological safety(Create blameless post-mortems focused on system improvements)'
+  - name: Engin Yöyen
+    text: Essentially the idea is to build a resilient system one needs to have experience with failure,
+      and to do that, you do need a organizational safety to try and fail (but recover quickly).
+  - name: Nayana Dasgupta
+    text: Thank you so much!!
+- name: Kate Chen
+  text: 'Hi, Engin Yöyen This is an interesting topic. I have a question: to what extent does the way
+    software is operated contribute to its failure? For example, the original creators might be aware
+    of certain pitfalls and avoid them instinctively, but that knowledge is often not passed on. Once
+    the original team leaves, later teams might unknowingly fall into the same traps.'
+  replies:
+  - name: Engin Yöyen
+    text: 'Hi Kate Chen, operation of software can be a primary contribution to a failure. A very good
+      example of this are we as adaptive elements, for example, when we are using an broken UI experience
+      that causes glitch or reload of page,  we adapt very quickly and change our behaviour. One of the
+      rules that has mentioned in the book is that  _*`"`Humans Are the Adaptive Element: In complex systems,
+      human operators and practitioners serve as the primary source of adaptability and resilience. They
+      continuously adjust to changing conditions, work around limitations, and compensate for system deficiencies
+      in ways that automated systems cannot."*_    This is a two way, people can adapt to ignore failure
+      which is great as your example, but that also means, when a system is presented to a people which
+      can not adapt or have no experience of failure the failure is inevitable.'
+  - name: Engin Yöyen
+    text: There is also an moral aspect of it. One example of this Boeing 737 MAX MCAS (Maneuvering Characteristics
+      Augmentation System) failures, that causes two major crash in 2018 and 2019, causing death of 346
+      people. MCAS system was designed to balance the plane angle of attack(think as nose of the plane
+      going up or going down). But there was only 1 sensor, boeing didn't tell pilots the system existed,  there
+      was a commercial aspect of it made sensor disagreement warnings an optional(as an add-on package).
+      Once that sensor has failed, MCAS system pushing the nose of the plane downwards to crash. Operators(pilots)
+      were unaware of this, but the responsibility of plane are on the shoulders of pilots. If pilots
+      were aware of this they could simply shut down MCAS.
+  - name: Engin Yöyen
+    text: So this is the part about humans being adaptive, if we are aware of potential failures and pitfalls
+      we can adapt, but if not, that takes the chance of being adaptive to potential failures. It is then
+      more or less ticking clock, waiting failure to happen.
+  - name: Engin Yöyen
+    text: In summary, same software/system can succeed or fail based entirely on how it's operated.
+  - name: Kate Chen
+    text: Engin Yöyen Thank you for your reply. it is very inspiring. for a company, they need to hire
+      people who could adapt rather than master leet code. and for people looking for jobs, we ought to
+      look for companies that knows how the software is operated, especially between departments.
+- name: Maxime Naulleau
+  text: Hello Engin Yöyen, it's an interesting topic and I wonder if it applies to early-stage startups
+    (right after their launch for example). How would you assess the system complexity, and then decide
+    actions to take for those small organisations ?
+  replies:
+  - name: Engin Yöyen
+    text: Hi Maxime Naulleau. I have had a pleasure of working in start-ups so I presume it does. Startups
+      have to race for market share, so time-to-market is an driver for most of them, in the meantime
+      any risk is usually delayed to future selfs. There are several fronts, testing is usually  limited
+      or not comprehensive, often a lot of features creates technical-debts, MVPs becomes actual product(or
+      product features), temporary fixes becomes permanent, and more. Now all of these are contributor
+      to the more complex system. In the book there is an example of software migration of Birmingham
+      city, which some of the optimization decisions to go faster that ends of bankrupting the city. I
+      believe similar thing applies to startups as well.   Assessing system complexity, in my opinion
+      indeed requires experience with failure, and building complex systems, any check list one can make
+      would eventually won't be complete, as each software and the environment that has been develop would
+      be a different one.
+  - name: Engin Yöyen
+    text: 'How to deal with complexity: I think accepting slower development velocity in exchange for
+      operational resilience that supports rapid scaling when product- market fit arrives is a good way
+      to go forward. Slower here does not mean do waterfall, more like controlled pace to and focus on
+      maintainability of the software rather than adding new features every day.'
+  - name: Engin Yöyen
+    text: 'For startups, I will believe important factor is to establish a delivery velocity that includes  `new
+      features + maintainability + add focusing on simplifiying the system` . That is of course easier
+      said than done :slightly_smiling_face:'
+  - name: Engin Yöyen
+    text: 'At the end of the day, I think you can ask following questions to assess complexity: 1) Who
+      bears the risk when your system fails? (Early customers, investors, team) 2) Who has a voice in
+      how much risk is acceptable? (Usually just founders) 3) What happens when your technical shortcuts
+      kill someone (Reputation, funding, user trust)  . These questions may sound far fetched for lots
+      of startups, but if you are building a radiation therapy machine and your aim is go faster in the
+      market, those questions can help you identify where you are landing (approximately)'
+  - name: Engin Yöyen
+    text: 'Just to wrap it up: the goal should not be preventing all failures, rather  building systems
+      that fail gracefully, and while doing that, teaches you how to build better systems, so you gather
+      experience with failure.'
+  - name: Maxime Naulleau
+    text: Thank you a lot for this response Engin Yöyen!
+- name: Isa D
+  text: 'Hey Engin Yöyen I am a founding engineer of a pre-seed startup, currently in an incubation program.
+    Right now the goal is to ship MVPs  fast – so I have 2 concerns with it:
+
+    First, the testing part. How rigorous should it be and how to approach it? Do you have a checklist
+    or cheatsheet you can share.
+
+    Second, after shipping the MVP – I have to scrap majority of it as the infrastructure does not accommodate
+    the future growth. Because the goal was to just make it work for the investors. Is this a business
+    or engineering shortcoming?'
+  replies:
+  - name: Engin Yöyen
+    text: 'Hi Isa D. I do totally understand you, as I have also been working last months to establish
+      a product in a very competitive market. If I rephrase what you are wrote, "_*MVP serves at the moment
+      the  get the interest of the investors, and that means once you establish that MVP does serve its
+      purpose and you do need to plan and build almost all of it from scratch".*_  With that in mind,
+      to your first question, testing : I think amount of testing can be in accordance to support that
+      it gives you, if tests helps you to develop faster than it is necessary to have, if not than it
+      is not needed at this stage. So for most parts, it is about the hot areas of the code, if I am working
+      on a logic that requires a lot of modification, even if it is MVP testing helps me to validate the
+      functionality so it makes me go faster not slower. For example, assume I am building a logic to
+      validate complex data structure and that will change a lot while I am building it, in that case
+      I will add a test simply to not re-test manually. If I am connecting to a remote service via HTTP(S),
+      and not many changes will happen from code perspective, I would not add any test, as first successful
+      connection should be evident enough  that code is working, although I may not have designed all
+      the error cases, nor tested for it, I can ignore it as the goal is to try out a product. Unfortunately
+      I do not have a checklist, but I think it is not a bad idea to create one( I am adding as an idea
+      to my to-dos).'
+  - name: Engin Yöyen
+    text: I think however approach here can be a very simple one, does the test allows you to go faster
+      by enabling you to verify the functionality that you are adding/appending? If test is to validate
+      what is statistically most likely to work in majority of times, loading a file, connecting a service,
+      connecting to a database, validating queries(that does not change very often), I think in those
+      cases for the sake of MVP velocity it can be ignored.
+  - name: Engin Yöyen
+    text: To your second question, I am always hoping that some of the infrastructure even when you are
+      using for MVP it can be extended and reuse in later stage, even if does not accommodate future state
+      of the software. I would not know how to deploy something manually now days, even small temporary
+      projects, I would rely on CI/CD (e.g. using github actions) to build, create and deploy. There will
+      always be a piece of code that I have that does creates part of the infra automatically. I think
+      the most can be leveraged. That said, the two scale of "_*producing MVP very fast vs automating
+      everything*_" is matter of time as well. If your initial aim is to create MVP to gather investor
+      interest, once you succeed at that, there is no shame to kill all infra you have and start from
+      scratch.
+  - name: Engin Yöyen
+    text: 'Finally, I think if you are trying to get investors attention, your differentiator should be
+      tested well enough to not fail :slightly_smiling_face: But even if it does, I would like to hope
+      that most investors should be mature enough to understand that this is the pre-seed round, so failure
+      is part of it.'
+  - name: Isa D
+    text: 'Hi Engin Yöyen thank you for the detailed response.
+
+      In the testing part, as a developer/engineer, I do not always have that hindsight, and switching
+      from the developer mindset to the tester mindset is not easy. Thank you for sharing how you approach
+      it.
+
+      And for the MVP, appreciate the technical insights  – will try to incorporate how to automate. And
+      yes you are right, failure is a part of it, it''s a stepping stone.'
+  - name: Kate Chen
+    text: From the finance side, once big funding comes in, investors often push to rebuild things from
+      scratch with a bigger team. Just something to keep an eye on as a founding engineer — make sure
+      your equity is protected and stay involved as things grow, since ownership can shift with each round.
+  - name: Kate Chen
+    text: If the startup didn’t raise a huge round upfront, you’re unlikely to be sidelined — as a founding
+      engineer, you’re really central to the team. Your role and equity usually stay solid, and the software
+      can grow step by step instead of being rebuilt from scratch. Keeping track of technical debt along
+      the way will also make things way easier when you’re leading a bigger team later.
+  - name: Isa D
+    text: Kate Chen thanks for the insights! Our goal is not really to raise big fund upfront, just enough
+      to support the infrastructure and of course get a decent pay for ourselves.
+  - name: mbock mbock georges
+    text: 'For the first question, the checklist is actually quite easy to manage. You just need to keep
+      a few essential checkpoints to make sure the MVP is functional and stable without slowing down delivery
+      speed.
+
+      As for the second question, you shouldn’t throw away the MVP too early. The best approach is to
+      keep evolving it and get the most out of it until the product reaches at least 80% maturity. That
+      way you capitalize on what’s already built while staying flexible for future growth.
+
+
+      _*Georges, Backend Engineer*_'
 summary: 'How Software Fails: A Field Guide to Understanding Complex System Disasters
 
 

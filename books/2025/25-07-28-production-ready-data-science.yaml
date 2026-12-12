@@ -13,6 +13,414 @@ links:
   text: Book's page
 start: 2025-07-28 00:00:00
 title: Production‑Ready Data Science
+archive:
+- name: Alexey Grigorev
+  text: 'Hi Khuyen!
+
+
+    Do you have a makefile template that you always use for your projects?'
+  replies:
+  - name: Khuyen Tran
+    text: 'I actually didn''t include makefile in the book. However, here is the data-science-template
+      that I always use for any data science project: [data-science-template](https://github.com/CodeCutTech/data-science-template)
+
+
+      This repo incorporates best practices mentioned in the book'
+- name: Brandon Copeland
+  text: 'Hi Khuyen!
+
+
+    My question is regarding framing potential projects. Do you have a recommended strategies for properly
+    framing business requirements and turning them into a full-fleged data science projects? Is this something
+    that can be standardized or is every separate case considered individually?'
+  replies:
+  - name: Khuyen Tran
+    text: 'Yes, you can standardize the project structure. I use this template for all new projects: [https://github.com/CodeCutTech/data-science-template](https://github.com/CodeCutTech/data-science-template)
+
+
+      Don''t try to build the full solution from day one. Break it into phases where early phases focus
+      on answering your core business questions quickly and roughly.
+
+
+      Start with a Jupyter notebook for proof of concept - explore the data, test basic approaches, validate
+      your assumptions. Once you prove the concept works and understand what needs to be built, transition
+      to writing clean, modular code. This prevents ending up with a messy notebook that''s impossible
+      to debug or hand off to someone else.
+
+
+      The key is knowing when to stop experimenting and start building properly.'
+  - name: Brandon Copeland
+    text: Thank you for your reply. How do you feel about apps like Marimo that are designed to turn notebooks
+      into apps? Are these feasible for production-ready apps?
+  - name: Brandon Copeland
+    text: Also, what are your thoughts on securing applications as well as how to handle scalability?
+      Is there a go to checklist for these issues as well?
+  - name: Khuyen Tran
+    text: 'I like Marimo. I think it is the one tool that facilitates writing production-ready code in
+      a notebook while still let you enjoy the interactive nature of a notebook. This is actually covered
+      in the last chapter of the book.
+
+
+      For the scalability question, can you be more specific on what you mean by handling scalability?'
+  - name: Brandon Copeland
+    text: For example, taking your app from serving a few hundred users to hundreds of thousands globally.
+  - name: Khuyen Tran
+    text: 'My book focuses on code organization, which is actually the foundation of scalability.
+
+
+      You can''t scale what you can''t measure or modify. Messy code makes it impossible to identify bottlenecks
+      or optimize specific parts.
+
+
+      Good foundations enable scaling:
+
+      • If your code is modular, you can optimize individual components
+
+      • Clear interfaces make it easy to swap implementations
+
+      • When you test properly, you catch issues before they compound
+
+      • If your structure is clean, then profiling actually tells you something useful'
+- name: luca pugliese
+  text: I remember that sometimes ago some efforts has been done to organize datacience projects from
+    the very beginning by means of so called cookie cutters. Is it still a valid argument today? and can
+    you point out a template or do an example that makes use of all the interesting tools you discuss
+    in your book (uv, dvc, marimo,..) ? (By the way, I aIready bought a digital copy of the book, so count
+    me out of the possible winners Grace Lordel Domisiw)
+  replies:
+  - name: Khuyen Tran
+    text: Yes it is. I made an effort to keep it up-to-date with all of the best practices I have mentioned
+      both in my blogs and my book. You can find my data science cookie cutter in [data-science-template](https://github.com/CodeCutTech/data-science-template)
+- name: Isa D
+  text: Heya Khuyen Tran! This is a personal struggle of mine — do you have a standard in modularizing
+    your code? Do you have a guiding rule in place to decide the scope of a certain function? I have noticed
+    that how you modularize the code plays an essential role in orchestrating your workflow/creating a
+    pipeline, I am doing the MLOps Zoomcamp right now and I haven't grasped this concept yet.
+  replies:
+  - name: Khuyen Tran
+    text: Hi Isa, could you be more specific in what you mean by a standard in modularizing the code?
+      Maybe it will help me understand if you share a specific piece of code that you don't you know you
+      should modularize or not.
+  - name: Khuyen Tran
+    text: 'When deciding function scope, I ask these questions:
+
+
+      - Can I describe this function''s purpose in one sentence without using "and"?
+
+      - Would a new team member understand what this function does from its name?
+
+      - Can I test this function in isolation?
+
+
+      Let me know if this helps'
+  - name: Isa D
+    text: "Hi Khuyen Tran! I am doing time series analysis with Bayesian optimization, basically the modelling\
+      \ and logging part. Here's a code snippet:\n`def build_nbeats_model(hp):`\n    `# Generic Blocks\
+      \ Hyperparameters`\n    `num_generic_neurons = [hp.Int](http://hp.Int)('num_generic_neurons', min_value=384,\
+      \ max_value=640, step=128)`\n    `num_generic_stacks = [hp.Int](http://hp.Int)('num_generic_stacks',\
+      \ min_value=20, max_value=40, step=10)`\n    `num_generic_layers = [hp.Int](http://hp.Int)('num_generic_layers',\
+      \ min_value=3, max_value=5, step=1)`\n\n    `# Trend Blocks Hyperparameters`\n    `num_trend_neurons\
+      \ = [hp.Int](http://hp.Int)('num_trend_neurons', min_value=128, max_value=384, step=128)`\n    `num_trend_stacks\
+      \ = [hp.Int](http://hp.Int)('num_trend_stacks', min_value=2, max_value=4, step=1)`\n    `num_trend_layers\
+      \ = [hp.Int](http://hp.Int)('num_trend_layers', min_value=3, max_value=5, step=1)`\n\n    `# Seasonal\
+      \ Blocks Hyperparameters`\n    `num_seasonal_neurons = [hp.Int](http://hp.Int)('num_seasonal_neurons',\
+      \ min_value=1920, max_value=2176, step=128)`\n    `num_seasonal_stacks = [hp.Int](http://hp.Int)('num_seasonal_stacks',\
+      \ min_value=2, max_value=4, step=1)`\n    `num_seasonal_layers = [hp.Int](http://hp.Int)('num_seasonal_layers',\
+      \ min_value=3, max_value=5, step=1)`\n    `num_harmonics = [hp.Int](http://hp.Int)('num_harmonics',\
+      \ min_value=1, max_value=3, step=1)`\n    `polynomial_term = [hp.Int](http://hp.Int)('polynomial_term',\
+      \ min_value=2, max_value=4, step=1)`\n\n    `# Training Parameters`\n    `learning_rate = hp.Float('learning_rate',\
+      \ min_value=1e-4, max_value=1e-2, sampling='log')`\n    `batch_size = hp.Choice('batch_size', values=[256,\
+      \ 512, 1024])`\n\n    `# Loss Function`\n    `loss = 'mae'`\n\n    `# Initialize the NBeatsModel\
+      \ with hyperparameters`\n    `nbeats = NBeatsModel(`\n        `model_type='generic',`\n        `lookback=7,`\n\
+      \        `horizon=1,`\n        `num_generic_neurons=num_generic_neurons,`\n        `num_generic_stacks=num_generic_stacks,`\n\
+      \        `num_generic_layers=num_generic_layers,`\n        `num_trend_neurons=num_trend_neurons,`\n\
+      \        `num_trend_stacks=num_trend_stacks,`\n        `num_trend_layers=num_trend_layers,`\n  \
+      \      `num_seasonal_neurons=num_seasonal_neurons,`\n        `num_seasonal_stacks=num_seasonal_stacks,`\n\
+      \        `num_seasonal_layers=num_seasonal_layers,`\n        `num_harmonics=num_harmonics,`\n  \
+      \      `polynomial_term=polynomial_term,`\n        `loss=loss,`\n        `learning_rate=learning_rate,`\n\
+      \        `batch_size=batch_size`\n    `)`\n\n    `# Build the model layers`\n    `nbeats.build_layer()`\n\
+      \    `nbeats.build_model()`\n\n    `# Access the underlying Keras model`\n    `keras_model = nbeats.model`\n\
+      \n    `# Compile the Keras model`\n    `optimizer = Adam(learning_rate=learning_rate)`\n    `keras_model.compile(optimizer=optimizer,\
+      \ loss=loss)`\n\n    `return keras_model`\n\n`# Initialize the Bayesian Optimization tuner`\n`tuner\
+      \ = BayesianOptimization(`\n    `build_nbeats_model,`\n    `objective='val_loss',`\n    `max_trials=10,\
+      \ # Number of hyperparameter combinations to try`\n    `executions_per_trial=1,`\n    `directory='nbeats_tuning',`\n\
+      \    `project_name='nbeats_bayesian_opt'`\n`)`\n\n`# Set up the log directory for TensorBoard`\n\
+      `log_dir = \"logs/fit/\" + datetime.datetime.now().strftime(\"%Y%m%d-%H%M%S\")`\n`tensorboard_callback\
+      \ = TensorBoard(log_dir=log_dir, histogram_freq=1)`\n\n`# Implement EarlyStopping callback`\n`early_stopping\
+      \ = EarlyStopping(`\n    `monitor='val_loss',` \n    `patience=3, # Number of epochs to wait for\
+      \ improvement`\n    `restore_best_weights=True, # Restore the best weights once training is stopped`\n\
+      \    `verbose=1`  \n`)`\n\n`# Start the search`\n`tuner.search(`\n    `X_train,`\n    `y_train,`\n\
+      \    `validation_data=(X_val, y_val),`\n    `epochs=10,`\n    `callbacks=[tensorboard_callback,\
+      \ early_stopping],`\n    `verbose=1`\n`)`\n\n`# Get the best hyperparameters`\n`best_hp = tuner.get_best_hyperparameters(num_trials=1)[0]`\n\
+      \n`print(\"Best Hyperparameters:\")`\n`print(f\"Num Generic Neurons: {best_hp.get('num_generic_neurons')}\"\
+      )`\n`print(f\"Num Generic Stacks: {best_hp.get('num_generic_stacks')}\")`\n`print(f\"Num Generic\
+      \ Layers: {best_hp.get('num_generic_layers')}\")`\n`print(f\"Num Trend Neurons: {best_hp.get('num_trend_neurons')}\"\
+      )`\n`print(f\"Num Trend Stacks: {best_hp.get('num_trend_stacks')}\")`\n`print(f\"Num Trend Layers:\
+      \ {best_hp.get('num_trend_layers')}\")`\n`print(f\"Num Seasonal Neurons: {best_hp.get('num_seasonal_neurons')}\"\
+      )`\n`print(f\"Num Seasonal Stacks: {best_hp.get('num_seasonal_stacks')}\")`\n`print(f\"Num Seasonal\
+      \ Layers: {best_hp.get('num_seasonal_layers')}\")`\n`print(f\"Num Harmonics: {best_hp.get('num_harmonics')}\"\
+      )`\n`print(f\"Polynomial Term: {best_hp.get('polynomial_term')}\")`\n`print(f\"Learning Rate: {best_hp.get('learning_rate')}\"\
+      )`\n`print(f\"Batch Size: {best_hp.get('batch_size')}\")`\n\n`# Build the best model`\n`best_model\
+      \ = tuner.hypermodel.build(best_hp)`\n\n`# Train the best model`\n`best_model.fit(`\n    `X_train,`\n\
+      \    `y_train,`\n    `validation_data=(X_val, y_val),`\n    `epochs=30,`\n    `callbacks=[tensorboard_callback,\
+      \ early_stopping],`\n    `verbose=1`\n`)`"
+- name: William
+  text: 'Hi Khuyen Tran,
+
+
+    Thanks for bringing your book to our community this week. I''m really excited to read your insights!
+
+
+    I''m curious about your perspective on software architecture patterns.
+
+    In other software engineering fields, such as web development, we often see patterns like Layered
+    or Hexagonal Architecture, which cover concepts like inversion of control, providing clarity and standardized
+    terminology across teams.
+
+
+    I was curious to hear your thoughts on whether a similar set of standardized architectural patterns
+    exists for production-grade data science or ML pipelines.
+
+    Could we reuse some of these patterns (if so, how?), or are data pipelines fundamentally different,
+    requiring their unique structures and terminologies?
+
+
+    Do you see the "data world" converging on certain patterns beyond a high-level separation like ETL
+    or FTI when separating the modules?'
+  replies:
+  - name: Khuyen Tran
+    text: 'I don''t think data science has settled on standardized patterns like web development has.
+      We''re still figuring it out.
+
+
+      What I see teams converging on:
+
+      • Data/features/model/predictions as separate stages
+
+      • Configuration separate from code
+
+      • Pipelines as testable steps instead of notebooks'
+- name: Vivek Kumar
+  text: 'Hi Khuyen Tran,
+
+    I am excited to be diving into Production‑Ready Data Science!
+
+
+    As I am mostly working on Projects related to llm models, I have some questions related to that -
+
+    1. What are your recommended best practices for building validation and CI/CD pipelines for GenAI-based
+    workflows,like for ex. NL2SQL usecase, where model outputs are difficult to validate automatically?
+
+    2. How do you suggest data scientists balance automated testing, output validation, and monitoring
+    in such projects—especially when reproducibility and correctness can be difficult to define?
+
+    3. Are there particular frameworks, tools, or strategies that you’ve found work especially well (or
+    pitfalls to avoid) when taking GenAI prototypes to production, compared to more traditional ML pipelines?'
+  replies: []
+- name: Alex
+  text: 'Hi Khuyen,
+
+
+    Thank you for writing such an insightful book! I have a few questions that came to mind.
+
+
+    1. Is the book ''Production-Ready Data Science'' primarily focused on the practical implementation
+    and deployment aspects of data science projects, and if so, how deeply does it delve into topics directly
+    related to MLOps?
+
+    2. When bringing models or data science pipelines into production, are container solutions widely
+    implemented as an industry standard?
+
+    3. Given the iterative and often parallel nature of data science experimentation, what strategies
+    and tools are recommended for fostering efficient collaboration among data scientists, particularly
+    in managing experiments, sharing insights, and avoiding bottlenecks that delay progression to production?
+
+    I''m really looking forward to diving into your book to explore these topics further.'
+  replies:
+  - name: Khuyen Tran
+    text: 'Great questions! My book focuses on the foundational practices that come before MLOps, which
+      are the code organization, testing, and project structure that make deployment possible.
+
+
+      It doesn''t dive deep into MLOps deployment tools, but it gives you the foundation to use them effectively.
+
+
+      Some collaboration practices I recommend in the book:
+
+      • Standardize project structures so everyone knows where to find files
+
+      • Design clear interfaces between pipeline components for easier handoffs
+
+      • Follow version control practices to track changes and collaborate effectively
+
+      • Implement automated testing to catch integration issues before they become problems'
+- name: Raluca Nicoara
+  text: "Hi Khuyen,\nCongrats on writing such an interesting and useful book :clap:. \n\nMy question is:\
+    \ How has the landscape of MLOps evolved since you wrote the book, and what new best practices have\
+    \ emerged? Which of these new techniques are looking to include in a potential v2 of the book?"
+  replies:
+  - name: Khuyen Tran
+    text: 'The MLOps landscape has definitely evolved, but interestingly, the fundamentals I cover in
+      the book have become more important, not less.
+
+
+      What''s changed:
+
+      • LLMs have made prompt engineering and evaluation critical new skills
+
+      • Model monitoring tools have gotten much better
+
+      • Feature stores are now standard for larger teams
+
+      What hasn''t changed:
+
+      • Teams still struggle with messy notebooks and poor code organization
+
+      • Most "MLOps" failures trace back to poor code organization
+
+      • The basics (testing, version control, reproducible environments) remain essential
+
+      • AI can generate code, but it can still write bad code - knowing good practices helps you spot
+      and prevent technical debt
+
+      I have some ideas for a potential v2, but haven''t decided what to include yet. Feedback from readers
+      like you will really help me figure out what problems to tackle in future versions.'
+- name: Oscar Pena
+  text: "Hi Khuyen,\n\nCongratulations on the book! Can’t wait to start reading it. \n\nWhat are your\
+    \ recommendations for running data validation prior to building models and for data quality once a\
+    \ model has been deployed? I currently have to do this manually at work, and I was wondering what\
+    \ the current trends with respect to this were."
+  replies:
+  - name: Khuyen Tran
+    text: 'Chapter 9 of my book covers data validation in detail, but here''s the practical approach I
+      recommend:
+
+
+      Pre-model validation:
+
+      • Check data types and formats match expectations
+
+      • Validate ranges and distributions haven''t shifted dramatically
+
+      • Test for missing values and nulls in critical fields
+
+      • Compare new data statistics to your training data baseline
+
+      Post-deployment monitoring:
+
+      • Set up automated alerts for data drift (distribution changes)
+
+      • Monitor feature importance shifts over time
+
+      The key is starting simple: replace the manual checks that cost you a lot of time but can be automated
+      easily. Not everything needs automation. Only automate what you find yourself doing repeatedly.
+
+
+      What specific manual checks are you doing now that you''d like to automate? I can give more targeted
+      advice based on your use case.'
+  - name: Oscar Pena
+    text: Thank you for the response. At this point, I run manual checks for drift and feature drift.
+      I work in a pretty siloed organization so I don’t have access to the data pipelines for pre-model
+      deployment, but I know that a lot of times this causes more issues than data drift.
+- name: Hrithik Kumar
+  text: 'Hi Khuyen Tran,
+
+    Congratulations for putting up the great work.
+
+
+    1. In practice, there''s a tension between the rapid, iterative experimentation that notebooks excel
+    at and the formal structure required for production. What is your recommended "golden path" or workflow?
+    Do you advocate for a structured approach _within_ the notebook from day one (e.g., using specific
+    templates or extensions), or do you embrace a messy exploration phase followed by a distinct, formal
+    refactoring process to convert the notebook into a series of Python scripts and modules?
+
+    2. For a team just starting to professionalize its data science process, which area typically provides
+    the most immediate value and impact? Is it better to first implement strict data validation schemas
+    (e.g., using `Pydantic` or `Pandera`) at the pipeline''s entry points, or to focus on building a suite
+    of unit and integration tests for the modeling and transformation logic itself?
+
+    Also, I am working in AI space, so was thinking in that direction as well.
+
+
+    3. Many modern AI systems use Retrieval-Augmented Generation (RAG), which introduces a new kind of
+    data pipeline for chunking and embedding unstructured data. How do the book''s principles on *data
+    validation, reproducibility, and error handling* apply to the unique challenges of a RAG pipeline?
+    For example, how would you version a chunking strategy or validate the quality of embeddings before
+    they are served to a model?'
+  replies:
+  - name: Khuyen Tran
+    text: 'Hrithik Kumar, these are great questions! There are lot to unpack here so I will answer one
+      question at a time.
+
+
+      For the first one: use notebooks as proof of concept initially. They can be messy since you don''t
+      want to spend time optimizing code that doesn''t work.
+
+
+      Once you understand your direction and notebook code gets long with duplicate components, start
+      abstracting components for reusability.
+
+
+      Keep exploration code in notebooks, but move feature engineering to Python scripts early on so that
+      you can start testing their behaviors before technical debt accumulates.'
+  - name: Khuyen Tran
+    text: 'For 2:
+
+
+      I recommend starting with the absolute basics in data validation. Don''t try to validate everything
+      at once. Focus on the essentials that break your pipeline most often, including:
+
+
+      • Required columns exist and aren''t empty
+
+      • Data types match expectations (strings, numbers, dates)
+
+      • Critical business rules (prices &gt; 0, dates in valid ranges)
+
+      Skip the advanced stuff initially. No statistical distribution checks, no complex schema validation,
+      no cross-table consistency rules. These are important but not urgent. You want quick wins that prevent
+      the most common failures, not comprehensive coverage.
+
+
+      Add Pydantic/Pandera for just your input data at pipeline entry points. Once these basic checks
+      are solid and saving you debugging time, then expand to more sophisticated validation rules.'
+  - name: Khuyen Tran
+    text: 'For 3:
+
+
+      While you still need to validate data and apply many best practices from the book for RAG pipelines,
+      I don''t know the specific methods to validate chunks yet. I''ll be exploring these in the near
+      future.'
+- name: Oscar Pena
+  text: 'Hi Khuyen,
+
+
+    I had another question. For data science projects, what sort of automated testing would you say is
+    appropriate? Also, how extensive should testing be?'
+  replies:
+  - name: Khuyen Tran
+    text: 'Oscar Pena Great question! For data science projects, I focus on two key testing levels.
+
+
+      First, test your core functions - data processing, feature engineering, and model training functions.
+      These are the building blocks that everything else depends on.
+
+
+      Second, test data validation at entry points. Catch bad data before it flows through your entire
+      pipeline and corrupts downstream results.
+
+
+      Test anything that could break your pipeline or give wrong results. That typically means 70-80%
+      of your custom utility functions and all data processing logic. Skip testing simple getters or obvious
+      pandas operations.'
+  - name: Oscar Pena
+    text: Thanks, this is exactly what I was looking for!
+  - name: Khuyen Tran
+    text: I'm glad it helps. Please ask me any time this week or in the future if you have questions related
+      to data science projects
+- name: Oscar Pena
+  text: It might be too early to be asking this, but do you have any plans or ideas for future books?
+  replies: []
 summary: 'Are you a data scientist or analyst struggling to take your Jupyter Notebook prototypes to the
   next level? Have you encountered challenges with code organization, reproducibility, or collaboration
   as your data science projects grow in complexity? This book is the solution you''ve been seeking.

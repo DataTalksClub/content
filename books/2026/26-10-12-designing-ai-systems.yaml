@@ -17,6 +17,414 @@ links:
 start: 2026-10-12 00:00:00
 title: Designing AI Systems
 seo_title: "Designing AI Systems by Suhas Suresha and Dewang Sultania — DataTalks.Club"
+archive:
+- name: Prashanna Rai
+  text: 'Hi Suhas Suresha Dewang Sultania,
+
+
+    I’m using advanced techniques such as query rewriting and reranking during the retrieval phase, along
+    with HyDE and HyQE to generate embeddings for storage in the vector database.
+
+    Is it possible to eliminate query rewriting and reranking of retrieved chunks while maintaining answer
+    accuracy or precision or recall?
+
+    These techniques help me achieve relatively accurate or recall, but they also introduce additional
+    latency and increase costs.
+
+    Are there any alternative approaches or optimization techniques that would allow me to achieve similar
+    retrieval accuracy without relying on query rewriting and reranking?
+
+    Thanks!'
+  replies:
+  - name: Sshobhit
+    text: Prashanna Rai how do you make sure that your answer relevancy is high when your recall and precision
+      is high ? I mean there could be possibility that your retrieval is working correctly but your generation
+      matrix is not showing correct results.
+  - name: Prashanna Rai
+    text: 'During the retrieval phase, I analyze vector similarity scores for the chunks retrieved for
+      a user query. In most cases, using query rewriting and reranking helps me retrieve chunks that are
+      highly relevant to the query and significantly improves answer quality.
+
+      I also have an evaluation framework in place to measure retrieval and answer quality.'
+  - name: Suhas Suresha
+    text: 'Hi Prashanna Rai great questions! First thing I''d look at: HyDE and HyQE are solving the same
+      problem from opposite ends. HyDE makes your query look like a document. HyQE makes your documents
+      look like queries. Running both means a document-shaped query is searching a question-shaped index,
+      so you''ve moved the mismatch rather than closed it. I would pick one of these techniques, not do
+      both.
+
+
+      I''d keep HyQE and drop HyDE. HyQE is all offline cost: generate the questions once at ingestion,
+      and at query time you embed the raw question and do a plain lookup. HyDE puts an LLM call in front
+      of every retrieval, which is a big part of the latency you''re seeing. The only reason to prefer
+      HyDE is a corpus too large or too volatile to pre-generate questions for.'
+  - name: Suhas Suresha
+    text: Regarding Query rewriting, with HyQE in place, it is probably not needed. It mostly handles
+      vocabulary mismatch, which HyQE already covers. If you want a safety net, only rewrite when the
+      first retrieval comes back with low similarity scores, so most queries skip it.
+  - name: Suhas Suresha
+    text: Wrt Reranking, I'd keep it, but check what kind. If it's a cross-encoder like BGE reranker,
+      mxbai, or Cohere Rerank over your top 20 to 30 candidates, that's tens of milliseconds and the cheapest
+      accuracy in your pipeline. If you're using an LLM to rerank, that's your other latency source, and
+      swapping to a cross-encoder is the fix.
+  - name: Suhas Suresha
+    text: 'Last and probably most important thing: Build a small eval set, a hundred or so real queries
+      with known correct chunks, and for each change track recall@k and precision alongside p50 and p95
+      latency and cost per query. Then you can see what each step was actually buying you. Reranking might
+      be costing you 40ms for a real recall gain, while HyDE costs 800ms for almost nothing. Without the
+      numbers you''re guessing on both sides of the trade.'
+  - name: Prashanna Rai
+    text: 'Thank you for sharing your valuable insights!
+
+
+      Is it still possible to retrieve relevant chunks when the user''s query contains a short description
+      of the desired content rather than a question, if I use only HyQE?'
+- name: Prashanna Rai
+  text: 'Hi Suhas Suresha Dewang Sultania,
+
+
+    I’m currently using the "text-embedding-3-large" model to generate vector embeddings. During the retrieval
+    phase, I rely on query rewriting and reranking to improve retrieval accuracy.
+
+    If a newer text embedding model becomes available with higher embedding dimensions and a more recent
+    knowledge cutoff date, would it make sense to switch to that model if I still need to rely on query
+    rewriting and reranking to achieve accurate results?
+
+    Would upgrading the embedding model help reduce the need for query rewriting and reranking, or would
+    it be better to optimize my existing retrieval pipeline to reduce latency and costs while maintaining
+    accuracy?'
+  replies:
+  - name: Suhas Suresha
+    text: 'Here I would once again start with an eval set, so build that first. A hundred or so real user
+      queries, each labeled with the chunks that should come back. Then for any pipeline variant you can
+      measure recall@k, precision, and p95 latency. That’s the tool that answers this question and every
+      future version of it. Without it, switching models is a guess.
+
+
+      On the model switch itself, if the newer model is from the same family with more dimensions, it
+      will usually retrieve a bit better, but the gains flatten quickly, and you have higher latency.
+      Across different model families, dimension count doesn’t predict quality. Knowledge cutoff matters
+      very little for embeddings, since your documents are the knowledge, not the model. So judge a candidate
+      on retrieval benchmarks for your language and domain, and then on your own eval set.
+
+
+      Will a better embedding model reduce the need for the other two steps? Query rewriting, possibly.
+      Newer models are better at matching short questions to long chunks, which is a lot of what rewriting
+      compensates for. Reranking, no. A cross-encoder reads the query and the chunk together, which an
+      embedding model never does, so it catches mismatches that a better embedding model still misses.
+      Upgrading your embeddings doesn’t make reranking redundant. Keep it.
+
+
+      So the sequence: build the eval set, run your current pipeline to get a baseline, then test the
+      new model on a second index against the same set. Switch if it wins by enough to justify re-embedding
+      your whole corpus, which is what a model change costs.'
+- name: luca pugliese
+  text: 'One concept I find particularly interesting in agent harnesses such as Hermes is the *Curator*:
+    a mechanism that periodically reviews the agent’s skills, identifies overlapping or redundant ones,
+    detects skills that are rarely or never used, and helps keep its operational knowledge base lean and
+    maintainable.
+
+    In your book, you describe platform-level services for session state and long-term memory. Do you
+    think it would make sense to extend this curation concept to the *AI platform level*—for example,
+    by having a platform-level Curator that periodically audits memories, knowledge stores, reusable skills,
+    and other shared resources across multiple agents and applications?
+
+
+    What do you see as the main pros and cons of this approach? Would you make curation a first-class
+    platform service or leave it to individual agents and applications?'
+  replies:
+  - name: Suhas Suresha
+    text: 'Hi luca! Thanks for this awesome question. I can see both sides of this.
+
+
+      The argument against is that this feels like an application concern, not a platform one. As an application
+      owner, you built your harness, you evaluated it, you know why it behaves the way it does. I’m not
+      comfortable with a platform process going in and changing that behavior on its own, merging tools
+      or dropping memories, without the developer signing off.
+
+
+      The argument for is that if the platform doesn’t provide this, every team ends up writing their
+      own version of it. That’s the same sprawl problem the book mentions.
+
+
+      So where I land is: the platform should provide a default curator, so nobody has to rewrite it,
+      but the application decides whether to use it, what it’s allowed to touch, and whether changes get
+      applied automatically or just proposed. The platform has the data a curator needs anyway, tool call
+      counts, memory reads, etc. It just shouldn’t act on that data without the developer saying so.'
+  - name: luca pugliese
+    text: Thanks Suhas Suresha. Seems a wise move and I appreciate the developer pov being taken in max
+      consideration in this case.
+- name: nimeesha
+  text: 'Hi Suhas and Dewang,
+
+    I’m building Lax Tracker, a FastAPI-based lacrosse scoreboard with structured match data, role-based
+    permissions, and an audit trail. I’m considering an AI feature that extracts scores and other match
+    details from uploaded score-sheet images. The extracted data would remain a draft until an authorized
+    manager reviews and publishes it.
+
+
+    For a use case like this, what would the smallest production-ready AI architecture look like, and
+    which parts of a larger AI platform would you avoid building until they are actually needed?'
+  replies:
+  - name: Suhas Suresha
+    text: 'Hi Nimeesha, I don’t think you need a platform for this. You have one app and one feature.
+      The platform in the book is for when many teams are building many AI apps on shared infrastructure,
+      and most of it would be overhead for you right now.
+
+
+      What you actually need is small. One call to a vision model that returns structured JSON, with a
+      retry and a timeout. Validation on the output against your match schema, so bad extractions never
+      reach a human. And logging of every call: the image, what the model returned, what it cost, and
+      what the manager changed before publishing. Your existing review and publish flow already does the
+      job of a guardrail, since nothing goes live without a person approving it.'
+  - name: nimeesha
+    text: 'Thanks Suhas! this makes the scope much clearer. I was probably thinking too far ahead about
+      the platform side when this is really just one AI-assisted workflow.
+
+
+      I’ll keep it simple: a vision-model call, schema validation and the existing manager review flow.
+      Logging the manager’s corrections for future evaluation is especially helpful. Thanks!'
+- name: nimeesha
+  text: Also, I only have a limited number of historical score sheets available. How would you build an
+    evaluation set for an AI system that extracts structured match data from them, and which metrics or
+    confidence thresholds would you use to recommend whether the feature is ready for production?
+  replies:
+  - name: Suhas Suresha
+    text: 'On evals, you don’t have to hand-build the whole set. Label the sheets you have, then use them
+      as seeds to generate more. An LLM can produce new match data in your schema, and you render it onto
+      a blank score sheet template and photograph or distort it, bad lighting, odd angles, partial crops.
+      Vary the data, not just the image, so you cover edge cases.
+
+
+      For metrics, I’d track two. Field-level accuracy, so you know which fields the model struggles with.
+      And the one that matters, the fraction of sheets where every field is correct, because that’s a
+      draft the manager can publish without touching.
+
+
+      On thresholds, there’s no universal number. It depends on how accurate you need this to be, and
+      that’s a judgment you make on your own eval set. What I’d say is that since a manager reviews every
+      draft before it’s published, you don’t need the model to be perfect. You need it to be good enough
+      that fixing a draft takes less time than entering the match by hand. That’s the bar.
+
+
+      And once it’s live, every manager correction is a new labeled example, so the eval set keeps growing
+      on its own.'
+  - name: nimeesha
+    text: Thanks again, I like the idea of testing both data edge cases and real-world image conditions.
+      Measuring whether the feature actually saves the manager time also gives me a much clearer definition
+      of production ready.
+- name: Nestor
+  text: '1. Hi Hello Suhas and Dewang, thank you for this book!  I am working with a team on this project
+    [github.com/No-Country-simulation/G10-LATAM-equipo-37-Mediflow](https://github.com/No-Country-simulation/G10-LATAM-equipo-37-Mediflow)
+
+    2. Managing Schema Drift and Referential Integrity in Self-Evolving Knowledge Graphs: To keep *MediFlow*’s
+    knowledge graph updated with new medical findings and terminologies autonomously, we want the system
+    to be _Self-Evolving_, allowing LLMs to propose new relationship types and node properties over time.
+    However, this poses a major risk of breaking schema constraints and referential integrity in production
+    graph databases (like Neo4j).
+
+    3. *My question:* What architectural pattern do you recommend for implementing a deterministic "schema
+    guardrail" layer? How can we intercept LLM proposals, validate them against standard medical ontologies
+    (like SNOMED-CT or ICD-11), and safely isolate graph state changes before merging them into production?'
+  replies:
+  - name: Suhas Suresha
+    text: 'Hi Nestor, thanks for reading.
+
+
+      I’d treat every change the LLM wants to make like a pull request. The LLM never writes to the graph
+      directly. It describes the change it wants, that change gets validated, and only then does it get
+      merged. Yes, this adds a review step and some delay. But mistakes in a knowledge graph compound,
+      because every future fact gets attached to whatever is already there, so the review is worth it.
+
+
+      For the guardrail itself, you don’t need an LLM. It’s deterministic matching. Every concept in the
+      proposed change has to map to a code in SNOMED CT or ICD-11. If it doesn’t map, reject it. Same
+      for relationship types: check them against the relationship types the ontology already defines,
+      because most “new” medical relationships are existing ones under a different name. Then the structural
+      checks, the referenced nodes exist and the change doesn’t violate your Neo4j constraints. If all
+      of that passes, the change becomes a PR. If not, it never gets that far.
+
+
+      For keeping unverified changes out of production, the simplest approach in Neo4j is a status property.
+      Proposed changes go in with status set to proposed, production queries only read status approved,
+      and approval is a single transaction that flips the flag. That isolates the changes without a second
+      database.
+
+
+      And I’d split approval by what the change touches. New facts of an existing type that map cleanly
+      to the ontology can be auto-approved after the checks pass. Anything that changes the schema itself,
+      a new label, relationship type, or property, goes to a human. Those are rare and expensive to undo,
+      so that’s where the review time should go.'
+- name: Kate Chen
+  text: 'Hi! Suhas Suresha Dewang Sultania,
+
+    I’ve been working through _Designing AI Systems_ and mapping it against how AI apps get built in practice.
+    The architecture chapters are great, and I’m curious about the people-and-timing side of building
+    a platform like this. A few questions:
+
+    _1. When to start._ Say a team has two AI apps in production, each with its own model registry, prompt
+    loader and evals, and more apps are coming. Is two apps the right time to start a platform? What signs
+    tell you a team waited too long, or started too early?
+
+    _2. Team and timeline._ What’s the smallest team that can build and run a platform like the book’s,
+    and which roles does it need? How long until the first shared piece is actually used by an app, and
+    how long until it feels like a real platform?
+
+    _3. What to build first._ If you could only build three platform parts first, which would you pick?
+    Is guardrails a good first piece, since it’s usually missing everywhere?
+
+    _4. Ownership._ Who should own model choice, prompts and eval datasets, the platform team or the app
+    teams? And how do you keep the platform from becoming a bottleneck for app developers?
+
+    _5. Infra and on-call._ Where does the AI platform team stop and infra/ops take over? Who gets paged
+    when a model provider goes down, or a spend cap is hit at 2am?
+
+    _6. Migrating existing apps._ One path I’ve been considering for each part: hardcoded → a registry
+    per app → shared helpers → one registry keyed by app → a UI. Is a staged path like this good practice,
+    or does it leave you with two half-platforms? How do you move apps that already work without a rewrite?
+
+    _7. Measuring it._ Which numbers show the platform is worth it: time to ship a new AI feature, cost
+    per request, incidents, something else?
+
+    Would love to hear how you’ve seen this play out. Thanks!'
+  replies:
+  - name: Suhas Suresha
+    text: 'Hi Kate, these are great questions, and thanks for reading the book! Here''s my opinions for
+      the questions that you asked:
+
+
+      &gt; _1. When to start._ Say a team has two AI apps in production, each with its own model registry,
+      prompt loader and evals, and more apps are coming. Is two apps the right time to start a platform?
+      What signs tell you a team waited too long, or started too early?
+
+      I wouldn’t wait for two apps to need something before building a platform. A lot of what’s in the
+      platform is stuff even a single app needs, like switching model providers, calling tools safely,
+      guardrails, etc.. Those aren’t platform features, they’re production features, and you end up building
+      them either way. The question is where. With one or two apps, building them inside the app is fine.
+      If you expect to have more than two or three apps, and you usually know that before it happens,
+      then building them once as a platform is the better investment. The sign that you waited too long
+      is when a change to how you call models has to be made in three separate codebases.
+
+
+      &gt; _2. Team and timeline._ What’s the smallest team that can build and run a platform like the
+      book’s, and which roles does it need? How long until the first shared piece is actually used by
+      an app, and how long until it feels like a real platform?
+
+      One or two engineers can build and maintain a platform like this now with the AI coding tools that
+      are available now. It wasn’t true a few years ago, it is today. On when it feels like a real platform,
+      from the beginning. Build a platform against a real use case and aim to ship that use case as early
+      as possible. A platform built without an application to run on it will miss everything, because
+      most of what you’d want to fix only shows up once apps are using it. It matures with the apps, not
+      before them.
+
+
+      &gt; _3. What to build first._ If you could only build three platform parts first, which would you
+      pick? Is guardrails a good first piece, since it’s usually missing everywhere?
+
+      Model service first. In practice you’ll want to try your application against different providers
+      almost immediately, and that’s where provider abstraction, fallbacks, and cost capture live. Session
+      service second, because most applications are conversational and need to remember previous turns.
+      Tool service third. Those three are the fundamentals of an agent: a model, memory, and the ability
+      to act. Guardrails are necessary before shipping to production, but they’re not in the top three
+      to build.
+
+
+      &gt; _4. Ownership._ Who should own model choice, prompts and eval datasets, the platform team or
+      the app teams? And how do you keep the platform from becoming a bottleneck for app developers?
+
+      Model choice, prompts, and eval datasets belong to the app developer. Those are application decisions.
+      The platform’s job is to make it easy for developers to focus on their business logic without dealing
+      with distributed systems, authentication, retries, and the rest. If the platform is a bottleneck,
+      it’s because it’s making developers wait on it for things that should be self-serve.
+
+
+      &gt; _5. Infra and on-call._ Where does the AI platform team stop and infra/ops take over? Who gets
+      paged when a model provider goes down, or a spend cap is hit at 2am?
+
+      Unless you’re at a very large company, I don’t think the AI platform team should hand off infra
+      and ops to someone else. Infra is part of how the platform works, and the platform team should understand
+      it well. Circuit breakers, database failures, cascading failures, those are the platform team’s
+      problem. On paging: a model provider going down shouldn’t page anyone if fallbacks are set up correctly,
+      that’s what they’re for. Spend caps should be alerts well before the cap, at 80% say, with the option
+      to route to a cheaper model, not a page at 2am.
+
+
+      &gt; _6. Migrating existing apps._ One path I’ve been considering for each part: hardcoded → a registry
+      per app → shared helpers → one registry keyed by app → a UI. Is a staged path like this good practice,
+      or does it leave you with two half-platforms? How do you move apps that already work without a rewrite?
+
+      I wouldn’t go step by step through those stages. Each intermediate stage is code you’ll throw away,
+      and while you’re in the middle of it you have the old per-app version and the new shared version
+      both running, which is the mess you’re worried about. Build the platform piece first, the shared
+      prompt registry for example, with the apps you already have as the test case. Then go into each
+      app and replace the one call that loads a prompt with a call to the platform. The rest of the app
+      doesn’t change. That’s not a rewrite, it’s one line per app per piece. Do it for one app fully,
+      make sure nothing broke, then the next.
+
+
+      &gt; _7. Measuring it._ Which numbers show the platform is worth it: time to ship a new AI feature,
+      cost per request, incidents, something else?
+
+      Time from idea to a shipped AI feature is the one that matters. That’s what the platform is for,
+      and if it isn’t going down the platform isn’t working. Incidents are a reasonable second, especially
+      how many are caused by something an app team built on their own that the platform would have handled.
+      Cost per request I’d be careful with. It’s important, but it’s an application metric, and the platform’s
+      contribution there is that every app gets cost tracking without building it, not that cost per request
+      goes down. So I’d measure it, but I wouldn’t use it to decide whether the platform is worth it.'
+- name: Kate Chen
+  text: 'Hi! Suhas Suresha Dewang Sultania
+
+
+    Quick question on LLM-as-judge evals (Ch 7). There''s been a lot of hype around G-Eval lately, and
+    I''m trying to figure out if it''s actually worth it over a plain rubric judge.
+
+
+    My understanding: G-Eval generates evaluation steps from the criteria up front, then has the judge
+    score on a small scale and weights that score by token probabilities, so scores come out smoother
+    and line up better with human ratings. The catch is it costs more per score, needs logprobs from the
+    model, and still has the usual judge biases.
+
+
+    A few things I''d love your take on:
+
+    • In practice, is a G-Eval-style judge worth the extra cost and complexity vs. a well-written rubric
+    judge?
+
+    • Is a score on its own enough, or do you also want a reasoning note per sample? A typical rubric
+    judge explains its score, which helps with debugging and reviewing failures, but G-Eval doesn''t by
+    default. And if you have the judge reason before scoring, doesn''t that make the score probabilities
+    so confident that the weighting stops doing much?
+
+    • How do you validate a judge against human labels, and how often do you re-check it after swapping
+    the judge model?
+
+
+    Thanks!'
+  replies:
+  - name: Suhas Suresha
+    text: 'Hi Kate, good questions, and your read of G-Eval is right.
+
+
+      _On whether it’s worth it?_ In practice, I don’t think so. If you know what you’re judging, say
+      whether an answer is helpful under the conditions your product cares about, then you as the product
+      developer already have the best idea of what the criteria are. Writing that down as a rubric gets
+      you most of the way, and the extra machinery doesn’t buy much on top of it.
+
+
+      _On score vs reasoning:_ I’d keep the reasoning. The way I build a judge is to start with a labeled
+      set, 50 to 100 examples I’ve scored by hand, then run the judge and compare. When the judge disagrees
+      with me, the explanation is what tells me whether the judge is wrong or my rubric is unclear, and
+      I fix the rubric from there. You can’t do that from a bare score. You’re right that reasoning first
+      makes the score more confident and the weighting stops doing much, but since evals run offline and
+      not in the request path, the latency doesn’t matter, and I’ve had good results with reasoning-style
+      judges.
+
+
+      On validation: same labeled set, 100 to 200 examples, and check agreement against it. Re-check when
+      something changes about what “good” means for your app. If you add a tool and the agent now takes
+      actions instead of just answering, the same query has a different right answer, and the judge has
+      to catch up. And yes, re-check any time you swap the judge model, though in practice you don’t swap
+      it unless you’ve already lost confidence in it.'
 summary: 'AI applications need much more than a connection to a model. To work well in the real world,
   they need memory, access to company knowledge, safe ways to take action, clear rules, and reliable operations
   behind the scenes. Rather than rebuilding those pieces for every project, organizations can create a

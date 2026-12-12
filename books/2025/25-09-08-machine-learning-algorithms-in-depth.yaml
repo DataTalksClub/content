@@ -15,6 +15,321 @@ links:
   text: GitHub repository
 start: 2025-09-08 00:00:00
 title: Machine Learning Algorithms in Depth
+archive:
+- name: Oscar Pena
+  text: Hi Vadim Smolyakov , I had a simple question regarding the proper implementation of Bayesian hyperparameter
+    tuning. If I am using cross-validation to estimate my metric for optimization, what would be the correct
+    procedure for using early stopping and still estimating the metric properly?
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi Oscar Pena, good question, it's actually a matter of trade-off (speed vs accuracy kind),
+      early stopping buys you speed at potential expense of accuracy, in Bayesian Optimization hyper-parameter
+      tuning, you can set a parameter that controls exploration-exploitation trade-off. With good enough
+      exploration, you can find local optima that can lead to higher metrics, however, it will also take
+      longer to discover them. Hence, the trade-off!
+- name: Kate Chen
+  text: 'hi, Vadim Smolyakov, I really enjoyed coming across your book — it’s one of the few I’ve seen
+    that covers MCMC in depth, which I find to be a very powerful tool for modeling.
+
+    Does the book assume a strong background in statistics, particularly in stochastic calculus, to fully
+    understand the material?'
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Kate Chen, thank you, with the abundance of generative AI, algorithmic ML is becoming a
+      niche subject :-)
+
+      MCMC is a pretty powerful tool for estimating complex posteriors through sampling, especially in
+      limited-data regimes, i think that''s where the Bayesian methods shine. No stochastic calculus background
+      is required, the focus is more on the algorithmic aspects of ML and the derivation from first principles.
+      For examples, Metropolis-Hastings algorithms is derived in the book from first principles and the
+      research sections highlights other (more powerful) algorithms / samplers (e.g. No-U-Turn sampler
+      a self-tuning variant of Hamiltonian Monte Carlo) - most of which by the way are implemented in
+      the PyMC library: [https://www.pymc.io/welcome.html](https://www.pymc.io/welcome.html)'
+- name: Kate Chen
+  text: 'hi, Vadim Smolyakov. I find Bayesian regression very powerful, but I don’t often see it applied
+    in real-world problems beyond examples like Bayesian A/B testing.
+
+    Could you share your perspective on where Bayesian regression is most useful in practice? For instance,
+    if we take the NYC taxi dataset, how might you approach modeling trip duration (given features like
+    pickup time, location, and drop-off location) with a Bayesian framework?'
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Kate Chen, i see Bayesian regression useful in several ways: 1) as a baseline benchmark
+      against more complex models and 2) as a interpretable model where you can asses the importance of
+      features by looking at the regression weights. In real world problems, Occam''s razor still holds
+      and you want to find a suitable model for the task (e.g. in generative AI for instance you would
+      choose a Small Language Model (SLM) for a summarization task compared to a more expensive reasoning
+      model for an agent), similarly with Bayesian regression, you often want to start with the simplest
+      model first.'
+- name: katyrox
+  text: Hi Vadim Smolyakov, One thing I’m aiming for is to really understand ML algorithms at a level
+    where, when faced with a real-world problem, I can reason about which algorithm to apply and why.
+    Given the structure and depth of your book, what’s the best way to approach it to build that kind
+    of problem-solving intuition — not just memorizing techniques, but really internalizing when and how
+    they work?
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi katyrox, yes, that''s a really good goal: to reason which algorithms to use and why when
+      solving a real-world problem. I was actually thinking of making a YouTube video on this topic (channel
+      link: [https://www.youtube.com/@VadimSmolyakov](https://www.youtube.com/@VadimSmolyakov)). I typically
+      start by understanding what type of problem it is: 1) is it a supervised learning problem (where
+      you have labeled training data) e.g. classification - where you are predicting a discrete quantity,
+      regression - where you are predicting a continuous quantity, 2) is it unsupervised learning problem
+      (where you are interested in discovering patterns in data w/o labels), e.g. clustering, dimensionality
+      reduction, structure learning), 3) is it reinforcement learning problem (where you are interested
+      in designing rewards for actions taking by an agent, e.g. an LLM that operates in an environment).
+      You also want to consider the data you have: 1) data type: tabular, time-series, text, image, video,
+      audio, graph, geo-spatial and 2) data volume: do you have a small dataset (&lt;10K samples) or a
+      large one (&gt;10K samples). Smaller datasets are better suited for Bayesian models and larger datasets
+      are better suited for deep learning models. Once you have a good understanding of the nature of
+      the problem and the data you have (or need to collect), then it''s choosing the right algorithm.
+      Scikit-learn has a handy map for Bayesian models: [https://scikit-learn.org/stable/machine_learning_map.html](https://scikit-learn.org/stable/machine_learning_map.html)
+
+      For deep learning models and generative AI, I recommend just getting experience with models that
+      interest you the most, e.g. you can learn to prompt at [https://www.promptingguide.ai/](https://www.promptingguide.ai/)
+      or read about open-source training algorithms at: [https://huggingface.co/docs/trl/index](https://huggingface.co/docs/trl/index)'
+  - name: katyrox
+    text: Thanks Vadim Smolyakov  that’s super helpful. In your view, what’s the best way for a reader
+      to apply what they’re learning from your book — and to test whether they’ve truly understood it
+      in a practical, real-world sense?
+  - name: Vadim Smolyakov
+    text: 'Hi katyrox, i''m a believer in learning by doing, so i recommend an iterative approach: i would
+      first get experience with applying different classic ML algorithms (e.g. you can look at [https://scikit-learn.org/stable/](https://scikit-learn.org/stable/)
+      and some of the examples, e.g. Gradient Boosted Trees and implement them in python using scikit-learn
+      library, [Kaggle.com](http://Kaggle.com) has also a number of ML problems and datasets to experiment
+      with), i would then get experience with deep learning algorithms (e.g. you can look at [https://pytorch.org/get-started/](https://pytorch.org/get-started/)
+      and search for examples and implement the ones that you find interesting), i would then experiment
+      with GenerativeAI (e.g. you can check out free, high-quality short courses at: [https://www.deeplearning.ai/courses/](https://www.deeplearning.ai/courses/)).
+      I''m sure questions will come up as you are reading and experimenting. I find it useful to ask copilot
+      questions (I use [bing.com/chat](http://bing.com/chat)) during my study sessions, e.g. treating
+      co-pilot as a study companion. I think the steps above will be a good first pass at the field of
+      ML from a practical stand-point (i.e. solving real world problems) - I would put more emphasis on
+      Generative AI because it''s really powerful and heavily used right now. Once you have a good understanding
+      of the above, I recommend diving into my book for more depth and mathematical details.'
+  - name: Kate Chen
+    text: 'to follow up on this question.
+
+      I’m taking the _ML Zoomcamp_ course, which covers classic ML, deep learning, and deployment, but
+      I often struggle to find practical resources for applying more advanced methods. For example, when
+      predicting churn, I first used logistic regression with all available data, then realized churn
+      could also be treated as a hidden state behind user activities and modeled with a Hidden Markov
+      Model. I did find a few older blogs on using HMMs for churn, but not much recent discussion—especially
+      now that so much focus is on generative AI, while in reality we still deal with classic problems
+      like churn every day. How should I approach applying these more advanced algorithms to real-world
+      problems and continue building depth in practice?
+
+      thanks!'
+  - name: Vadim Smolyakov
+    text: 'Hi Kate Chen, there''s a quote: "all models are wrong, some models are useful". Logistic regression
+      is a great, interpretable baseline. HMM provides another alternative to churn modeling. For every
+      problem there is an appropriate model, and generative AI is not always the answer. The more you
+      dig in to specific problem (like churn prediction) and learn about different methods, the more expertise
+      you gain in that particular domain.'
+- name: Stefan
+  text: 'Hi Vadim Smolyakov the title of your book made me think of the old “trade-off” between hyper-specialization
+    in one area, and not being that knowledge in others, or having sufficient general knowledge in multiple
+    areas without going deep into any area.
+
+
+    Given how fast things are moving in today’s world, what would be your advice for people who are starting
+    to get their feet wet with ML? Should they  try and master one particular domain or is being a generalist
+    still a good approach?'
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi Stefan, great question, touches on an important point about the fast-moving field of AI.
+      I find that learning by going deep has more benefits than learning by going wide in my experience
+      with research and industry. Having said that, the field moves on, so my strategy is to keep going
+      deep when a new direction in AI emerges.
+  - name: Stefan
+    text: On your last point, do you mean to double down on the field you are already deep in?
+  - name: Vadim Smolyakov
+    text: Hi Stefan yes, I was speaking about the AI field. I still consider it's important to be an expert
+      in your field (whatever it may be). However, if one finds that they are not passionate about their
+      field any more, it pays to pivot and learn about alternative career paths. In a sense becoming a
+      generalist. However, if it were me, I would figure out what that field is first and then go deep
+      / become an expert in it again.
+- name: Alexey Grigorev
+  text: What motivated you to write this book, and how is it different from other ML books?
+  replies:
+  - name: Alexey Grigorev
+    text: Also curious how did you go about selecting things to cover in the book
+  - name: Vadim Smolyakov
+    text: 'Hi Alexey Grigorev, I''ve always liked writing. 8 pages in a research paper were just not enough
+      space for me. So I got into blogging in grad school, I would share what I learned or figured out
+      with others via a blog (and I''d like to get back to it - [https://medium.com/@vsmolyakov](https://medium.com/@vsmolyakov)).
+      At the same time, I was building up a library of ML algorithms from scratch (as part of grad work)
+      and I decided that there''s a gap in the literature. On one end of the spectrum, there are academic
+      / theoretical texts without code implementations and on the other end there are books that simply
+      import from libraries without really explaining what happens underneath or provide any insight.
+      So I decided to put what I have together in a draft and a book proposal.
+
+
+      My book is different from other ML books in a sense that it blends applied math and software implementation.
+      What makes it different too is the focus on core algorithmic ML. I chose algorithms that provide
+      interesting mathematical and computer science insights based on my grad research experience. I tried
+      to pick topics that lend well at the intersection of ML, computer science and applied math (and
+      can also be implemented in a span of 1-2 pages).'
+  - name: Alexey Grigorev
+    text: That's cool, thanks for sharing! I think it's also different because of the algorithms you cover
+      in the book
+  - name: Kate Chen
+    text: This is exactly the book i want to read. code implementation in python is one thing, usually
+      academic researches are in R or other stats software. explain the math underneath is another thing.
+      i am also interested in real life use case. but insight may be better, because i can apply what
+      i learned in real life.
+- name: Alexey Grigorev
+  text: I know how challenging it is to clearly explain how ML algorithms work. What was the most challenging
+    thing to explain?
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi Alexey Grigorev, the most challenging thing to derive and explain in the book was Variational
+      Inference (VI). It approximates a posterior distribution with a fully factored one. And deriving
+      the ELBO objective and the parameter updates is very tricky. A lot of complicated math and easy
+      to make a mistake.
+- name: N'uno
+  text: 'Hi Vadim Smolyakov, what does the ''In Depth'' in your title stand for, and how deep is it going?
+    Just got curious :wink: Or, to detail the question a bit, do you have any requirements for math or
+    development education/experience levels?'
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi N'uno, in depth means I go beyond library use and derive algorithms from first principles.
+      Some requirements for math are calculus, probability and linear algebra, the usual requirements
+      for ML.
+  - name: N'uno
+    text: Really interesting! Thanks!
+- name: Aninda Goswamy
+  text: Hi Vadim Smolyakov, I wanted to know how much of a prior knowledge in mathematics especially calculus
+    is needed to properly comprehend your book. Also, what would be your advice to someone who may be
+    broadly aware of the algorithms and also maths behind them but is scared of the all the complex notations
+    used in ML/DL scientific papers
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi Aninda Goswamy, for calculus, you would need to know multi-variate differentiation, integration,
+      limits. I agree, the notation can be confusion and intimidating but if it helps you can think of
+      it as a programming language, e.g. indexing the different variables.
+- name: Vadim Sokoltsov
+  text: 'Hello Vadim Smolyakov! :wave:
+
+
+    Have couple of questions :smile:
+
+    1. How can you define / what do you see as "base mathematic" level for ML engineer and what is should
+    be gathered after getting the job / some specific field? For example, Bayesian statistics or Markov
+    chains - I believe it is more field-related and _not that_ required for getting the first job
+
+    2. On which step in ML / DS journey could you advise to take a look at Deep Learning with books /
+    courses (like, for example, [Deep Learning Specialization](https://www.deeplearning.ai/courses/deep-learning-specialization/))?
+
+    3. When, in your opinion, a new one in the field should read your book?
+
+    4. What about Machine Learning System Design? When it is best time to dig deeper into this area?
+
+    5. About algorithms - does it make sense for a new person in the field to implement Machine Learning
+    algorithm from the scratch? In [mlcourse.ai](http://mlcourse.ai), one of the bonus assignments is
+    to implement own Decision tree algorithm (for both classification and regression). Can''t say that
+    I could reproduce it in the interview, but task itself was entertaining :sweat_smile: . If it does
+    make sense - what might be the checklist for these algorithms? This one (on the picture) or in [official
+    scikit-learn documentation](https://scikit-learn.org/stable/user_guide.html) (I also saw you share
+    this link in one of the previous messages)?
+
+    Best regards'
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Vadim Sokoltsov , see my answers below:
+
+      1. To me the fundamental math required for ML is college-level linear algebra, calculus and applied
+      probability. This will help build your understanding in ML. It also depends on your goals if you
+      want to do research - you would want to keep expanding your math and algorithms skills, ML engineers
+      spend a good amount of time on model deployment (for which you don''t obviously use Markov Chains
+      or Bayesian stats necessarily) - it all depends on your interests.
+
+
+      2. I advise to not wait and dig into something that interests you (deep learning courses / books
+      / etc) right away.
+
+
+      3. I would recommend my book for someone interested in the intersection between algorithms, ML and
+      applied math. My book is not a generative AI book - there are other / better specialized to generative
+      AI books out there.
+
+
+      4. I would start with understanding individual system components before tackling system design but
+      my advice again is to not wait but get into the subject right away.
+
+
+      5. Looking at the diagram and the list of algorithms can feel overwhelming because - that''s a breadth
+      first approach to learning trying to understand the breadth of the field, i would focus more on
+      depth-first: pick a few algorithms you think are useful and get experience using them out of the
+      box (as part of the library), maybe implement one from scratch, see if you can optimize it, understand
+      its trade-offs, what makes it work. Take it in any direction you are interested in, e.g. make a
+      Docker container for it and deploy with FastAPI or just create a library of these algorithms as
+      open-source on GitHub. Whichever direction you go deep on, you''ll learn something.'
+- name: Ajay Kumar
+  text: Hello Vadim Sokoltsov , I wanted to ask about the how much a detail understanding of machine learning
+    to solve the industry problems , as per my limited experience for the classification problem . xgboost
+    and catboost mostly gives a great result. I do not have product based top level experience and knowledge
+    so might my question is not that apt. 2. Also machine learning solution in the operation research
+    problems of max revenue, total profit , what are Your thoughts on that . ? Thanks
+  replies:
+  - name: Vadim Smolyakov
+    text: Hi Ajay Kumar, i think using tools (ML algorithms) without fully understanding them is kind
+      of dangerous, doesn't really give you signal on how to proceed if something goes wrong. For example,
+      XGBoost and CATBoost are great for predicting on structured, tabular data but you wouldn't use it
+      for text, images or other unstructured data, also XGBoost has to be re-trained from scratch in case
+      of any data drift and it's not ideal for low-latency applications, it may not handle sparse high-dimensional
+      data well and can over-fit on small, noisy datasets.
+- name: Hironori Sakai
+  text: Hi Vadim Smolyakov Is AutoML covered in your book? Do you have any opinion on it? I haven't used
+    it seriously, so I am curious if it is still relevant.
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Hironori Sakai, nope, I don''t cover AutoML in my book. I haven''t used it personally, I
+      know it helps with model selection, hyper-paremter tuning etc. by automating this process - instead
+      of having a human decide. It''s an interesting concept: an algorithm for selecting algorithms (similar
+      to Neural Architecture Search - using ML to design better deep learning architectures). Instead,
+      I try to teach humans to do that.'
+- name: Hironori Sakai
+  text: I have another question because you are an MLE. How much does the production infrastructure have
+    impact on choosing an ML algorithm? Do you have any rules of thumb for it?
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Hironori Sakai, great question! I work in Generative AI and my belief that a good production
+      infrastructure needs to support rapid iteration, i.e. you want to be able to swap new models quickly
+      and try them out in production, i.e. you want to enable rapid experimentation. To answer your question
+      about the choice of ML algorithm: I find the bitter lesson article (the original by Rich Sutton
+      and the new take here [https://ankitmaloo.com/bitter-lesson/](https://ankitmaloo.com/bitter-lesson/))
+      fascinating. It basically says that algorithms that leverage compute power consistently win over
+      intricate human-designed solutions. The article talks about RL revolution, giving the model lots
+      of compute and letting it learn by itself leads to better solutions than trying to teach the model
+      how to learn at every step. I find this holds in fine-tuning AI agents - RL beats SFT every time.'
+  - name: Hironori Sakai
+    text: 'Thanks! The linked page and your comment are both insightful. :100:'
+- name: Kate Chen
+  text: Vadim Smolyakov When considering ML algorithms in production, how should we think about models
+    like HMM/bayesian HMM? Training is computationally heavy but inference is relatively light, and since
+    production infrastructure usually emphasizes prediction rather than training, model switching seems
+    manageable if training is handled separately. HMMs appear well-suited for smaller or sparse datasets,
+    and I’ve also seen Bayesian methods (e.g., Bayesian A/B testing) used effectively in production when
+    teams know how to interpret the results. I imagine it’s even better when the ML engineers themselves
+    are comfortable thinking in a Bayesian way—what’s your take?
+  replies:
+  - name: Vadim Smolyakov
+    text: 'Hi Kate Chen, yes, I think you have a point for smaller or sparse datasets Bayesian models
+      (like HMM) have an advantage and can be deployed in production.
+
+      I''m only familiar with periodic re-training offline (not sure if there''s RL model re-training
+      on-line in production yet) and like you said inference is faster than training (in case of GPU usage,
+      requires fewer GPUs). However, HMMs do not have as much learning power / model capacity (i.e. trainable
+      parameters, learning architecture) as Transformers do. Hence the wide spread of transformer-based
+      generative AI. But like you said certain problems (smaller and sparser datasets) will benefit from
+      the right model (like HMM which could be cheaper to host, however, HMM is inherently sequential
+      while Transformers are highly parallelized - something to consider).'
+  - name: Paschal
+    text: Hi Vadim Smolyakov, for on-line machine learning I think the Python River package could be applied
+      for this use case. What's your thought on the package though?
+  - name: Vadim Smolyakov
+    text: 'Hi Paschal looks cool, I haven''t used it myself but here''s the link for reference: [online-ml/river:
+      :ocean: Online machine learning in Python](https://github.com/online-ml/river)'
 summary: 'Learn how machine learning algorithms work from the ground up so you can effectively troubleshoot
   your models and improve their performance.
 

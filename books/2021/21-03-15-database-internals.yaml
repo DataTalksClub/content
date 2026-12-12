@@ -15,6 +15,770 @@ links:
   link: https://www.databass.dev/
 - text: Slack community to talk about databases and the book
   link: http://bit.ly/joindatabass
+archive:
+- name: Alex Petrov
+  text: ':wave: Hi everyone. Will be happy to answer any of your questions about the book itself, or on
+    the subjects closely related to transaction processing, storage engines, distributed systems, algorithms,
+    and career in infrastructure.'
+  replies: []
+- name: Tino
+  text: 'Hey Alex Petrov :slightly_smiling_face: Thanks for taking the time to answer the questions. I
+    am not really familiar with distributed data systems but heard multiple times that reliability is
+    one of the major concerns. Is that true? And if so are there any concepts or some kind of checks which
+    should be included to satisfy all stakeholders?'
+  replies:
+  - name: Alex Petrov
+    text: '&gt; heard multiple times that reliability is one of the major concerns.
+
+      Hi Tino! “Reliability” is hard to define, since it may include both availability, and durability.
+      There are many concepts that help to ensure availability, and make a system available in presence
+      of network partitions, but at the same time ensure that it does not violate consistency guarantees.
+
+
+      If you define reliability a bit more precisely, I could help you find algorithms / concepts that
+      can help to satisfy different aspects of reliability.'
+  - name: Alex Petrov
+    text: 'I’ll try to elaborate regardless:
+
+      Availability is a property that measures the ability of the system to  serve a response for every
+      request successfully. So this is one of the properties of a “reliable” distributed system.
+
+      However, I think if you have a highly concurrent system, things like strong consistency can also
+      be a facet of reliability: you submit a dozen transactions, and you can be certain that they won’t
+      override each other’s results arbitrarily, but only according to specific rules.
+
+      Another one could be serving requests with a specific latency, since that’s how you define reliability.
+      Or the fact that when you restart a machine, you still have all of your data. Some systems can be
+      considered reliable even if data does not survive restarts though.
+
+      In summary, all of these properties heavily depend on how you define reliability for the app.'
+- name: Alex Petrov
+  text: Is anyone interested in reading papers about databases during this week?
+  replies:
+  - name: Pavel Bukhmatov
+    text: Sure thing! I practically know nothing about DBs internals (haven’t read the book yet!), so
+      it would be awesome if you could add prerequisites for understanding papers
+  - name: Alex Petrov
+    text: You can just start with database internals book, it should give you enough prerequisites)
+  - name: Alex Petrov
+    text: I’m afraid there’s no simpler shortcut I’m aware of
+  - name: Pavel Bukhmatov
+    text: Okay, it is exactly the next book I was going to read anyway. Thanks!
+  - name: Nikolay
+    text: 'I am interested in reading papers. Some day ago i read about optimistic concurrency control
+
+      which relies on the fixed delay between 2 writes requests. it was very interesting. Let''s say we
+      have a leader-based replication. Leader receives all write requests but leader guarantees that particular
+      row will not be updated during  N seconds from the previous update. In this case, we can do reads
+      from a follower for N seconds without coordination with a leader.'
+- name: Heeren Sharma
+  text: Hi Alex Petrov, Thank you for such an elegant book. I always wondered, how can/does graph databases
+    be distributed? May you shed some light over it
+  replies:
+  - name: Alex Petrov
+    text: 'Sure, it is possible to make a distributed graph database. In the end, graph is nothing more
+      than just a collection of nodes and edges. Nodes and edges can be represented as simple records
+      in database, the rest is just a question of maintaining properties of this graph. Here, eventually
+      consistent databases will make it harder to implement it, so you’ll probably end up with something
+      like a versioned graph and will have to have some application-side logic to pick the right version.
+      If you have linearizable operations, things get much simpler.
+
+
+      You may have heard about Titan, a graph database: [https://titan.thinkaurelius.com/](https://titan.thinkaurelius.com/)
+      which as several back-ends including Cassandra. Iirc neo4j was just sharding the graph, but I haven’t
+      followed their work lately.
+
+
+      You can check out [https://dgraph.io/paper](https://dgraph.io/paper) and [https://www.objectivity.com/wp-content/uploads/Objectivity_WP_IG_Distr_Benchmark.pdf](https://www.objectivity.com/wp-content/uploads/Objectivity_WP_IG_Distr_Benchmark.pdf)
+      too for a bit more in-depth info.'
+  - name: Heeren Sharma
+    text: Thanks for the answer.
+- name: Wendy Mak
+  text: Hi Alex, I am curious to know what/how bigquery manages to be so efficient when querying such
+    a large volume of data? I used to help manage a Postgres DB in my previous job and it was a headache
+    sometimes to get analytical queries to run in any sensible amount of time, but bigquery seems to just
+    magically take that headache away...
+  replies:
+  - name: Ankush
+    text: I will let Alex answer in details, but i read [this](https://cloud.google.com/files/BigQueryTechnicalWP.pdf)
+      paper a years ago. This gives some understanding of internals of BQ
+  - name: Heeren Sharma
+    text: 'I wonder if this doesn’t belong the similar architectural pattern of various MPP DWH technologies
+      like Snowflake, even Spark sql. May you shed light on that as well. :slightly_smiling_face:'
+  - name: Alex Petrov
+    text: 'There are several aspects that allow other databases to be able to handle large volumes of
+      data, but unfortunately there’s still no silver bullet, and at some point you may hit the upper
+      bound regardless of the store, since data can’t magically appear where it’s not present.
+
+
+      First aspect is multi-partition transactions. Many databases use 2PC (two phase commit) as a way
+      to ensure serializability of the distributed transactions. Unfortunately 2PC has several limitations:
+      performance and availability, so if you can avoid using it and doing things the way, say, Calvin
+      or Spanner do, you can get better multi partition transaction performance.
+
+
+      Having multi partition transactions you can start executing more complex queries, but that alone
+      is not enough. Now you have to be smart in terms of data placement. That is, you have to know where
+      the data for query is located and have a plan about how to execute query with the smallest number
+      of operations. I omit trivial things like predicate push down etc since they’re used in all cases,
+      and most of the differences come from _where_ queries are executed, _when_ they’re executed (in
+      other words, on which replica) and how you handle concurrent operations. If you have to lock a key
+      (or, even worse - a whole shard) to execute a write query, you’ll create a huge bottleneck for all
+      the readers and writers. Being able to avoid huge locks and allowing parallel execution will hugely
+      impact throughput and, subsequently performance.'
+  - name: Alex Petrov
+    text: That said, I’d argue that Postgres (and sqlite) might be able to beat many other databases in
+      terms of performance if we’re talking about single node. Query coordination is something that you
+      can, in theory, still put on top.
+  - name: Alex Petrov
+    text: Most of the streaming and map/reduce processors are more or less sophisticated schedulers, really.
+      But there, again, you are limited by the data placement. You have to figure out a way to do as much
+      as you can locally, and later transfer the smallest possible amount of data to the next step. I
+      haven’t seen much innovation here in a good while, and I’m not sure if it is even possible. With
+      ML you theoretically could prepare your data for querying, but I don’t think there are (or will
+      ever be, assuming technologies similar to what we have rn) able to do anything groundbreaking. Push
+      predicates all the way down, partition work as much as you can, find a sweet spot between amount
+      of transferred data and latencies when transferring it, and you have executed the query in the best
+      possible way.
+  - name: Nikolay
+    text: 'Can we say that even in the case of good locality we
+
+      have additional slowness in case of map/reduce because of
+
+      shuffle write process? i mean that in the case of Map/Reduce we have to execute our DAG stage by
+      stage. So we have to keep( write) intermediate data somewhere. For example, Spark divides job on
+      stages and execute stag after stage . Next stage have to read data from the previous stage. So Apache
+      Spark writes intermediate data to disks. In the opposite side, we have an MMP engine that does not
+      save to disk. They do some kind of broadcast without saving to disk. In the case of MR we have to
+      pay for fall tolerance . in the case of MMP we always have "better" performance compared to MR.
+      BQ is an MPP engine.'
+  - name: Nikolay
+    text: BQ has column-oriented storage but PG is not. It could also help BQ in the case of OLAP queries.
+      We use Clickhouse at work. It really fast MPP column-oriented database. it's much faster compare
+      to Oracle for OLAP queries. On the opposite side, Oracle is much faster compare to Clickhouse in
+      the case of OLTP queues because of B+Tree indexes and row-oriented storage.
+  - name: Alex Petrov
+    text: 'Of course map/reduce isn’t absolutely the same as streaming, and there are local steps and
+      batching involved, by definition. However, even with map/reduce, besides Hadoop there were things
+      like Storm and Cascading, that were building more efficient pipelines than “hand-rolled” Hadoop
+      jobs. Spark does more or less the same, but it can parallelize things better. So even though I agree
+      in theory: streaming &gt; MR, I do not agree in principle, since an efficient implementation of
+      MR would involve smaller batches, efficient transfers and so on, so there’s nothing inherent to
+      MR that makes it worse. Even Storm itself was claiming that “At a superficial level the general
+      topology structure is similar to a MapReduce job, with the main difference being that data is processed
+      in real time as opposed to in individual batches”, so in my opinion differences are implementation
+      specifics.'
+  - name: Alex Petrov
+    text: 'I’m not quite sure what BQ is in this context, so I’m going to go ahead and assume it’s about
+      BigQuery which is backed by BigTable. BigTable is not a column-oriented storage engine. BigTable
+      is backed up by “WebTable”, which is not quite the same as column-oriented. Some people call it
+      “wide column store”, some call it “column families”, we had the same back in pre-3.0 Cassandra days.
+      You can check out their paper:
+
+      &gt; Chang, Fay, Jeffrey Dean, Sanjay Ghemawat, Wilson C. Hsieh, Deborah A.Wallach, Mike Burrows,
+      Tushar Chandra, Andrew Fikes, and Robert E. Gruber. 2006. “Bigtable: A Distributed Storage System
+      for Structured Data.” In 7th USENIX Symposium on Operating Systems Design and Implementation (OSDI
+      ’06). USENIX.'
+  - name: Alex Petrov
+    text: Click house on the other hand, _is_ a column-oriented database, and can run _some_ aggregations
+      more efficiently than traditional OLTP stores. But this has very little or no relation to big table.
+  - name: Alex Petrov
+    text: I agree with the rest of the statement wrt to different engines serving well to OLTP or OLAP
+      workloads!
+- name: Ankush
+  text: "Hi Alex Petrov\nGreat book, love the second section.\nSo my question is around\n• Byzantine Consensus:\
+    \ In practical life (with cloud technologies) should we care about Byzantine failures? Or is it safe\
+    \ to assume that my cluster is safe inside a cloud provider? Should we be more aware of it in IoT\
+    \ devices? \n• CRDT strong eventual consistency: I like the concept. But how to handle timestamp issues\
+    \ in the cluster when using the LWW register. Also, which database other than Redis is using it?\n\
+    • Do you have a good recommendation for a paper on RAFT?"
+  replies:
+  - name: Alex Petrov
+    text: Heh, these are three complex questions. Let’s create a thread for each one of those, and I’ll
+      do my best to address. Just give me some time.
+  - name: Alex Petrov
+    text: Kicked off two threads for your questions. Let’s continue in those threads, WDYT?
+  - name: Alex Petrov
+    text: '[https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-857.pdf](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-857.pdf)
+      - this one is IMO _the best_ paper to learn Raft or Consensus in general.'
+- name: Alex Petrov
+  text: '&gt; Byzantine Consensus: In practical life (with cloud technologies) should we care about Byzantine
+    failures? Or is it safe to assume that my cluster is safe inside a cloud provider? Should we be more
+    aware of it in IoT devices?'
+  replies:
+  - name: Alex Petrov
+    text: 'It is not always safe to assume that your cluster is safe inside a cloud provider, but that’s
+      a reason to encrypt inter-node communication and use authentication for external connections. But
+      that’s not when you need Byzantine consensus. You need it (and you want to pay a very high price
+      per agreed value) only in cases when you can not be certain about behavior of the authenticated
+      and authorized party. That is, other server _might be_ what is says it is: some database node, but
+      it lies to you about the state of transaction because it has some evil plot (or it is just buggy,
+      but that’s a separate problem).'
+  - name: Alex Petrov
+    text: One of the examples where authenticated parties may be inclined to lie to you is, say, crypto
+      currencies. You may have heard of “proof of steak” systems, and Libra (cc developed by FB and others)
+      was one of the examples of such systems which as used a variant of PBFT for consensus. There, the
+      idea is that you can agree on a certain value and, in case you got a network partition, yo can get
+      re-bootstrapped from a specific number of participants and still be sure that neither one of them
+      has lied.
+  - name: Alex Petrov
+    text: Outside of networks where nodes are controlled by different parties that do not trust each other,
+      or would like to a need to trust each other, you probably do not need it.
+  - name: Ankush
+    text: Alright thanks for the answer, for non IoT cases it is not a hard requirement. But still we
+      should have authentication and authorization.
+  - name: Alex Petrov
+    text: definitely; I always recommend and it’s hard to justify why you wouldn’t want that.
+- name: Ricky McMaster
+  text: Hi Alex Petrov, seems I'm not the only one with a BigQuery-related question... given that BQ obviates
+    the requirement to create relational schemas, can you foresee a time when (at least regarding data
+    warehouses), star schemas and snowflake schemas could become completely redundant?
+  replies:
+  - name: Alex Petrov
+    text: "Could you elaborate why/how BQ obliviates requirement to create relational schemas? My understanding\
+      \ is that the fact that internally bigquery / HBase use webtable and column families is probably\
+      \ more limiting than forward-looking. It does make sense for what Google does, probably, but I think\
+      \ there are potentially more efficient ways to store denormalized data. I’d say that right now the\
+      \ trend is in an opposite direction: back to good old schemas, people scale up anything using fancy\
+      \ new-sql technologies. \n\nThat said, people _are_ also migrating off “traditional” stores for\
+      \ cases where you don’t need relational databases. You see stores that do not have an inherit notion\
+      \ of relationship between tables, or things like column-stores or time-series databases. \n\nIf\
+      \ you elaborate on why you think snowflake/star schemas are inherently bad (other than the fact\
+      \ that star schemas are trivial to denormalize), I can try and think again."
+  - name: Ricky McMaster
+    text: Thanks a lot Alex Petrov - I actually don't think they're inherently bad at all, far from it,
+      and personally I'd be happy to continue with this approach.  Was just curious if you thought they
+      might start to become obsolete before too long.
+  - name: Alex Petrov
+    text: Right, in this case I’d say unlikely. There was a brief moment over about 7-10 years ago when
+      everyone thought that NoSQL and non-relational databases are the only one and true way to scale
+      things up. Now people have realized that you can scale relational databases way better than was
+      initially attempted, and I think this will mostly stay this way, since most of the problems that
+      have much more data involved usually do not as much data or allow denormalizing data relatively
+      easily)
+  - name: Ricky McMaster
+    text: Good to hear!  Many thanks for your thoughts.
+  - name: Ricky McMaster
+    text: '...and just as a follow-up Alex Petrov: if you have any references to the above such as case
+      studies, that aren''t in the book, I''d be very grateful.'
+  - name: Alex Petrov
+    text: Unfortunately nothing on this matter specifically. But if you haven’t already, I’d recommend
+      to check out databases like cockroachDB, fauna, and their publications, since they’re a good example
+      of this new sql movement that scale up much better than previous stores
+  - name: Ricky McMaster
+    text: Awesome, thank you so much!  Yep I've had fauna in mind to have a look at.
+- name: Alex Petrov
+  text: '&gt; CRDT strong eventual consistency: I like the concept. But how to handle timestamp issues
+    in the cluster when using the LWW register. Also, which database other than Redis is using it?'
+  replies:
+  - name: Alex Petrov
+    text: First, a disclaimer that I’m a big fan of CRDTs, but still I think that “strong eventual consistency”
+      might be not the best way to describe what they offer, even though everyone is using this name (even
+      I did iirc). CRDTs do offer a way to guarantee that if you have divergence, you’ll be able to reconcile
+      your data. _How_ you’re going to reconcile is a fully client-side problem. That means, if there
+      were two concurrent updates, and they contradict each other, you have to say which one is to stay.And
+      of course if you’re using LWW, you may as well not use CRDTs. Where CRDTs really shine is where
+      you can truly commute values as long as you can guarantee eventual delivery. So things like counters,
+      lists, sets, etc. Anything more complex than that is possible, since CRDTs are going to locate conflicts,
+      but you’ll have to figure out a way to resolve them yourself.
+  - name: Ankush
+    text: 'Ah that is why it is more useful in REDIS, which supports list, sets.
+
+      So if we keep our structure Commutative and idempotent, we can have a conflict free solution'
+  - name: Alex Petrov
+    text: "Yeah. I recommend checking out this paper: \n&gt; Gonçalves, Ricardo, Paulo Sérgio Almeida,\
+      \ Carlos Baquero, and Victor Fonte. 2015. “Concise Server-Wide Causality Management for Eventually\
+      \ Consistent Data Stores.” In Distributed Applications and Interoperable Systems, 66-79. Berlin:\
+      \ Springer."
+  - name: Ankush
+    text: thank you
+- name: Nikolay
+  text: Hi @Alex. Nice to meet you ). Thank you very much for your book. Could you please clarify if my
+    understanding is correct? as far as i understand now in the case of the distributed queue we can not
+    talk about strong consistency overall( because the queue is more complex than just register X). But
+    we can talk about linearizability of deque operations and linearizability of enqueue operations.
+  replies:
+  - name: Alex Petrov
+    text: ':wave: thank you for stopping by! could you elaborate what would be “strong consistency overall”
+      in such case?'
+  - name: Alex Petrov
+    text: Technically, you could have operations like “take 5 from the head” or even more complex ones
+      such as “take 3 from the head, put 2 from tail, reorder items 3, 5, and 8, and drop items 12 and
+      16”, I don’t even think it would be that hard to implement any of these, as long as you can find
+      some serial order for the commands. The question is of course how practical such operations are.
+  - name: Alex Petrov
+    text: But in general, you rarely need anything stronger than linearizability; and in case of a queue
+      I do agree with you that, in order to reason about the queue, you just need enqueue / dequeue operations
+      to be linearizable among and between themselves. Any enqueue operation would be ordered relative
+      to other enqueue operations, and relative to other dequeue operations.
+  - name: Nikolay
+    text: Alex Petrov "elaborate what would be “strong consistency overall” in such case?" i mean linearizable
+      writes and reads. So if client1 has just written value V1 to queue X( He received ack at time t0)
+      it means that any read operation by client1/client2 that started after time t0 should return V1.
+      but it's not possible in the case of the queue because we need to get messages from the queue in
+      FIFO order.
+  - name: Alex Petrov
+    text: Right, but here we do not have any communication between client1 and client2.
+  - name: Alex Petrov
+    text: 'What you’re describing is (maybe?) atomic broadcast: you publish values in a specific order,
+      and items appear in this order on the other side. But then we don’t really need the other end of
+      the queue: all we care about is setting a value to N registers.'
+  - name: Alex Petrov
+    text: You can extend registers and make them lists, so that every time you publish a message, it can
+      be dequeued on N recipients, too.
+- name: Nikolay
+  text: '@Alex. one more question about Merkle Trees(MT). It''s not clear how to compare them if data
+    is always changing. Let''s say I have just build MT1 for node1 and MT2 for node2.  Should I build
+    them at the same time? But I even can not be sure that I have the same "time" at each node.'
+  replies:
+  - name: Alex Petrov
+    text: Heh, good question. FWIW, you _can_ have some snapshot at some point, and just compare snapshots,
+      even if wall-clock-wise two sets won’t be precise. But since Merkle trees are mostly used either
+      in eventually consistent systems (in other words, you don’t really care if you include the updates
+      that are “too new” by accident). In all other cases (like blockchains), you can just specify repair
+      period. For example, you say “i was offline from X to Y, what are some of the updates during this
+      period”?
+  - name: Alex Petrov
+    text: In Cassandra, for example, we just build merkle trees over subsets of data and compare two sets,
+      which means that you’ll get all the differences going both ways, so may end up trying to send some
+      records that other participant is already aware of, but this is fine, because of eventual consistency.
+- name: Nikolay
+  text: 'I have a question about Zookeeper. Not sure that its the right place to ask. Anyway, let me ask.
+    How does Zk do a getData request? as far as I know, it reads locally and provides "read after write
+    consistency". I read that it waits on xzid (if needed) but I want to see it in ZK code. But so far
+    I can not find that "wait" in ZK code. i mean i can not find a code that is responsible for a wait.
+    something like: if (localXzid &lt; request.xzid) wait() .. as i can see ZK does a get request to CondurentHashMap
+    without any wait in the final processor. Maybe there are some ideas that will allow me to get to this
+    code?'
+  replies:
+  - name: Alex Petrov
+    text: 'I’m not that familiar with ZK code base, but I wouldn’t expect any waits. If you have any linearizable
+      statement (read: lock, or CAS), you’re getting reads follow writes. So I probably can use semantics
+      and ordering of the concurrent operations to “see” this in code.'
+  - name: Alex Petrov
+    text: 'FWIW, it is extremely seldom that anyone who implements specific semantics implements it “literally”,
+      as in: put stuff in the queue to ensure order, etc. You just understand semantics of underlying
+      data structures and then see how things get composed/propagated.'
+- name: Slim
+  text: "Hi alex, \nI saw once an article running a sql query with filter attributes inside a json column.\
+    \ I'm not sure if it's a new feature in the latest version of postgresql or not? and do you think\
+    \ that jsonb type in a such relational database can helps it to have the performance of nosql databases?\
+    \ I don't know if the performance of a such a query is good enough when you filter with attributes\
+    \ included inside the json column especially when it contains a nested objects. what do you think\
+    \ about that?"
+  replies: []
+- name: Alexey Grigorev
+  text: 'Nice idea about database-papers-reading club!
+
+
+    In your opinion, what are the top 3-5 classical papers about databases and top 3-5 more recent ones
+    (let''s say from last 5 years)?'
+  replies:
+  - name: Alex Petrov
+    text: 'We have a reading group on Databass slack: [bit.ly/joindatabass](http://bit.ly/joindatabass)
+      where we’ve been going through some seminal papers. You can join up if you want to read more papers!'
+  - name: Alex Petrov
+    text: We have 835 members here, and many of the folks that work at different database companies, too.
+  - name: Alexey Grigorev
+    text: So what are your favorite papers? =)
+  - name: Alex Petrov
+    text: Sure didn’t forget the question, just collecting the list :)
+  - name: Alex Petrov
+    text: 'Even though indexing and storage is important, I still think ARIES, describing interactions
+      of WAL and transaction processing engine is one of the most important ones: [https://people.eecs.berkeley.edu/~brewer/cs262/Aries.pdf](https://people.eecs.berkeley.edu/~brewer/cs262/Aries.pdf)
+      it really helps you to understand recovery mechanism and notion of time. I think Nikolay will like
+      it a lot, judging form the questions about zookeeper. It unveils what really happens when two or
+      more transactions actually collide and do override each other’s effects, or what happens during
+      recovery: which records are persisted and which are discarded.'
+  - name: Alex Petrov
+    text: 'Another awesome paper is System R: Relational Approach to Database Management. Many things
+      have changed since then, but not enough to make any of what it says less relevant. You can’t get
+      rid of transaction/recovery management, query optimizer, etc. [https://www.seas.upenn.edu/~zives/cis650/papers/System-R.PDF](https://www.seas.upenn.edu/~zives/cis650/papers/System-R.PDF)'
+  - name: Manoj Agarwal
+    text: '[https://www.snowflake.com/wp-content/uploads/2019/06/Snowflake_SIGMOD.pdf](https://www.snowflake.com/wp-content/uploads/2019/06/Snowflake_SIGMOD.pdf)'
+  - name: Manoj Agarwal
+    text: '[https://www.allthingsdistributed.com/files/p1041-verbitski.pdf](https://www.allthingsdistributed.com/files/p1041-verbitski.pdf)'
+  - name: Alexey Grigorev
+    text: Thanks for the list!
+  - name: Allan
+    text: This is excellent. These look like great resources, thanks!
+  - name: Alex Petrov
+    text: 'Next one is Principles of Transaction-Oriented Database Recovery, or “ACID Paper” that “establishes
+      adequate and precise terminology for a topic in which confusion of concepts and implementation aspects
+      imposes a lot of problems”: [https://sites.fas.harvard.edu/~cs265/papers/haerder-1983.pdf](https://sites.fas.harvard.edu/~cs265/papers/haerder-1983.pdf)'
+- name: Alex Petrov
+  text: Thank you everyone for the questions! I will continue tomorrow. I know I have left a couple unanswered,
+    will respond first thing in the morning!
+  replies: []
+- name: Alexey Grigorev
+  text: 'Once I saw an article "How to become a data engineer" and your talk "What Every Programmer has
+    to know about Database Storage" was listed there.
+
+
+    Do you think any data engineer must know how databases work? Or it''s actually possible to skip that
+    part and just use cloud services?'
+  replies:
+  - name: Alexey Grigorev
+    text: 'That''s the talk - [https://www.youtube.com/watch?v=e1wbQPbFZdk](https://www.youtube.com/watch?v=e1wbQPbFZdk)
+
+      and the article - [https://khashtamov.com/en/how-to-become-a-data-engineer/](https://khashtamov.com/en/how-to-become-a-data-engineer/)'
+  - name: Alex Petrov
+    text: "I don’t think every engineer has to know how databases work. It all just a question of your\
+      \ own interest and future career. If you want career in infrastructure, you definitely have to know\
+      \ how things are built. \n\nIt’s just that when problems arise and you have either performance problems\
+      \ or data corruption, without this knowledge it’ll be hard or impossible to find a source of the\
+      \ problem. \n\nI get this question a lot, and don’t want to insist that everyone needs it, but it’s\
+      \ also hard to argue that this knowledge is going to be useful. So I’d say - learn it if you like\
+      \ and it’s a fun subject. Learn just as much as you need for your job/role, and learn more if you\
+      \ want to grow into some different position."
+  - name: Alex Petrov
+    text: Cloud services do hide complexity but it’s also somewhat similar to how in earlier days people
+      were paying big db companies for support. It’s just that now you’re paying for both support and
+      maintenance. If you can afford this and don’t feel you need any in-house expertise - that’s your
+      choice. I’m of a different opinion, and we were operating Cassandra clusters on AWS in the company
+      I worked for a while ago, and thought it’s better for us than to trust our data in the hands of
+      dynamodb.
+  - name: Alex Petrov
+    text: It’s just it’s always a compromise. If something goes wrong with a db that someone else manages
+      - you might get some free credit as a compensation. If you do it all yourself, you may actually
+      recover all the data and improve your infrastructure.
+  - name: Ankush
+    text: The big question which keeps me up at night, explained in 3 simple comments, thanks Alex Petrov
+      Alexey Grigorev
+- name: Matthew Emerick
+  text: Hey, Alex Petrov! Thanks for doing this.  How relevant do you see the typical DBMS with all of
+    these new types of systems coming out?  For example, NoSQL.  What are the top roles you feel need
+    to know the most about database internals outside of DBAs?
+  replies:
+  - name: Alex Petrov
+    text: Could you give more information about what you mean by “Typical DBMS”? By now, even NoSQL stores
+      are rather typical, and some of them are slowly becoming obsolete.
+  - name: Alex Petrov
+    text: Is that mysql/Postgres/oracle ?
+  - name: Matthew Emerick
+    text: Yes, third normal form type stuff that is still taught at most universities.  That's actually
+      what I remember most from my (almost useless) database course, especially after seeing it not matter
+      much in industry.
+  - name: Alex Petrov
+    text: I think DBA is not that much of a role anymore. Today you probably need an SRE more than you
+      need a DBA, and SREs are responsible not just for a database, for for deployment and reliability
+      of the whole system. I haven’t seen DBAs in my career for a long time already, and am concerned
+      that some of the people who focus just on database administration can be somewhat behind the curve
+      in terms of knowledge and expertise that every modern enterprise needs.
+  - name: Alex Petrov
+    text: Ok. Gladly, I’m seeing that many universities start teaching distributed systems in software
+      engineering curriculum instead of focusing of databases, which, I think, is much more productive.
+  - name: Alex Petrov
+    text: But in general - learning about this stuff is as useful for CEO as it is for a VP, as it is
+      for a developer, _or SRE._ How badly people actually _need_ this is a bit difficult judge for me
+      since I worked in infrastructure for last ~5 years and backends for additional ~4 years before that,
+      so I’m afraid I might have lost touch with wider software engineering.
+  - name: Matthew Emerick
+    text: My software engineering course was taught by the same guy for 30+ years.  I don't think he ever
+      updated the course in all that time.  I took a separate database course by someone who seemed to
+      be learning it as he went, rather than the typical professor.  The other guy made you build a simple
+      DBMS from scratch.  Not much was distributed, but that was also about 20 years ago.  Things have
+      changed a bit since then.
+  - name: Matthew Emerick
+    text: So database internals are probably more useful for someone working on the backend?  I can see
+      that.  Or data specialists, perhaps.
+  - name: Alex Petrov
+    text: But answering your question more directly I don’t see RDBMS losing ground, really. I think there’s
+      still a huge market for them. Many people do and will continue using small multi-node &lt;500gb
+      setups and that’ll be all they ever need.
+  - name: Alex Petrov
+    text: Heh, yeah fair enough)
+  - name: Alex Petrov
+    text: Probably for someone working with backends the most, and less so for data specialists (like
+      people who crunch numbers).
+  - name: Matthew Emerick
+    text: Was thinking more about data engineer (the backend of data?) than analysts, but I should have
+      been more specific.  Fun topic, though.  Thanks for the discussion.
+  - name: Alex Petrov
+    text: Ah yes, in this case I do agree)
+  - name: Alex Petrov
+    text: But WRT to NoSQL, for example - many NoSQL databases were built for different purposes, and
+      you see DBs like Voldemort and HBase slowly losing grounds / market. Cassandra isn’t there yet,
+      but would also benefit from some changes / fresh wind. Most of the cool stuff that’s been going
+      on lately was I think in transaction processing, which has brought us RDBMS that can scale. Probably
+      we’ll see more of self-tuning databases later, too.
+  - name: Alex Petrov
+    text: Cheers, always a pleasure!
+- name: Alexey Grigorev
+  text: '&gt; career in infrastructure
+
+    What do you mean by "infrastructure"? What kind of tasks/responsibilities does somebody working in
+    infrastructure have?'
+  replies:
+  - name: Alex Petrov
+    text: Infrastructure is anything between the OS and the user, I guess. OS is probably “systems engineer”,
+      “networking” or “storage”. And infrastructure is anything - a messaging queue, scheduler, container,
+      database, streaming system, etc. Kind of like reusable infrastructure component.
+  - name: Alex Petrov
+    text: tasks and responsibilities depend heavily on your employer. You may or may not be on call, if
+      your company actually runs stuff in prod. May or may not participate in customer architecture reviews/pitches,
+      etc, or investigate customer problems, if you’re working in a database/infra company.
+  - name: Alex Petrov
+    text: But generally you’re just writing code, investigating issues, reproducing them, and fixing.
+      Probably 60/40 new development vs maintenance / stabilization, followed by period of 80/20 of crunch
+      to fix bugs before the big release and finalizing features meanwhile.
+  - name: Alex Petrov
+    text: Here however i do not describe any specific job I have ever had, just what a stereotypical job
+      in software could be summarized into. In reality it varies a lot more.
+  - name: Alexey Grigorev
+    text: 'So, setting up a Kubernetes cluster could be infrastructure work as well? At our company site
+      reliability engineers typically do this kind of stuff.
+
+
+      The reason I''m asking that - because you mentioned that for career in infrastructure, knowing database
+      internals is quite beneficial. So, I''m curious, why do you think so?'
+  - name: Alisher
+    text: 'Alexey Grigorev I think there are 2 different meanings of "career in infrastructure": devops
+      (as you mentioned) and infrastructure developer (as mentioned Alex). The first one works with infrastructure
+      software (set up k8s, prepare database servers, etc), the second one creates new software (e.g.
+      new database, mq, etc). Correct me, if I wrong, Alex.'
+  - name: Alexey Grigorev
+    text: okay so basically one uses k8s, the other one creates k8s?
+  - name: Alisher
+    text: yes, so for the second one the knowledge of internals is essential, but for the first one it
+      is preferable
+  - name: Alexey Grigorev
+    text: That makes sense, thanks!
+  - name: Alex Petrov
+    text: Setting up infrastructure cluster is definitely infrastructure work, sure. I was thinking about
+      people who _develop_ infrastructure components when was talking about learning internals. I agree
+      with what Alisher said above.
+- name: Alexey Grigorev
+  text: 'Does "ifesdjeen" mean something? :slightly_smiling_face:'
+  replies:
+  - name: Alex Petrov
+    text: Hah, it does. Let’s leave this one for a conversation over some beverages)
+  - name: Alexey Grigorev
+    text: 'so it wasn''t a cat going over your keyboard? :cat2:'
+  - name: Alexey Grigorev
+    text: 'I''ll be sure to ask you that next time I''m in Munich :smiley:'
+- name: Nikolay
+  text: why does CRAQ be not widely used? i have never heard that somebody uses it. It would be interesting
+    to understand the cause.
+  replies:
+  - name: Alex Petrov
+    text: I have only heard of it in academic context. Chain replication is a useful concept, and the
+      idea is generally solid, but that’s just an academic development, just like Wisc, Peloton, and countless
+      others.
+  - name: Alex Petrov
+    text: You read papers to get ideas and possibly implement them in production in future. But some of
+      the ideas do not work out, do not get traction, don’t get funding or just never get to the quality
+      and stability that production databases require.
+- name: Zhi Men Lau
+  text: Hi Alex Petrov you mention self tuning database in another thread.  Can you elaborate on what
+    it is and your thoughts on when it will be in widespread use?  Also what do you think about the ramifications
+    of self tuning dbs for data engineers?
+  replies:
+  - name: Alex Petrov
+    text: Thank you for the question! Let’s open tomorrow with this one!
+  - name: Alex Petrov
+    text: "I apologize for procrastinating on this subject: I wanted to give a reasonable response, and\
+      \ collect my thoughts a bit. First, I think there’s more research on this than we see things in\
+      \ reality. But in general, in many areas we’ve simply hit a plato where you can optimize things\
+      \ here and there, but in reality you can’t do anything groundbreaking. This is a good time to start\
+      \ thinking about how to combine several different approaches into a single piece and switch between\
+      \ approaches that work best for specific cases whenever appropriate. \n\nOne of the examples is\
+      \ how Dostoyevsky / Monkey / Wacky offer ways to optimize LSM Trees. Another example is databases\
+      \ that do workload forecasting / management and index things appropriately. Yet another example\
+      \ is a database that can switch between columnar and row stores depending on the workload. \n\n\
+      I think main consequence of that is that databases are going to get easier to manage. Probably at\
+      \ a cost of internal complexity, but even there I don’t expect too much trouble. It sort of boils\
+      \ down to figuring out parameters that work best for specific scenarios, and switching between them,\
+      \ which all can (and probably should) be done through testing / fuzzing. \n\nI recommend checking\
+      \ out the following publications if you have further interest: \n\n• Immanuel Trummer, Junxiong\
+      \ Wang, Deepak Maram, Samuel Moseley, Saehan Jo, and Joseph Antonakakis. 2019. SkinnerDB: Regret-Bounded\
+      \ Query Evaluation via Reinforcement Learning. In Proceedings of the 2019 International Conference\
+      \ on Management of Data (SIGMOD ’19). Association for Computing Machinery, New York, NY, USA, 1153–1170.\
+      \ \n• Dimitrije Jankov, Shangyu Luo, Binhang Yuan, Zhuhua Cai, Jia Zou, Chris Jermaine, and Zekai\
+      \ J. Gao. 2019. Declarative recursive computation on an RDBMS: or, why you should use a database\
+      \ for distributed machine learning. Proc. VLDB Endow. 12, 7 (March 2019), 822–835. \n• Ryan Marcus\
+      \ and Olga Papaemmanouil. Towards a Hands-Free Query Optimizer through Deep Learning. \n• A. Pavlo,\
+      \ M. Butrovich, A. Joshi, L. Ma, P. Menon, D. V. Aken, L. Lee, and R. Salakhutdinov, \"External\
+      \ vs. Internal: An Essay on Machine Learning Agents for Autonomous Database Management Systems,\"\
+      \ IEEE Data Engineering Bulletin, pp. 32-46, 2019. [PDF] [BIBTEX]\n• B. Zhang, D. V. Aken, J. Wang,\
+      \ T. Dai, S. Jiang, J. Lao, S. Sheng, A. Pavlo, and G. J. Gordon, \"A Demonstration of the OtterTune\
+      \ Automatic Database Management System Tuning Service,\" PVLDB, vol. 11, iss. 12, pp. 1910-1913,\
+      \ 2018. \n• D. Van Aken, A. Pavlo, G. J. Gordon, and B. Zhang, \"Automatic Database Management System\
+      \ Tuning Through Large-scale Machine Learning,\" in Proceedings of the 2017 ACM International Conference\
+      \ on Management of Data, 2017, pp. 1009-1024. [PDF] [BIBTEX]\n• D. Van Aken, D. E. Difallah, A.\
+      \ Pavlo, C. Curino, and P. Cudré-Mauroux, \"BenchPress: Dynamic Workload Control in the OLTP-Bench\
+      \ Testbed,\" in Proceedings of the 2015 ACM SIGMOD International Conference on Management of Data,\
+      \ 2015, pp. 1069-1073. [PDF] [BIBTEX]"
+  - name: Zhi Men Lau
+    text: Wow, great list of references.  So many to choose from.  Thanks you.
+- name: Andras Gerlits
+  text: 'I''m going to try hard not to turn this into a soapbox, so let me start by saying that this isn''t
+    a loaded question. I also understand that everyone else will have a different experience, so feel
+    free to question the premises.
+
+
+    Having recently moved to the theory side from practice, the thing I''ve found most odd was the disconnect
+    between practitioners and theoreticians. For example, I can''t ever remember even using SNAPSHOT (or
+    SERIALIZABLE for Oracle) isolation in practice, whereas people developing CockroachDB or FaunaDB talk
+    about linearizability or even external consistency, as if it was an absolute must nobody could live
+    without. I''m puzzled by this and find it difficult to gap these differences in expectations in these
+    camps. In your opinion, should we have stricter definitions and embrace more complexity for data consistency
+    (as the general consensus in academia seems to be) or simpler models with loose guarantees, as practice
+    does? Also, do you see a shift happening in these practices in either field?'
+  replies:
+  - name: Andras Gerlits
+    text: I appreciate that there's more to data consistency than business data, here I'm only talking
+      about the sort of use-cases for which people mostly use SQL databases.
+  - name: Alex Petrov
+    text: "Very good question in my opinion! Thing is, databases are tricky beasts, and people do not\
+      \ care about their internals or specific configurations until they do. Let‘s imagine an example:\
+      \ you pick a non-relational database because it’s webscale™ and locally everything is perfect: even\
+      \ though database doesn’t allow you to enforce things, you trick yourself into believing that your\
+      \ application logic handles it. Until you go to prod and everything blows into pieces and you have\
+      \ a bunch of contradicting data.\n\nSimilarly, with isolation. You don’t really care about it since\
+      \ even if it happens that data is corrupted, unless you have performed very rigorous testing, or\
+      \ there’s a user that has complained about it, and you have identified wrong isolation level as\
+      \ a source of the problem, you will never know that it has blown up. And I’m willing to bet there’s\
+      \ A LOT of corrupted data everywhere in the world, devs just don’t know about it. \n\nI don’t see\
+      \ any difficulty in understanding isolation levels, really. I’m not one of the cruel people who\
+      \ would subject you to a torture of enumerating isolation levels by heart during the interview,\
+      \ but I bet if you want to figure out what concurrency is expected from your app and what kind of\
+      \ artifacts you’re willing to accept, you won’t have a problem to figure out which one is which\
+      \ and pick the right one. \n\nIt’s like with algorithms: they’re not that complicated, and you should\
+      \ have a general feeling about them, so that if you ever need to dig in, you can. But knowing stuff\
+      \ by heart is just not required even for people who work with databases on daily basis. \n\nAlso,\
+      \ linearizability is a property of a local/single object property, while serializability applies\
+      \ to transactions. Having “external consistency” / “strict serializability” can be somewhat expensive,\
+      \ since you have to establish externally visible order, which restricts your execution and what\
+      \ can/should be visible by the clients. I’d be also curious where cockroach/fauna claim they implement\
+      \ linearizability for transactions. Cockroach doesn’t implement strict serializability, to my best\
+      \ knowledge, and isn’t externally consistent. Spanner with true time is, but I’m not sure if it’s\
+      \ easy to replicate. \n\nSo it’s not all a must you can’t live without, but allowing _a bunch_ of\
+      \ different anomalies without loudly advertising them is just database marketing. Doesn’t mean your\
+      \ users will get unexpected results and potentially lose data. Should you care about this? Not necessarily,\
+      \ as long as you understand the trade-offs. When you start running things at scale, you eventually\
+      \ hit every concurrency issue that’s on the read/write path. And they’re often hard to figure out.\n\
+      \nI think current definitions are rather strict. What we need to do is (probably) confuse people\
+      \ less and say explicitly in what ways your data may get mangled if transactions overlap in funny\
+      \ ways. Could it be that it’s all just a communication problem? Since the concepts themselves aren’t\
+      \ really that hard to understand."
+  - name: Alex Petrov
+    text: The only shift i see happening is that people actually start learning about stuff, and database
+      vendors (sometimes) start putting defaults that are more sane. I don’t remember the details, but
+      iirc there was a database some years ago that could ack without fsync, and no-one really knew about
+      it because no-one reads the docs. But eventually people started losing data and it got huge on the
+      orange website.
+  - name: Andras Gerlits
+    text: 'I''m with you on what it should look like, it''s just that this hasn''t been my experience.
+      I worked in finance, so we always had a good selection of candidates, yet I always struggled to
+      find people on interviews who understood the basics of transaction isolation. This resulted in me
+      training a lot of people on what is safe and what isn''t, which is obviously not ideal. Maybe I''m
+      behind the curve, but I don''t see a big uptake in newSQL schema-based databases, and my guess is
+      that this is down to the fear of complexity.
+
+
+      I agree that education would help a lot in this regard. Maybe I''m jaded from many years of explaining
+      MVCC, but I find it a struggle to explain the fundamental need for consistency in distributed systems
+      and the dangers the lack of it poses, often even to system architects. Or maybe I''m just being
+      impatient and I need to wait a bit longer for it to happen.
+
+
+      I would be very curious to hear your thoughts on this, specifically why you think adoption of these
+      new technologies have not become mainstream (if I''m not mistaken), and why eventual consistency
+      systems have?'
+  - name: Alex Petrov
+    text: 'I’m sorry you had this experience where you had to educate people. That’s an unfortunate position
+      people who understand stuff are in. But the only thing I can tell is that such things may give you
+      an upper hand in your future endeavors and I hope are already playing/paying out. I was lucky enough
+      to work with people who “know their stuff” for last several years, but I can relate to what you’re
+      describing: people not understanding seemingly simple concepts, or more likely not willing to invest
+      time to understand them.'
+  - name: Alex Petrov
+    text: Oh I think eventually consistent systems are more or less done. Unless you have started on your
+      system 15 years ago, I think it is completely unjustified to build an eventually consistent system
+      right now. You may offer no multi-partition transactions, but a completely eventually consistent
+      systems are out of date. Things like read-repair should not even exist, and are extremely difficult
+      to implement and make understanding of the system and guarantees super hard to communicate (like
+      the fact that while providing read monotonicity you may end up breaking row atomicity etc). Combine
+      that stuff with paging, and there’s no way to reconcile anything anymore.
+  - name: Alex Petrov
+    text: I do see a slight uptick in new-sql systems, but it is way slower than i have expected it to
+      be. Looks like people are still catching up, and we just have to wait for huge conferences etc to
+      start happening for these things to really propagate. I haven’t heard of Cockroach Summit or PingCAP
+      Conference as of now, while many of the NoSQL names have their established conferences for years.
+      So I guess just go with your gut, and use what you think is good and solid, and hope that community
+      is going to catch up? The best thing is when you have enough funding / runaway to not care about
+      what community decides and can stick to your (high) principles no matter what, until something even
+      better comes up.
+  - name: Andras Gerlits
+    text: Thanks for your input, I hope it really is just a matter of waiting it out until the market
+      catches up
+- name: Alex Petrov
+  text: If anyone has interested, we’ve also kicked off a vote for reading papers on databass slack! <Http://bit.ly/joindatabass|Http://bit.ly/joindatabass>
+  replies: []
+- name: Alisher
+  text: "Hi, Alex Petrov! Thanks for your brilliant book and answers here! I'd like to ask you about start\
+    \ checkpoints for database researcher. \nLet's imagine an average person, who have completed some\
+    \ basic books (like yours), have done some courses at the university related to database and distributed\
+    \ systems and have an interest in database and distributed systems.\nWhich topic to choose for junior-level\
+    \ research in distributed databases? How to find interesting tasks (I mean practical ones, that can\
+    \ further become the subject of research). Generally, how to force your career as a database researcher\
+    \ or infrastructure engeneer (and finally database developer)? Can you give some tips?"
+  replies:
+  - name: Alex Petrov
+    text: I’m afraid I’m not a database researcher by any means, and for such question I’d recommend to
+      go to some seasoned professor like Peter Alvaro or Andy Pavlo.
+  - name: Alex Petrov
+    text: That said, I think you can be a database developer just straight out of school or after any
+      career in, say, backends. There’s nothing inherently complex there, and you’ll most likely start
+      with something small like fixing bugs and figuring out the codebase and eventually grow to work
+      on larger features.
+  - name: Alisher
+    text: oh, well, I mixed 2 fields - research and engeneering, my bad :) but yeah, I got you point,
+      thanks.
+  - name: Alex Petrov
+    text: 'I’d just say know your fundamentals first, as you have described: read Weikum/Gray etc, and
+      then search for a research topic that’s most interesting for you. You can check out latest conferences
+      such as CIRD and VLDB for latest trends to figure that part out.'
+  - name: Alex Petrov
+    text: 'Thing is many people are somehow scared to apply because of the interview processes for infra
+      positions: they’re often algorithm-heavy and require a lot of prep. But think of it as a fun process:
+      you prepare and learn algorithms, which will be a skill that you can use anywhere. And since in
+      these positions you actually get to work on implementing, debugging, or optimizing different algorithms,
+      that sort of makes sense, so I’d say it’s a muscle that’s useful to train.'
+- name: Heeren Sharma
+  text: Hi Alex Petrov A quick question which might not be related to the database but rather data lakes.
+    For majority of OLAP, more and more people are adopting columnar data formats like parquet. And now
+    recently, I started to explore Delta Lake which tries to encompass a lot of properties under one umbrella.
+    What are your thoughts around other evolutions happening in OLAP side of databases world? Apologies
+    in advance if this seems to be a quite generic question.
+  replies:
+  - name: Ricky McMaster
+    text: Also interested in this whole Lakehouse approach
+  - name: Alex Petrov
+    text: "I’m quite excited about OLAP stuff. You can also check out the last paper I posted, about columnar\
+      \ stores. That said, I’m still curious about where it all is going to go in the future. There’s\
+      \ a lot happening in ML right now, so I guess we might see more databases that power analytics.\
+      \ But I’ll be honest I’m not a huge expert on OLAP and most of my knowledge and interest is currently\
+      \ in “traditional” lsm/b-tree storage, trasaction processing, and distsys (consensus/dissemination).\
+      \ \n\nThe concepts data lakes capitalize on are I think nothing new, people have been using HDFS\
+      \ for unstructured/semi-structured data for a while. Having new and efficient formats certainly\
+      \ helps. That said, I was never a huge fan of big frameworks, and was always on the side of small,\
+      \ simple applications that can do the thing you need well. Of course if you need offline processing,\
+      \ it makes not much sense to write your own engine, but for anything like streaming analytics (if\
+      \ you’re talking about lakehouse) I’d just come up with a small own framework rather than use anything\
+      \ off the shelf. It’ll be faster, and will most likely scale better, since it’s not general purpose.\n\
+      \nI think we’ll also see more hybrid stores and stores that can migrate data from OLTP to OLAP and\
+      \ vice versa, and maybe more smaller, modular frameworks, since it’s hard or impossible to cover\
+      \ everyone’s needs.\n\nI’m a bit sad that the name AnyDB is taken now, since several years ago we\
+      \ were chatting with a friend and wanted to write a small collection of modular database components\
+      \ one can use to build efficient specialized store. Unfortunately no-one got time to actually implement\
+      \ it, but maybe some day, or someone else will implement it for us."
+- name: Alex Petrov
+  text: It’s been a pleasure, and you folks are an awesome crowd! You are always welcome to reach out
+    to me. As Alexey has mentioned, there’s a databass slack where I’m always present, too, as a bonus,
+    there’s a section for book related questions and a paper reading group.
+  replies: []
 summary: "Have you ever wanted to learn more about Databases but did not know where to start?\nThis is\
   \ a book just for you. \n\nWe can treat databases and other infrastructure components as black boxes,\
   \ but it doesn’t\nhave to be that way. Sometimes we have to take a closer look at what’s going on because\

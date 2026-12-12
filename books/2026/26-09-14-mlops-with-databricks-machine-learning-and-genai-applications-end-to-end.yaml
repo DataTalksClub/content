@@ -17,6 +17,210 @@ links:
 start: 2026-09-14 00:00:00
 title: 'MLOps with Databricks: Machine Learning and GenAI Applications End to End'
 seo_title: "MLOps with Databricks by Maria Vechtomova — DataTalks.Club"
+archive:
+- name: Arjun
+  text: '&gt; Hi Maria Vechtomova  For a production system with thousands of inference requests per second,
+    how would you decide between Databricks Model Serving, a Kubernetes-based serving layer, and a dedicated
+    inference platform? What are the architectural factors you would evaluate beyond latency and cost?'
+  replies: []
+- name: Arjun
+  text: Hi Maria Vechtomova For an organization that already has a mature data platform on GCP—BigQuery,
+    GCS, Dataflow, Composer and Dataproc—but wants to introduce Databricks for ML and GenAI, what architecture
+    would you recommend? Which parts would you keep in the existing GCP platform and which capabilities
+    would you move into Databricks, and how would you avoid creating duplicate pipelines and governance?
+    Thank  you in advance...
+  replies: []
+- name: Maria Vechtomova
+  text: Databricks model serving supports thousands of requests per second - however, model must be logged
+    in MLflow and registered in Unity catalog to be able to serve - this is somewhat less flexible than
+    kubernetes-based
+  replies:
+  - name: Arjun
+    text: thank you Maria Vechtomova
+  - name: Au-Tomator
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+- name: Maria Vechtomova
+  text: if the rest of your infrastructure you need to connect to is on Kubernetes, and latency matters
+    - I would seriously consider Kubernetes as well
+  replies:
+  - name: Au-Tomator
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+- name: Maria Vechtomova
+  text: Arjun can you explain the reasoning behind introduction of Databricks for ML and GenAI? is there
+    anything already running on Databricks? are you planning to have Databricks on GCP?
+  replies:
+  - name: Arjun
+    text: 'Hi Maria Vechtomova At the moment, Databricks is not yet running as a major production platform
+      in our environment. We are evaluating it for ML and GenAI use cases, particularly to understand
+      whether it provides enough value over the existing GCP services to justify introducing another platform.
+
+      Our current data platform is primarily GCP-based, with BigQuery, GCS, Dataflow, Composer and Dataproc.
+      We are also considering Databricks on GCP, so my main interest is understanding where Databricks
+      adds value for ML/GenAI and how you would architect it alongside an existing GCP data platform without
+      unnecessarily duplicating capabilities.'
+  - name: Au-Tomator
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+  - name: Maria Vechtomova
+    text: Arjun it is quite tricky. For agents, I would probably stay on kubernetes - gives you more flexibility,
+      especially when everything is moving so fast. For ML workflows and simple LLM-based workflows, Databricks
+      offering is very mature. There is catalog federation between unity catalog and big query, so there
+      is no duplication.
+  - name: Maria Vechtomova
+    text: Arjun also, many customers find genie offering quite nice (it is a managed agent that allows
+      business users to talk to the data - which is a very common ask in enterprises)
+  - name: Arjun
+    text: thank you Maria Vechtomova
+- name: Udhay
+  text: Hi Maria Vechtomova , you are doing great work in this ML space, please keep contributing. I am
+    new to Data bricks and exploring, as far I can see it supports only three major cloud like AWS, gcp,
+    azure and dont support other cloud provider. What if our company uses cost effective cloud providers
+    who are not so famous like Neysa and want see how databricks can help here. How does this work, do
+    you have any idea? I know it will be a big process, because the databricks always try to observe the
+    cloud provider and take control of it. But instead of assuming by myself, want to check with experts
+    like you to get clear understanding. Thanks for your time and effort here.
+  replies:
+  - name: Maria Vechtomova
+    text: "Thanks :pray: \nUnfortunately there is no option to install Databricks on prem or in another\
+      \ cloud that is not supported"
+  - name: Udhay
+    text: 'Thanks for the reply :blush:'
+- name: Udhay
+  text: Hi Maria Vechtomova, for hybrid architecture where the feature engineering and model training
+    on cloud and deployment in on prem environment with bare metal kubernetes environment, we have to
+    use databricks on cloud and on prem mlflow in deployment. Do we have any other way to keep one UI
+    to track the model deployment and registry or is there any ways to sync these environment ?
+  replies:
+  - name: Maria Vechtomova
+    text: you could theoretically connect anything to mlflow running on databricks
+  - name: Maria Vechtomova
+    text: it is essentially free managed service
+  - name: Udhay
+    text: 'Okay thanks for the update :blush:'
+- name: Philip Diessner
+  text: 'Hey Maria Vechtomova, thanks for being here!
+
+    How was the writing process for you? How long it take altogether?'
+  replies: []
+- name: Philip Diessner
+  text: Databricks is quite prolific in adding new features to the platform; was there anything that changed
+    how final book turned out compared to the initial vision?
+  replies: []
+- name: Philip Diessner
+  text: Similarly, for LLMs lots of things are moving. Did that have any influence? And is Genie helpful
+    for the MLOPs side?
+  replies: []
+- name: Maria Vechtomova
+  text: 'it took 1,5 years to write - and I had a lot of content before I was starting. LLMOps chapters
+    I had to rewrite 4 times because of all the changes - indeed, a lot of features.
+
+
+    MLOps part did not change much - it is frozen in time, I would not change a thing there if I were
+    to write it again. LLMOps I would already change a bit - but it is mostly holding up :slightly_smiling_face:
+
+
+    Philip Diessner'
+  replies:
+  - name: Au-Tomator
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+  - name: Philip Diessner
+    text: 'Thanks for the insights:smile:'
+- name: Alex
+  text: 'Hi Maria! Thank you for taking the time to answer questions this week really grateful for the
+    chance. I haven''t started the book yet, but the walkthrough of a real-time ML application and an
+    LLM-based system end-to-end already looks like exactly the resource I need as I get started with Databricks.
+    I have two questions:
+
+    1. Since you''ve built MLOps frameworks with other tools before focusing on Databricks, how do you
+    personally think about vendor lock-in when recommending an all-in-one platform? Are there parts of
+    the stack like orchestration, feature engineering you''d still keep more portable ?
+
+    2. I have a low-volume LLM extraction task: pulling a transaction ID out of a messy free-text notes
+    field to resolve reconciliation cases, roughly a few hundred records a month, running once daily.
+    The catch is I usually only find out an extraction was wrong weeks later, when someone manually resolves
+    the case, so I don''t have labeled ground truth up front. Is there a practical way to monitor/evaluate
+    something like this in Databricks (Lakehouse Monitoring, MLflow eval), or do those tools mainly assume
+    you already have labels to check against?'
+  replies:
+  - name: Maria Vechtomova
+    text: '1. Vendor lock-in is really a never ending discussion :slightly_smiling_face: I would focus
+      on making the logic of the code as much platform agnostic as possible. The thing is, change is inevitable.
+      If you use open-source, they may just die - you do not know how long the tool will hold up. It happened
+      several times in my career. And good news migrations can be done faster today than ever before.
+      Feature engineering is my least favourite feature on Databricks, the rest is actually not too bad.
+
+      2. mlflow tracing sounds like the right approach for this. it allows adding evals later by either
+      human or agents - still needs some kind of interface (or you can use mlflow interface too)'
+  - name: Alex
+    text: thank you for your insight
+- name: nimeesha
+  text: 'Hi Maria!
+
+    Really interesting to read through your answers here. I’m still early in my MLOps learning, and a
+    couple of questions came up while thinking about a small application I’m currently working on.
+
+
+    1. For a relatively small ML use case with limited traffic and infrequent model changes, how much
+    of the full Databricks MLOps setup would you introduce from the beginning? Would you already put experiment
+    tracking, model registration, automated evaluation and deployment in place or simply start much lighter
+    and add those pieces as the application becomes more important?
+
+    2. And for a RAG/LLM application, if it performs well on the initial test cases but real users later
+    ask questions you didnt anticipate, how would you monitor that and decide which production examples
+    should become part of future evaluations? Is this something you would handle through MLflow tracing/evaluation
+    and continuously grow the eval set from the real usage?'
+  replies:
+  - name: Maria Vechtomova
+    text: 'nimeesha
+
+      1. I would go full on from the beginning; as it makes things easier down the road; and the effort
+      is not that big nowadays:
+
+      2. how it usually goes: you decide metircs to evaluate, and periodically evaluate a subset with
+      LLM judges; get also the same subset evaluated by humans. There will always be some examples that
+      look good according to metrics but are wrong because metrics do not account for certrain things
+      -> grow metrics; keep human in the loop'
+  - name: nimeesha
+    text: Thank you for your reply maria!
+- name: Ajai
+  text: 'Hi Maria,
+
+
+    Thanks for taking time to answer questions.
+
+
+    I would love to know more about the following:
+
+
+    First, project layout: how do you lay out a Databricks ML project in github, and where do you draw
+    the line between what''s versioned in the repo and what lives in Unity Catalog or MLflow?
+
+
+    Second, promotion: what does a professional dev to staging to prod transition look like in a large
+    enterprise on Azure Databricks in an ML context - assume I am deploying a model serving endpoint?
+    Do you promote the model artifact across environments or retrain in each one? What are the gates between
+    stages, who or what signs them off, and how do aliases and the UC model registry fit into that? I''m
+    also interested in how the plumbing differs across environments: service principals and permissions,
+    and how you keep prod data access out of dev without making dev useless.'
+  replies:
+  - name: Maria Vechtomova
+    text: 'Ajai
+
+      an example of project is the book repo: [github.com/mvechtomova/oreilly-mlops-with-databricks](https://github.com/mvechtomova/oreilly-mlops-with-databricks);
+      it is a pretty good one. What lives in the repo: deployment configs, targets, prompts. What lives
+      in UC: functions, models, tables, Unity gateway serving endpoints
+
+
+      about artifact promotion: depends; in the book I explain common patterns around permissions and
+      promotion (chapter 5)
+
+
+      in the simple setup, where retraining is cheap - no promotion of artifact; you retrain it in each
+      env if there is a code change related to model.
+
+
+      when it is not that cheap - promotion mechanism could be shared catalog (the recommendation you
+      can find is to copy artifact from one catalog to another in each env, I am not a fan of that - there
+      are other protection mechanisms you could implement, via aliases for example)'
 summary: 'MLOps engineers have to deal with a glut of tools and SaaS applications, not to mention technical
   debt clogging the system. Such complexity requires a comprehensive approach. The Databricks platform
   provides all the critical components for end-to-end MLOps and LLMOps in one place. This exhaustive book

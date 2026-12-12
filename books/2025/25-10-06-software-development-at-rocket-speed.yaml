@@ -11,6 +11,218 @@ links:
   text: Buy on Amazon
 start: 2025-10-06 00:00:00
 title: Software Development at Rocket Speed
+archive:
+- name: Yuri Golub
+  text: 'Hi Nikolay Smorchkov. I have not read your book, just looked at the TOC so maybe it was discussed
+    in the book.
+
+    A couple of things that come up from my ample prior experience, and I know there is no right answer,
+    but I would like to hear your opinion.
+
+
+    The first question is regarding AI. Recent years have changed things a lot. Before AI, you could have
+    a vision of what you want to build, but you either had to build it yourself or hire people to build
+    it, hence spending time and money. Now you can leverage AI to prototype a PoC within days (or hours!).
+    How has that changed your approach? Anyone can build a PoC now, so how do we make new products stand
+    out from the others?'
+  replies:
+  - name: Nikolay Smorchkov
+    text: 'Hi Yuri
+
+      There’re nice questions, by the way. Let me discuss them separately.'
+  - name: Nikolay Smorchkov
+    text: 'AI doesn’t change the approach provided in my book.
+
+
+      In this book I speak about many things about how you can boost software development and keep quality.
+      One thing is MVF, so called minimal viable feature, and how to specify it to achieve great results.
+      This approach doesn’t change at all even if you build your product with AI coding tools. More you
+      can find in the book.
+
+
+      Even more, the proper way to define MVF reduces the time you spend with GPT models trying to force
+      them to do what you need exactly. I highlighted the problem and explained the topic that AI can’t
+      build ‘something’ in this episode of my weekly podcast [https://open.spotify.com/episode/1zHHMYwjVVsXVkxo7FKWS7?si=VSXWPRUqTkGOo5XRLkKC4Q](https://open.spotify.com/episode/1zHHMYwjVVsXVkxo7FKWS7?si=VSXWPRUqTkGOo5XRLkKC4Q).
+
+
+      Only one thing that maybe changes is communication. If your team is a bunch of AI agents, you don’t
+      need to communicate until your product grows up and you need a team.'
+  - name: Yuri Golub
+    text: Thank you, I will definitely listen to it! The subject really appeals to me with all recent
+      one-person-vibecoded startups showing up here and there.
+- name: Yuri Golub
+  text: I am not sure how much the second question relates to your book but still. Imagine you are building
+    a startup. You have a great idea, you have some money just to get you to an MVP stage (or even a PoC
+    stage). So you find some potential customers who agree to try your product either for free or for
+    a fraction of the final price. But you need them, you value their feedback, but they start telling
+    you that what you do is not what they want. Are you going to change your product to fit their needs?
+    Or are you going to stick to your vision and try to convince them that they need what you have? (If
+    we change too much we don't know where we are going).
+  replies:
+  - name: Nikolay Smorchkov
+    text: 'It’s a very tricky question and the answer can be given only for a particular case where many
+      other factors are clear. Eg how much these potential customers will pay if they will, if they are
+      the right customers and so on.
+
+
+      On one hand, product development, as I explained in my book, is like a board game and sometimes
+      you need to make some steps back just because of the unfortunate situation you got. It’s okay.
+
+
+      On the other hand, why did you add features that customers don’t need? Did you make any market research,
+      did you discuss the prototype with those customers before you started to code? If not, then yeah,
+      maybe you are trying to solve a problem that does not exist.
+
+
+      I need more details to be able to help.'
+  - name: Yuri Golub
+    text: I can't disclose any private details of my current job unfortunately but we had a situation
+      where CEO just refused considerable investment in a favor of pushing our own agenda. I feel it was
+      more of a hunch than a calculated decision. But in our particular situation we were trying to introduce
+      AI somewhere where it wasn't present at the time and the customer turned out had not to realize
+      himself that it can bring more good for the business *but* in a long term. CEO was right to turn
+      the offer down at the time). I understand that market research is important except new market was
+      still developing at the time. Also I don't think it is directly related to the subject discussed
+      in the book. Thank you very much anyways for answering.
+- name: Kate Chen
+  text: 'Hi, Nikolay Smorchkov. i am wondering is there any difference between 2b (enterprise) and 2c
+    (consumer) when building the software.
+
+    assume i am in a startup building an AI agent to OCR pdf docs into vector database and chat with bot
+    about pdf docs. it could be 2b or 2c. the only feature is the chat. my understanding is that, the
+    MVP development is completely different. for 2c product, the UI is more important, for 2b product,
+    if it is reliable is more important.
+
+    take the AI agent for example, i can separate the product development into modules. data engineering
+    put pdfs into storage, OCR, dump into vector database, rag, agentic rag, chat UI, evaluation, monitoring.
+    which module is the most important for 2b product? and what is the most important for 2c product?
+    and also, which modules i could skip in MVP stage?
+
+    Thank you so much!'
+  replies:
+  - name: Nikolay Smorchkov
+    text: 'Hi Kate. There’re many things that make sense to highlight.
+
+
+      First of all, it doesn’t matter so much either for business or for private clients how good your
+      UI is if the product provides a killer feature. The fancy UI and user-friendly UX (by the way, that’s
+      not the same) provide additional value but don’t play the most important role.
+
+
+      Besides that, many businesses make a mistake by not spending enough resources on the back office
+      application. If you have a lot of employees working in your back office application and they spend
+      many hours there, then proper UX can save a huge amount of money.'
+  - name: Nikolay Smorchkov
+    text: Second, the level of importance for reliability should be defined not by the type of customer
+      but rather by the criticality of your service. Like the emergency call must be available for everyone
+      and immediately, it doesn’t matter who dials, a big tech company or a guy from the corner coffee
+      shop.
+  - name: Nikolay Smorchkov
+    text: Now let’s discuss how to approach the development of your product. According to the MVF methodology
+      described in my book and your description, I’d suggest delivering first only the thing required
+      to be able to use the product. So maybe you don’t need to have storage first and do OCR on the fly.
+      Same with evaluation. It can be done later, or for the first touch, you don’t need to develop a
+      user interface. Monitoring can be done via common tools and command line until you have only a couple
+      of customers who pay. You can’t avoid the implementation of vector DB, RAG, and chat because they’re
+      the core of your product.
+  - name: Nikolay Smorchkov
+    text: 'In my opinion, there’s no huge difference between business and private clients. Just off the
+      top of my mind, the business client may need a more secure and more detailed access level, but I
+      guess it doesn’t belong to an MVP.
+
+
+      One more thing that may make a difference is payments. Maybe you want to ensure that you get your
+      pay and force private clients to pay upfront, while business clients may have a contract and pay
+      by usage. This depends on the country and people’s culture.'
+  - name: Nikolay Smorchkov
+    text: 'Besides that, I’ll publish soon an episode of my podcast that defines the tech stack of your
+      product. Subscribe to be updated: [https://open.spotify.com/show/7irXoJC0JaOaf8V40ThiB3?si=izHE86SsScCzYnOIvn_pGg](https://open.spotify.com/show/7irXoJC0JaOaf8V40ThiB3?si=izHE86SsScCzYnOIvn_pGg)'
+  - name: Kate Chen
+    text: 'Thank you for your response — very insightful! I’m looking forward to listening to the podcast.
+      I browsed through the episodes and already found several I really like.
+
+      I’m especially interested in ''KPIs that actually matter''. As a former data analyst, one thing
+      that really surprised me was how much KPIs are influenced by politics. For example, if the CFO complains
+      that the new customers brought in by Sales aren’t good quality, it becomes a political challenge
+      to adjust the Sales KPIs — especially in a startup where Sales is powerful and changes could affect
+      their compensation.
+
+      That’s why I believe it’s so important to set the right KPIs from the very beginning.'
+- name: Budianto
+  text: Hi, Nikolay Smorchkov, what are the most effective practices for maintaining software quality
+    during both the development phase and after deployment?
+  replies:
+  - name: Nikolay Smorchkov
+    text: 'Nice point Tom. The quality of software is not only the testing quality during the development
+      phase but the maintenance plays a crucial role. In my book you can find a whole chapter about maintenance,
+      why it is important and how to do it right.
+
+
+      The difference is what will ensure the quality of software. For the development phase you will use
+      such tools and approaches like proper business requirements, coding tools like linters and static
+      analyzers, testing and so on.
+
+
+      After your coding activities are done, you should use other tools and processes. They include deployment
+      which reduces downtime, proper infrastructure made in a right way (tag IaC), monitoring which allows
+      you to have minimal MTBF and MTTR, and the proper structure of the team to fix bugs.
+
+
+      More details you can find in my book and in my podcast. I already published some episodes which
+      explain topics mentioned above: [https://open.spotify.com/show/7irXoJC0JaOaf8V40ThiB3?si=XqnidPQCQCmzNse4T9GnYQ](https://open.spotify.com/show/7irXoJC0JaOaf8V40ThiB3?si=XqnidPQCQCmzNse4T9GnYQ)'
+- name: Isa D
+  text: 'Hi Nikolay Smorchkov,  the title of your book _*Software Development at Rocket Speed*_ reflects
+    what I am doing, I am developing a product at _*rocket speed*_. For context, I am working at a pre-seed
+    startup, we are on the incubation stage and we are currently onboarding beta testers. Working with
+    beta testers are quite tricky – it''s good since we get feedback early on especially on how the market
+    will be receptive to our product. Though it comes with a downside in our case as our beta testers
+    are paying customers since we asked for minimal fee to support their infrastructure needs, now some
+    of their needs are beyond of what we plan to cater and seems extensive customization.
+
+
+    Now the question is: is that a noise or a potential feature we can look into and integrate in the
+    future? How do you balance these things – building a product that stays true to your vision but also
+    serve and has an impact on the customer''s needs?'
+  replies:
+  - name: Isa D
+    text: I'm quite curious if we are slowly drifting. We aim to cater B2B SaaS, right now we are dealing
+      with customers from the real estate industry.
+  - name: Kate Chen
+    text: May I ask what kind of product your startup is building? Is it focused on commercial or residential
+      real estate? I’m helping a startup that’s also building SaaS for the commercial real estate industry,
+      so I’d love to learn more about what you’re doing.
+  - name: Nikolay Smorchkov
+    text: 'Hi Isa. Thanks for the question.
+
+
+      Look, if your vision doesn’t match the client’s needs, either these are not your clients or your
+      vision is wrong. Because you build a product that should be profitable and clients are the ones
+      who pay.
+
+
+      I wrote in the book how to deliver quickly what the client needs or how to test a hypothesis. I
+      provide a special approach for that, called MVF (minimum viable feature) — fast deliver your idea
+      and test if it’s worth spending minimal resources. Details you can find in the book. This approach
+      helps you to find a balance between development costs, quality, and TTM.
+
+
+      Nevertheless, I can give you advice. One of the quickest ways to find out if it’s noise or a valuable
+      feature is to ask your client how much they are ready to pay for this feature. If they’re not ready
+      to pay, maybe this is not what you need to urgently implement.'
+  - name: Isa D
+    text: 'Kate Chen we are doing an agentic AI for the pre-sales funnel for B2B SaaS. You can learn more
+      here: [conversiv.io](http://conversiv.io)'
+  - name: Isa D
+    text: 'Nikolay Smorchkov Thank you! Yeah we really need to find the balance between dev cost/opex,
+      quality and TTM.
+
+      Most of our clients are willing to pay since we focus on SEA (Southeast Asia region) and they want
+      to save costs in the long run. With your thoughts, I believe this could be a good sign.
+
+      We have incubation advisers who have expertise in tech, SaaS, and GTM and they also have proposed
+      a templated solution for each industry. Our team was thinking of just doing a one-size-fits-all
+      solution for all industries. Maybe this is the good thing of joining an incubation program, it helps
+      us validate and reiterate.'
 summary: This book is a comprehensive and practical guide designed to help entrepreneurs, startup founders,
   and tech managers create high-quality IT products quickly and efficiently. Written in an accessible
   yet deeply insightful style, the book walks readers through the complete software development lifecycle,

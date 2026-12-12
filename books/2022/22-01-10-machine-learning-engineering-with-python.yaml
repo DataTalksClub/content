@@ -13,6 +13,681 @@ links:
   link: https://www.packtpub.com/product/machine-learning-engineering-with-python/9781801079259
 - text: Amazon
   link: https://www.amazon.co.uk/Machine-Learning-Engineering-Python-production-ebook/dp/B09CHHK2RJ
+archive:
+- name: Alexey Grigorev
+  text: I didn't get a confirmation from the author for this week, but we'll have something next week!
+  replies:
+  - name: Varun Nayyar
+    text: 'Why not call someone back again? If possible?:thinking_face: Maybe some people can get their
+      questions in now in case they were not able to get it before.'
+- name: Andrew McMahon
+  text: 'Hi all, very excited to be here and looking forward to your questions! I will on and off intermittently
+    through the day and for a bit tonight (UK time). Fire away! :slightly_smiling_face:'
+  replies: []
+- name: Kwang Yang Chia
+  text: 'Hi Andrew McMahon! Appreciate your time to answer some questions. I have two questions:
+
+
+    1. I''m aware that Kubernetes is quite prevalent in the industry - but what would be the point whereby
+    you would call yourself "proficient" in Kubernetes?'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi! Good questions.
+
+
+      1. I think about this the same way I think about proficiency with any technology - when are you
+      able to build something ''useful'' (or that you can at least see as solving a problem you might
+      encounter)? Even going through a few online tutorials absolutely get''s you up to what I''d call
+      ''proficient'' really fast. In particular for K8s you''re thinking of things like provisioning of
+      clusters (first manually then using infrastructure-as-code tools like Terraform or AWS Cloud formation),
+      them onto different ways of configuring the clusters, then of course onto deploying an application
+      in them (a simple web app or something to get started). I''d really recommend this book [https://www.packtpub.com/product/kubernetes-in-production-best-practices/9781800202450](https://www.packtpub.com/product/kubernetes-in-production-best-practices/9781800202450)
+      - this is also super useful [https://github.com/aws-samples/aws-workshop-for-kubernetes](https://github.com/aws-samples/aws-workshop-for-kubernetes)'
+- name: Kwang Yang Chia
+  text: '2. For a budding Machine Learning Engineer, are there any tools that you think would be most
+    beneficial to learn (and in what ways)?
+
+
+    Once again, thank you for your time!'
+  replies:
+  - name: Andrew McMahon
+    text: 'So for me, the key thing that helps you differentiate yourself as an MLE over a data scientist
+      (for example) is the focus on and understanding of software development and devops practice (first)
+      and then onto MLOps implementation. So a big thing for me is sharpening up your software development,
+      are you comfortable with things like unit testing, regression testing, integration testing and what
+      they mean? Do you understand what a typical route-to-live looks like (dev -&gt; pre-live/test -&gt;
+      production environments) etc? You can then move onto items like CI/CD for automating your code builds
+      and deployments. On the ML side it''s definitely important to start building some knowledge of the
+      MLOps tooling available (MLFlow, Seldon, etc) and start playing with using that for managing models
+      and monitoring their performance. If you add into this mix some understanding of how to deploy your
+      models on the cloud (for AWS things like Sagemaker, Lambda, EKS etc), then you''re doing very well!
+
+
+      For me it''s all about building - just get started, keep everything you''re doing in your github
+      and before you know it you''ll have a really strong portfolio of work!'
+  - name: Kwang Yang Chia
+    text: 'Thank you for your well thought out responses! :smile:'
+- name: Alvaro Budria
+  text: 'Hi Andrew McMahon,
+
+    I am currently a Data Scientist, lately I''ve become more interested in moving towards a more SWE-type
+    role, and MLE seems to be it. What are the specific differences between DS and MLE? Could I use your
+    book to go trough my transition from DS to MLE?'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Alvaro,
+
+
+      It''s a great question and I don''t think there is a standard answer so I''ll give my view. For
+      me it''s just a question of focus. In my view, data science in your project is all about translating
+      the business requirements into a data problem, building and validating the model(s)  that solve
+      the problem and then sharing with your stakeholders the evidence that it does indeed solve the problem!
+      MLE is then about taking those models and building a solution around them that doesn''t just solve
+      this problem at the prototype/ad-hoc level but repeatably, robustly and at scale. So that''s when
+      it''s really about bringing everything together on the question of orchestrating the model (batch
+      vs real-time vs streaming vs event-driven vs API), running it at the ''real'' data scale (how many
+      records, do you have latency requirements, do you have to scale up horizontally with more and more
+      clusters etc?), and then integrating with other systems (where does your input come from/output
+      go to)? Like you mention alot of that relates to software engineering practices.
+
+
+      Re: using the book! Absolutely, it was literally written for you! The audience I aimed at was data
+      scientists wanting to learn more engineering and software engineers wanting to learn more ML. So
+      it''s written for someone in your position!'
+- name: Aayush
+  text: 'Hello Andrew McMahon recently saw your talk on the mlops community channel. Really loved the
+    Just Build It philosophy!
+
+    Being currently into the process of putting our first set of ML models into production, I realise
+    how big of a challenge it is. What according to you is the major reason why putting models into production
+    seems like such a big challenge? Is it a skill issue - where Data Scientists are not skilled enough
+    to put their own models into production and thus requiring specialised help from MLE or do you think
+    it is a tooling issue - with not enough high level plug and play tools available that make productionization
+    of models an extremely easy task?
+
+    Thanks for your time and good luck with your book.'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Aayush, thank you very much glad you enjoyed the talk! I love this question. I think it
+      definitely depends on the specific team and circumstances (could be either of these) but in my experience
+      a big part of it is teams not sure how to proceed. In this case it''s all about breaking down the
+      problem, starting simple and then bootstrapping more and more complex deployments on top of this
+      (like I mentioned in that talk).
+
+
+      I think it can only help to have someone with a bit more engineering in your team if you think that''s
+      a gap, but it could also be something that people in your team could pick up. Also, nothing wrong
+      with starting with a PaaS (platform as a service) solution to get started and then gradually move
+      to something where you have more and more control. So Databricks, Azure ML Studio, Sagemaker etc.
+      That''s very like what you''ve said about providing high level plug and play - I always think there''s
+      nothing wrong with starting there and making a change when you realise it''s too expensive/providing
+      not enough control!
+
+
+      Final point - I think production sounds really scary for people, especially if they are new to it.
+      Sometimes it can help for people just to learn that production is not scary and it''s just an environment
+      where we''re going to run everything! Hope that helps?'
+- name: Matthew Emerick
+  text: "Hey, Andrew McMahon! Thanks for doing this. \nHow easy is it to work through your book's examples\
+    \ for someone with limited time and energy? I'm currently substitute teaching while looking for work\
+    \ and have a toddler at home."
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Matthew, not at all glad to be here. Great question, I started the book 1 month after I
+      started a new job and 3 months after my son was born so I feel your pain (although I wasn''t teaching
+      so that sounds hard)!
+
+
+      You can definitely work through the examples piece by piece, I''ve written them out so that they
+      are explained in detail at each step (as I need that when I follow tutorials!). So, you could feasibly
+      do some of the example, stop and come back to it.
+
+
+      All the code and examples are here as well [https://github.com/PacktPublishing/Machine-Learning-Engineering-with-Python](https://github.com/PacktPublishing/Machine-Learning-Engineering-with-Python)
+      (chapter 8 code seems to have gone but I''m fixing that this week).
+
+
+      As a side note, I definitely found I could only do some work on the book in the few hours after
+      my son went to sleep (as he wasn''t a great sleeper), so we got him down, I went and did a bit for
+      an hour or two, then watched some TV with my significant other before crashing to bed. Even doing
+      that with examples once a week will still mean you''re learning alot! For me, consistency is key
+      (but you probably already know that!!!)'
+  - name: Andrew McMahon
+    text: quick additional note - definitely spend the time doing the setup steps in chapter 2, this helps
+      everything else go a lot smoother.
+- name: Eunice
+  text: 'Hello Andrew McMahon, thank you very much for doing this.
+
+    I am currently a Data Engineer with also Data Science experience. What are the main common skills
+    between a Data Engineer and ML Engineer?
+
+    And what does it differ between these two positions?'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Eunice, not at all thanks for asking an interesting question! I think that there can be
+      overlap in some pieces - for example both data engineers and ml engineers (in my opinion) should
+      both be using good software development techniques like unit testing, CI/CD, object oriented programming
+      or functional programming, things like that. They both obviously also have to have expertise in
+      data centric tech (databases, blog storage, spark, hadoop ...).
+
+
+      Where they differ is probably in where they focus their efforts. For me data engineers'' main output
+      is on building very robust and scalable pipelines that take your data, transform it and surface
+      it appropriately (obviously so many steps under that but that''s the high level!). For an ML engineer
+      the main output is pipelines that take data (often the output of the data engineering pipelines)
+      and run it through a model before surfacing it appropriately. So you can clearly see there''s a
+      lot of overlap! That bit in the middle is where the biggest differences are. Where a data engineer
+      will often think about how to make transformations, joins, queries very efficient and try and ensure
+      a stable data model, the ml engineer will focus more on things like ensuring the model performs
+      inference efficiently, that the feature transformations steps are performed consistently, that the
+      results of the model are being validated consistently.
+
+
+      Chapter 1 of my book has subsections on explaining how I see the roles of data scientist, data engineer
+      and ml engineer complementing one another, but I think the above captures most of it!'
+  - name: Eunice
+    text: Thank you so much! What a clever answer!
+- name: Varun Nayyar
+  text: "Hey Andrew McMahon. Welcome and thanks for being here.\nI'm from a non tech background but my\
+    \ interests are inclined towards data. I underwent training as a data scientist but now finding it\
+    \ to be less interesting when compared to other fields such as data engineering and MLOps. What are\
+    \ the minimum technical qualification do i need to possess from the software engineering side of things\
+    \ to function well in data oriented roles like a ML engineer? Is there some overlap of concepts in\
+    \ ml engineering and data engineering so that I can keep my options open and prepare for both roles\
+    \ if I wish to make a switch in the future?\nFinally could you highlight the major differences between\
+    \ ML engineering and MLOps because there seems to be no distinct difference among them as per many\
+    \ but an experts opinion would be helpful.\nAll the best for your book! \nHope I could grab a e-copy\
+    \ of your work."
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Varun, thanks very much, glad to be here.
+
+
+      To be honest, I never like to think too much in terms of qualifications - as a hiring manager I
+      always want to know ''what can you do?'' rather than ''what training have you attended?'', so don''t
+      worry about qualifications in the software space too much. I think the main things to try and pick
+      up on are covered in this talk I gave recently [https://youtu.be/l1uhE9fEfo8](https://youtu.be/l1uhE9fEfo8).
+      In a nutshell, it always helps to work on: 1) good programming and basic software development technique
+      (so good syntax, clean module names, good packaging practice, writing good unit tests, understanding
+      object orientated and functional programming, environment management, good version control practices
+      like GitFlow Workflow) 2) understand more DevOps techniques and skills (CI/CD is a big one, infrastructure
+      as code, configuration of packages, pipelines and environments using YAML) then onto 3) MLOps type
+      stuff (model management and model version control tools like MLFlow, model monitoring with toolsets
+      like Seldon and then model swap out practices like A/B testing). All of these are relatively straightforward
+      to understand and start with but cover most of the space!
+
+
+      The overlap between DE and ML eng is covered quite nicely to Eunice''s question above as well so
+      I''d recommend having a quick read at that [https://datatalks-club.slack.com/archives/C01H403LKG8/p1642425369044600?thread_ts=1642422479.043000&amp;cid=C01H403LKG8](https://datatalks-club.slack.com/archives/C01H403LKG8/p1642425369044600?thread_ts=1642422479.043000&amp;cid=C01H403LKG8).  There
+      definitely is an overlap when it comes to the building of scalable pipelines and of using robust
+      software development practices, the difference is in the focus (creating stable data resources as
+      a data engineer and creating stable ML inference pipelines as an ML engineer).
+
+
+      The difference between ML eng and ML Ops to me is like the diff between software engineering and
+      devops (I also talk about that in the first few slides of that talk below). I.e ML eng to me is
+      the practice of building the pipelines that go to production but MLOps is about managing the entire
+      end-to-end lifecycle of your ml based solutions. ML eng is part of MLOps in my opinion, but I agree
+      they get used interchangably. I just always think ''if I wasn''t using this ML would I call this
+      piece software engineering or devops'' and that usually helps!
+
+
+      Thanks for your kind words on the book and for your question Varun :)'
+  - name: Varun Nayyar
+    text: "Thanks for taking out the time to write a detailed response. \nYou covered everything.\nThanks\
+      \ and good luck!"
+- name: Tony Gunawan
+  text: 'Hi, Andrew McMahon. Thank you for being here. I am a data engineer in my current workplace, and
+    just want to ask: You said before from the previous posts that so many overlapping between data engineer
+    and data scientist,
+
+
+    so I wonder if both of the roles need  to know and understand deeply technically from building the
+    data pipeline and make a proper and scalable engine for the model?'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Tony,
+
+
+      Yes exactly - both data engineers and ML engineers (or data scientists doing ML engineering) need
+      to be able to build robust pipelines using good software development practices and also the right
+      tools. The scalability aspect is interesting as it can often be quite different for the DE and ML
+      pipelines in the same product (or it can be very similar). For example, the DE pipelines may need
+      to process 10s of millions of records with heavy transformations in a batch each day using Spark
+      to  efficiently create a training data set for the model pipelines. The model training pipeline
+      may then not need to scale as aggressively so doesn''t use spark - and then the ML inference pipeline
+      might sit behind a REST api and so be request driven, where scaling means using load balancers and
+      kubernetes to scale up the instances of the web app hosting the model. Already you can see that
+      the different engineers in the team are thinking about the same question (''scalability'') but in
+      a variety of different ways! So it does often depend on what you''re trying to do, but there is
+      indeed overlap.
+
+
+      Hope this helps!'
+- name: Tony Gunawan
+  text: 2. Is your book could easily be understood by people from data engineering background and is there
+    any prerequisites that need to be prepared from knowledge side before read your book? Thank you in
+    advance!
+  replies:
+  - name: Andrew McMahon
+    text: Definitely, I don't really assume too much just an intermediate knowledge of Python. I take
+      the reader through everything I think is important from writing good Python to the development process
+      and setup before moving onto more advanced topics on scaling, model management, deployment options
+      and architectures etc. I try to give the reader the tools they need to go and build things right
+      away, and also to keep building on their knowledge with further study, so I try not to assume too
+      much background!
+  - name: Tony Gunawan
+    text: Great. Now I am really interested to read the book and apply it to my real use cases. Thank
+      you so much for the detailed and cleared answers, Andrew. Cheers!
+- name: vinay varma
+  text: Hello Andrew McMahon I have looked through your book. It seems there are many tools to do the
+    same job (monitoring tools, orchestration tools etc). I am trained in CS and ML theory currently doing
+    my masters. I would like to prepare for ML engineering roles. Does the choice of tools I know impact
+    job prospects ? I see that the book used MLFLOW, AirFlow. But I previously played with MetaFlow. Any
+    thoughts or suggestions would be greatly useful.
+  replies:
+  - name: Andrew McMahon
+    text: 'HI Vinay, thank you for supporting the book! Best of luck with your Masters and really glad
+      you are considering ML engineering roles. I think that the exact tool is not important, it''s more
+      important you understand the *processes* you need to build around the tools and what they are all
+      used for. So, for example, you may use MLFlow or another model management tool but they key thing
+      is that you understand why and how you need to tag models as production ready, what metrics you
+      should be logging and tracking in experiments, how to do swap out logic (a/b tests, champion-challenger
+      etc). Similarly with orchestration whether you use airflow or metaflow (I know this does other stuff)
+      is not too important, it''s just important you understand what these tools do and how to incorporate
+      that into your solution.
+
+
+      There are some basic tools that almost every data role needs IMO (sql, spark, Python/Scala) but
+      specific tooling can often be swapped in and out. And appreciating that can make you a very good
+      asset for a team! I''ve worked with a different stack in every job I''ve been in, but each time
+      I''ve been able to show that no matter the tool it can be hooked into good solutions and good ways
+      of working.
+
+
+      Hope that helps?'
+- name: Abdullah
+  text: Hi Andrew McMahon  I am looking forward to read your book. I am a data engineer but recently I
+    have been learning ML with pandas and scikit, thanks to Alexey Grigorev for  ml bookcamp book that
+    I am reading. Can you please advise if I should stay with spark ML and koalas instead. Thanks.
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Abdullah, thank you very much for supporting and glad to hear you have been doing the ml
+      bootcamp! I would only say that the more tools you get experience of the better, as you''ll be able
+      to see what can do what and when to swap them in and out as your progress (see my answer to Vinay
+      [https://datatalks-club.slack.com/archives/C01H403LKG8/p1642439384077300](https://datatalks-club.slack.com/archives/C01H403LKG8/p1642439384077300)).
+
+
+      Pandas and scikit-learn are the goto tools for data scientists so definitely good to have them in
+      your toolbag. Learning to use Spark ML is a great asset because the models you write will be natively
+      distributed (but the algorithms available can be limited). A way around this limit is to learn to
+      use pandas_udfs and then you can wrap any serial python code that uses pandas (within reason) inside
+      a udf that is then distrubuted as well (I love this pattern). Koalas is nice but I''ve only used
+      it intermittently, it''s a nice way to go straight from your pandas syntax to distributed work without
+      the need for udfs.
+
+
+      In a nutshell, learning a new tool is never a waste of time if it can integrate with most stacks
+      and is well supported (i.e not someone''s notebook from github that they''ll never maintain). Then
+      as long as you know how to use it effectively and the processes to build around it you''ll be fine!'
+  - name: Abdullah
+    text: Thanks so much  Andrew McMahon for the valuable suggestions. I got it. We need to know  the
+      process and concepts no matter what tools we use. The more tools we practice the better.
+  - name: Andrew McMahon
+    text: Exactly, I think you're already in a good place!
+- name: Kamal
+  text: 'Hello, Andrew McMahon thanks for sharing your knowledge here.
+
+    I’m a CS student, I had just finished ml zoomcamp thanks to Alexey Grigorev and now I want to learn
+    more about orchestration tools and how use them with ML.
+
+    I had actually learned during the course a lot of new concepts and technologies and I want to learn
+    more from you, thanks.'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Twixii, not at all glad to be here! Really great to hear you''ve done the ml zoomcamp and
+      are interested in learning more. Not sure what''s covered in the zoomcamp but for me I love doing
+      scheduled orchestration work with Airflow. It''s open source, it''s easy to get started and it''s
+      extremely flexible. Chapter 5 of the book covers using ''Managed Workflows with Apache Airflow''
+      (MWAA) on AWS as well, which is great if you are willing to pay for the environment being up and
+      running all the time (warning: this can get expensive!). It manages the infrastructure for you though
+      which can make things a bit easier.
+
+
+      If you want to go towards event driven orchestration then it is always useful to get Apache Kafka
+      under your belt and start to build out some basic fluency with subscribing to and publishing to
+      topics to trigger workloads. Here''s a fun example reading in events with Tensorflow-IO with Kafka
+      [https://www.tensorflow.org/io/tutorials/kafka](https://www.tensorflow.org/io/tutorials/kafka)
+
+
+      In terms of using Airflow (or any orchestration tool) with ML the key thing for me is to isolate
+      the processes you want to orchestrate and think about how the orchestration is actually really separate
+      from these. For example, in a typical ML model you may need a few processes like:
+
+
+      1. Train the model (say you want to do this on a weekly schedule)
+
+      2. Run some diagnostics/monitoring on the model (you may want to do this on a daily schedule)
+
+      3. Run batch inference using the model (you may have to do this on a daily schedule too).
+
+      You can then already start to see how the DAGs you define in Airflow could either be split into
+      weekly and daily DAGs or DAGs for each of these processes (each processes may have lots of sub-steps
+      so the DAGs can still be complicated). Then, for me, it''s important to modularise the steps in
+      your processes as much as possible (i.e have a series of simple steps in your DAG that is very cleanly
+      documented, easy to understand and easy to debug, rather than one or two hugely complex steps that
+      the DAG is triggering).
+
+      Finally, I would probably say that AIrflow has a a lot of operater types that vary from generic
+      (bash_operator, python_operator etc) to quite specific (s3_to_hive_operator for example). Use these
+      operator types to your advantage and don''t be afraid to play around with what works best.
+
+
+      Hope that helps!'
+  - name: Kamal
+    text: 'Thank you Andrew McMahon so much for this detailed answer. :heart:
+
+      I had seen the content of the book,  really good and promising.
+
+      I had also another question, Is ML training process related to the deployment process i.e. do they
+      dependent on each other some how?
+
+      Thanks in advance. :pray:'
+  - name: Andrew McMahon
+    text: You're very welcome. I would say that if you can seperate them that is better, but for cases
+      like unsupervised models they can't be seperated. Assume you have a supervised model for now though,
+      it's first of all important that you can train on the same type of data you will see at inference
+      time, so it's important to have access to that same 'production' data, which links them together.
+      You also have to make sure that any model you train can successfully be pushed into the production
+      inferencing set up, whether that's in a container or a web app or a hosted ML platform pipeline.
+      So there's another connection. Finally, you might even want to do your training automatically in
+      production as well, so you will have a training pipeline you need to deploy to production! To answer
+      your original question though it does help to think of training , inference/prediction and deployment
+      as separate processes. Ok they link together but separate them in your head as different pieces
+      of the whole and then you can work out what you need to do in each case. I always say start small
+      and then build it up - like lego!
+- name: doyin
+  text: 'Hi Andrew McMahon
+
+    I’m currently a data scientist and a machine learning enthusiast. What better algorithm will you recommend
+    for production process and what are the role of ML engineers in bussiness? Thanks in advance'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Elizabeth, nice to speak to you. This is a tough question - in general I wouldn''t want
+      to say a specific algorithm works better in production, it is so dependent on the use case!
+
+
+      One thing I will say however is that I am a really big fan of building your solution out with *simple*
+      models (first anyway) so that you can get relatively stable and understood performance consistently
+      in production. For example, if I can solve a problem equally well with a multivariate polynomial
+      regression or a neural network (even if it is only a few layers deep) I would personally go for
+      the regression. It''s easier to explain to stakeholders, the relationship between features and result
+      is more intuitive and training time is probably a lot less. This is not to say do not use complex
+      models, but always see how far you can get with simple models first (this is also important for
+      creating baseline performance in your project, which you need if you want to show that what you
+      are doing later in the project is actually an improvement!). It''s also important that you understand
+      where some models (even simple ones) are maybe ill suited to the particular problem. A great example
+      is that random forest regression is often very performant in a lot of problems, but random forests
+      can''t extrapolate out of sample - so if that''s something you likely need a linear regression (or
+      SVM regression or something else) will likely be better.
+
+
+      On the role of ML engineers in business - I like to think of ML engineers as bridging this ''chasm''
+      between idea and production. I talk about this in my MLOps community talk here [https://youtu.be/l1uhE9fEfo8?t=671](https://youtu.be/l1uhE9fEfo8?t=671).
+      In that view, the objective of an ml engineer is to take the data scientists models (or models they
+      have built themselves or ideally with the data scientists) and help build the surrounding system
+      that hosts the training, inference and mlops pipelines in production. They are there to help bring
+      software engineering to machine learning. That way they can help build robust and scalable software
+      products with machine learning in them, and that''s it I think!'
+  - name: doyin
+    text: Great! Thanks Andrew McMahon for the clarifying answers
+- name: serdar
+  text: 'Hey. I bought and returned this book: Hands-On Machine Learning with Scikit-Learn, Keras, and
+    TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems [https://www.amazon.com/dp/1492032646/ref=cm_sw_r_cp_api_glt_i_XYVY93GJY26SYRDMWGEY?_encoding=UTF8&amp;psc=1](https://www.amazon.com/dp/1492032646/ref=cm_sw_r_cp_api_glt_i_XYVY93GJY26SYRDMWGEY?_encoding=UTF8&amp;psc=1)
+
+    As a newcomer to the area and a bootcamp participant above book did not give too much of an insight
+    on the for instance ML algorithms. It was not for me. Do you mind sharing some insights from your
+    book and if you could suggest it to someone who wants to dig deeper into the fundamental areas of
+    ML? Thank you'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Serdar, that''s a shame you don''t like that book! I have an earlier version and loved it.
+      It sounds to me like you perhaps want something a bit more theoretical on the underlying basis of
+      the algorithms?
+
+
+      In which case I would recommend some of these:
+
+
+      • [https://www.amazon.co.uk/Machine-Learning-Probabilistic-Perspective-Computation/dp/0262018020](https://www.amazon.co.uk/Machine-Learning-Probabilistic-Perspective-Computation/dp/0262018020)
+
+      • [https://www.amazon.co.uk/Bayesian-Reasoning-Machine-Learning-Barber/dp/0521518148](https://www.amazon.co.uk/Bayesian-Reasoning-Machine-Learning-Barber/dp/0521518148)
+
+      • [https://www.amazon.co.uk/Machine-Learning-Applied-Mathematics-Introduction/dp/1916081606](https://www.amazon.co.uk/Machine-Learning-Applied-Mathematics-Introduction/dp/1916081606)
+
+      • [https://www.amazon.co.uk/Artificial-Intelligence-Engines-Introduction-Mathematics/dp/0956372813](https://www.amazon.co.uk/Artificial-Intelligence-Engines-Introduction-Mathematics/dp/0956372813)
+
+      Apologies if this is not what you are after (or if you have already read them all!)
+
+
+      I think my book is very much not about the details of ML algorithms, I only point the reader to
+      some points and have way less detail on this than even Geron''s book (which you already didn''t
+      like!). My book is more focussed on helping build out software solutions that have ML in them, rather
+      than a deep dive into the algorithms and theory. So it''s probably not useful for that! If you want
+      to look into the fundamentals of ML algorithms I''d recommend the books above - hope that helps!'
+  - name: serdar
+    text: Thank you so much for the suggestions! Will definitely check them out. I think since I am new
+      to all of these I guess I am tryint to understand the concepts better. Thank you also for the great
+      information about your book. Once I have the confidence will definitely check it out!
+- name: Florian Aspart
+  text: 'Hi Andrew McMahon,
+
+
+    looking at the content of the book, very promising!
+
+
+    Lots of companies are still struggling with deploying ML models into production.
+
+    Do you think this is a problem with existing frameworks, which should further evolve to facilitate
+    the adoption of ML engineering best practices? Or the problem lies more in the lack of understanding
+    of the pitfalls of ML models deployment?
+
+
+    Overall, ML Engineering is a pretty new field. Do you think it is close to maturity or it still has
+    a long way to go? If the latter, in which direction do you see it evolving?'
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Florian, thank you very much. I love this question, it''s something I think about all the
+      time. So I think there is definitely a gap in understanding in most organisations and teams around
+      what we want to do. I think it''s good to simplify it and sometimes just say "it''s exactly like
+      deploying software solutions, but now there''s this thing called a model that needs data fed in,
+      needs to be monitored for performance degradataion and needs to be retrained/recalibrated once in
+      a while". Then it can sometimes seem less scary to people.
+
+
+      There is also, in my opinion, a long way to go in terms of really nailing down the processes you
+      need to implement for a succesful ML solution. I cover this in Chapters 2 and 3 of the book - I
+      like to always think quite high level then drill down later. To my mind you have training pipelines,
+      inference pipelines, monitoring pipelines and then logic for model management. Add in your infrastructure
+      and tooling choices and you''re done. Now, that hides a lot of complexity, but it''s a great place
+      to start. I think sometimes people can make it too complicated to start with, or worry too much
+      about picking the perfect tool and then they never get started.
+
+
+      So I think it''s a bit of both of what you say and some other things. The way to tackle all of this
+      in my opinion is just start very simple and gradually increase the complexity, which is what I spoke
+      about here [https://youtu.be/l1uhE9fEfo8](https://youtu.be/l1uhE9fEfo8) and here [https://youtu.be/SL0XRSA7Zy0](https://youtu.be/SL0XRSA7Zy0).
+
+
+      I also really like the question on maturity. I think that ML engineering is really the marriage
+      of two relatively mature disciplines, software engineering and data science. The confusion comes
+      in because of the above points and then also because there can easily be a skills gap when people
+      look for ''unicorns'' that know everything about both (unrealistic). Far better, in my opinion,
+      is exposing data scientists to more software engineering and exposing software engineers to more
+      data science and blending that together in your team. This is what I try and do in the book, to
+      try and show people in each of these ''camps'' that ML engineering (and MLOps) is not scary, it''s
+      just the natural extension of what you''ve been doing in this space.
+
+
+      In terms of direction - I believe we will see that teams you can build robust mlengineering/mlops
+      processes (not select the best tools necessarily, but build the best internal processes) will be
+      the ones that see huge rewards from their models. Alot of the usual suspects (Facebook, netflix,
+      amazon, google, etc) have already been doing this for years, but companies in all domains now have
+      a huge opprtunity to catchup as all of this becomes democratised. We should also hopefully start
+      to see standard practice emerge and a better understanding of what ''good'' looks like. That''s
+      what I hope my book contributes a small piece to.
+
+
+      Great questions and hope that was useful!'
+  - name: Florian Aspart
+    text: "Thank you for your answer, Andrew McMahon! This is extremely useful. The content of your talks\
+      \ look promising. I'll watch them and share the link within my team!\n\nI like your approach of\
+      \ building the ML pipeline iteratively, simply starting implementing it and improving it step by\
+      \ step. I guess no 2 ML teams would have the same preferred tools. Especially given the variability\
+      \ in the type and volume of data ML teams are working on. In other words, the ideal ML engineering\
+      \ frameworks (at least in terms of data handling) probably differs when working on structured data\
+      \ compared to video data.\n\n&gt; Far better, in my opinion, is exposing data scientists to more\
+      \ software engineering and exposing software engineers to more data science and blending that together\
+      \ in your team. This is what I try and do in the book, to try and show people in each of these 'camps'\
+      \ that ML engineering (and MLOps) is not scary, it's just the natural extension of what you've been\
+      \ doing in this space.\n Couldn't agree more. But I guess this is also improving. A couple of years\
+      \ ago there were little resources on ML Engineering, at least not that I am aware of. Most of online\
+      \ courses and ML books where focusing on ML theory and were avoiding how to actually deploy ML.\
+      \ But you already know this, this is probably why you wrote this book in the first place :)"
+- name: Tim Becker
+  text: • Could tell us a little bit about what you are covering in the model factory chapter? Are you
+    covering specific tools and how to combine them or are you discussing the concept. Should a data team
+    consciously decide on a strategy for standard model factory framework? How would you start this process?
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Tim, thanks for asking some really interesting questions. So it covers a bit of both: my
+      idea with the concept of the ''model factory'' is really to get people starting to understand the
+      concepts and components they need to bring together in order to consistently build new models. So
+      the main items I focus on are training, inference, drift detection and model management. So in the
+      chapter I cover different ways of interacting with MLFlow for model storage and model management,
+      I talk about hyperparameter optimisation with Optuna and Hyperopt and feature engineering steps
+      for training, I talk about using alibi_detect for drift detection. All of that is backed up with
+      worked examples so it''s really a series of pieces with technical examples to get you started considering
+      how to approach each of these problems. I then finish the chapter with a run through of the idea
+      of ''pipelines'' as exhibited in sklearn and in spark ml to provide a mechanism for your to bring
+      alot of these steps together into one object in your code.
+
+
+      I think your team needs to understand that these steps all have to be there for this to work in
+      production, but how you think about them and stick them together can be tailored to what works best
+      for you. I like to think in cycles so the model factory I talk about is pretty cyclical with train
+      -&gt; store -&gt; predict -&gt; detect drift -&gt; train ... But that could definitely be put down
+      in a variety of ways. Key thing is you definitely need all these components.
+
+
+      Generally you''ll always have training down first as we all usually start with data science first.
+      So we''ll have trained lots of models and seen how they perform. I''d then work on the model storage
+      and experiment tracking question - keeping all the results of these experiments. Then you''re onto
+      inference and what it means to host a model in produciton, then finally monitoring that model so
+      you know when it''s gone out of tolerance. That''s roughly how I''d tackle it in a green field setting!
+      Hope that helps!?'
+  - name: Tim Becker
+    text: 'Yes, that helps. Thank you. It''s actually quite useful :slightly_smiling_face:'
+- name: Tim Becker
+  text: • Do you cover DevOps principles that ML Engineers need to know?
+  replies:
+  - name: Andrew McMahon
+    text: I do yup, so in chapter 4 I talk about good testing practices which you can integrate in CI,  in
+      chapter 5 I work through how to use GitHub actions to do CI/CD for an Airflow DAG that runs ML models
+      as an example. Alot of the other points on deployment tools and architectures also help the wider
+      devops principles of owning your own infrastructure and being concerned with operations. I don't
+      go into detail on things like DORA metrics for devops (time to delivery, failure rates etc) but
+      it's all very complementary to what I do write. The concepts of model monitoring and model management
+      are a key component of MLOps, which is related but obv applied directly to ml.
+  - name: Tim Becker
+    text: very interesting!
+- name: Tim Becker
+  text: • In your opinion, shouldn't Data Scientists also be able to bring models into production? I have
+    the feeling that a Data Scientist who can only build POCs in notebooks is not very useful, since most
+    of the work starts after you have a working prototype.
+  replies:
+  - name: Andrew McMahon
+    text: I get where you are coming from. I'm not very keen on titles that act to stop people trying
+      different disciplines. I think ML engineering is a discipline all data scientists should learn to
+      your point. It's ok if you do indeed have an ML engineer in the team where they have more of that
+      focus on going into prod, but they will work in partnership with someone more focussed on the models
+      (the data scientist) to give the right outcome. I think data scientsists focussed on only model
+      building can be incredibly useful, and its sometimes not fair to expect everyone to be fluent in
+      everything, but I do agree we need more focus on working prototypes AND fully working production
+      solutions across all the team members.
+- name: Beau Waldrop
+  text: "Hello Andrew McMahon \n\nI've been told that deploying models in a business environment is much\
+    \ more difficult than building a model.\n\nWhat advice would you give to someone who is deploying\
+    \ a model for the first time?"
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Beau, great question. I think it''s important to start small and then scale up. So, don''t
+      start by trying to deploy deep learning or something like that, start with a simple linear regression
+      you know solves the problem robustly. Also start with a solution that is not very mission critical
+      or can cause sever disruption if it goes down. FInd the low hanging fruit in the business and take
+      a ''softly softly'' approach to build confidence. An example would be that providing a suggestion
+      to a salesperson in their work may be far lower risk than deciding if you need to shut down a power
+      plant, that type of thing. I talk about this alot more in this talk [https://youtu.be/l1uhE9fEfo8?t=671](https://youtu.be/l1uhE9fEfo8?t=671).
+
+
+      It''s really just important to understand there is a lot to learn and it''s ok to take it one step
+      at a time! You can still generate tremendous value with something very simple!'
+- name: adanai
+  text: "Hello Andrew! Thank you for doing the QnA :D\n\nI am new to the ML engineering space. While there\
+    \ are tools in the 'native' state, we also have a number of cloud providers that provide the tools\
+    \ as part of their services. \n\nFor someone new and also considering that number of organizations\
+    \ are moving to the cloud, do you suggest that I work on the tools first or should I learn the cloud\
+    \ tools first and then move to more low level tools?"
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi adanai, thanks for your questions!
+
+
+      So I think you''re talking about the difference between learning higher level ''PaaS'' (platform
+      as a service solutions like Azure ML or Sagemaker) vs doing alot more of it yourself. I think it''s
+      a great idea to start with these managed solutions, one of the caveats can be cost! So definitely
+      play around with open source tools and some community editions of platforms if you can (Databricks
+      do this to let you play around) and see what works best. There is definitely no right answer here
+      so I would say try a few things!'
+- name: adanai
+  text: Also, in terms of ML engineering, what concepts of SQL are a must to know? ~I see SQL as a requirement
+    for almost any data role~
+  replies:
+  - name: Andrew McMahon
+    text: I definitely think basic querying, grouping, aggregating type queries. Understanding some basics
+      of good data modelling and how to join between multiple tables efficiently is also helpful. I'd
+      also recommend getting started with Spark SQL early if you can, mostly the same syntax with some
+      slight differences since it's using spark under the hood. The SQL requirements for most roles are
+      there so that you can feel confident going into a database and getting out a good dataset in a reasonable
+      amount of time, so it's usually nothing too advanced that you need. My SQL is definitely very basic
+      but I can get by in a lot of SQL databases / SQL based languages. So start simple and just try extract
+      some datasets from test databases to get practicing would be my advice!
+- name: adanai
+  text: Because there are always so many tools to get a particular task done in the ML process; do you
+    have any advice to remain tool agnostic while learning/ explaining concepts to stakeholders, or for
+    that matter even in interviews?
+  replies:
+  - name: Andrew McMahon
+    text: Great question. I think that it's very good to know what you've just said, that there are many
+      ways to do the same thing. Given that though, it's fine to learn with a few tools to get started
+      and then just know there are other ones out there. As an example - if you get very comfortable doing
+      experiment tracking and model registry work in MLFlow, you'll be able to quite easily transition
+      to using other model management tools. Similarly for CI/CD pipelines or any other aspect of engineering.
+      It's important that you show (especially in interviews) you know enough of *some* tools to build
+      something useful and that you'll be comfortable learning more /different ones if needed. Hope that
+      helps!
+  - name: adanai
+    text: Thank you very much Andrew for the responses!
+- name: Chirag Aggarwal
+  text: It would be great if you have included the model deployment with flask or django to any cloud
+    environment in containerized manner using docker etc. Because in the the way how a end user actually
+    interact with the model or overall tool .
+  replies:
+  - name: Andrew McMahon
+    text: 'Hi Chirag, Chapter 7 gives a walkthrough of deploying an example Flask app and previous chapters
+      cover docker and deployment of containerised applications - I do this for a generic REST API setup
+      rather than an interactive tool with a UI (As you mention) but the extension to building a UI on
+      top should be relatively simple :slightly_smiling_face: hope this helps and thanks for your question!'
 summary: Machine Learning Engineering with Python takes a hands-on approach to help you get to grips with
   essential technical concepts, implementation patterns, and development methodologies to have you up
   and running in no time. You'll begin by understanding key steps of the machine learning development

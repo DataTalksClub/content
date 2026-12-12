@@ -16,6 +16,282 @@ links:
   text: GitHub repository
 start: 2025-05-05 00:00:00
 title: Machine Learning for Tabular Data
+archive:
+- name: Luca Massaron
+  text: 'Looking forward to your questions on tabular data! :slightly_smiling_face:'
+  replies: []
+- name: Rafal Szu
+  text: In many businesses, tabular datasets shows complex interdependencies like hierarchical categories,
+    time‑dependent covariate shift, and multi‑table relational structure - that standard pipelines often
+    fail to capture. Can you describe a production‑grade architecture that (1) automatically ingests and
+    joins heterogeneous tables (including streaming logs), (2) dynamically detects and adapts to distribution
+    shifts over time, (3) constructs higher‑order and cross‑table features (e.g. via learned embeddings
+    or graph representations), and (4) provides explainable outputs for both gradient‑boosted trees and
+    deep models? Specifically, what tools, frameworks, and orchestration patterns have you found most
+    effective to maintain model freshness, interpretability, and reliability at scale?
+  replies:
+  - name: JUDE EZEH
+    text: Following this thread!
+  - name: Luca Massaron
+    text: This is a million dollar question!
+- name: Aninda Goswamy
+  text: Out of GBT libraries, what is your recommendation on using XGBoost, LightGBM and CatBoost and
+    are there specific applications in which one is better than others?
+  replies:
+  - name: Luca Massaron
+    text: 'Hi Aninda, XGboost is the most versatile option in my opinion, however, I won''t say it is
+      all you need because:
+
+
+      1. LightGBM is much faster and if you have a lot of data not only it trains earlier but it also
+      performs better. For projects with less data, beware, it can overfit you you do not tune it properly.
+
+      2. Catboost can make the difference when there are many categorical features and they are very predictive!
+      Also it works pretty well without much hyper-parameter tuning. Anyway, I remember it was very slow
+      especially at prediction time, hence I favoured XGBoost and LightGBM for my projects over time.'
+- name: Alexey Grigorev
+  text: 'Hi Luca and Mark! Welcome back to this channel! Happy to have you both here again
+
+
+    We know that LLMs are quite good at NLP tasks, and also for some vision tasks
+
+
+    Are there classical ML tasks (tabular data) for which LLMs are good? And for which tasks are they
+    disastrously bad?'
+  replies:
+  - name: Luca Massaron
+    text: 'Hi Alexey, thank you for inviting us, we are finally here with the published book :slightly_smiling_face:
+      It took a long time, indeed!'
+  - name: Luca Massaron
+    text: 'As for your question, I found LLMs very useful for task in support of classical ML tasks, especially
+      asking for ideas for feature engineering :slightly_smiling_face: Sometimes LLMs are very creative
+      or can access information that it would be difficult to dig out by Web search alone.'
+  - name: Luca Massaron
+    text: As replacement of tabular models, uhm, I actually never tried but I read that they can perform
+      with small data problems. However, if your data is so little, I wonder what is the sense of using
+      such a opaque tool instead of a classical statistical model (maybe I am biased here)
+  - name: Luca Massaron
+    text: Finally, LLMs are very good at making unstructured data into structured one, which can be very
+      useful in many tabular problems!
+  - name: Alexey Grigorev
+    text: That's amazing! How do you do feature engineering? Give it a csv and ask to analyze and come
+      up with the code for calculating features?
+  - name: Alexey Grigorev
+    text: Oh that's a great point for making structured data from unstructured one!
+  - name: Luca Massaron
+    text: 'As for feature engineering I just sample a few rows and try to contextualize the features,
+      something not too different from what I do in every data table when I draft a data dictionary document.
+      Then I ask shamelessly if they have any idea about what to do :sweat_smile:'
+  - name: Luca Massaron
+    text: Sometimes they come up with smart ideas, sometimes with anything special, but it is worth the
+      try!
+- name: Oscar Pena
+  text: Hi Mark and Luca, I am really looking forward to reading your book! Gradient boosting trees have
+    consistently demonstrated exceptional performance in the classification of tabular data. Recently,
+    foundation models such as TabPFN have emerged as promising candidates for handling smaller tabular
+    datasets. In light of these advancements, I am curious about the claims made regarding the efficacy
+    of foundation models for tabular data. If their performance is indeed as robust as stated, how interpretable
+    would the results be for such models. My expertise lies in credit risk assessment, a domain characterized
+    by stringent regulatory requirements that necessitate models capable of providing clear and transparent
+    explanations.
+  replies:
+  - name: Luca Massaron
+    text: 'Hi Oscar, Kaggle is always the "canary in the mine". If something works as expected, or better
+      than expected, the Kaggle community will immediately pick it up :slightly_smiling_face: From what
+      I have seen around there isn''t that much excitement about TabPFN but there isn''t disappointment
+      either. Probably we need more iterations on TabPFN (we are at the second one now) and have the solution
+      become more mature and solid along time. For sure, being a pretrained, even if pre-trained on synthetic
+      data, I wouldn''t trust TabPFN on well known datasets because of the leakage risk.'
+  - name: Luca Massaron
+    text: On the interpretability side, I also work in banking and in credit risk. Model explainability
+      is paramount because of regulations and because of impact of the model. In any area where a model
+      could have a significant impact on people and assets, anyway, we should be able to figure out what's
+      going behind a model and not go blind. As for TabPFN, being based on the transformer architecture,
+      it is not really clear and simple to figure what is going in the model itself. However, we have
+      established solutions like SHAP, or feature importance based on permutation importance, that are
+      basically model agnostic (they both explain outputs based on the inputs) and can help (even with
+      regulamentary requirements).
+  - name: Mark Ryan
+    text: Thanks Luca. I will add my tuppence as well. I worked for an auto insurance company up to 2021,
+      and the government regulators were absolutely allergic to deep learning. At that time they essentially
+      refused to consider deep learning.
+  - name: Oscar Pena
+    text: Thank you for your responses, Luca and Mark! Yes, I have a colleague proposing we use TabPFN
+      for a credit risk model we are building. We are required to provide adverse action reasons to the
+      consumer, so I was not convinced TabPFN would pass regulator or model risk management tests as you
+      mentioned.
+- name: Raluca Nicoara
+  text: 'Hi guys :wave: , my question is: in your opinion,  what are the biggest opportunities and limitations
+    in using automated machine learning  for tabular data? Thanks'
+  replies:
+  - name: Luca Massaron
+    text: In my experience, autoML can really enpower everyone building models for common and repetitive
+      problems. It is a tool that can democratize ML in your working place. However, even if you are an
+      experienced DS, autoML can help you figure out what is the predictive potential with the problem
+      and data you have. AutoML, based on how much you can look into its solutions, can also give you
+      modelling ideas (for instance about interactions or embeddings), save your time telling you what
+      works in data preparation and basic experimentation, and tell you what models perform better. On
+      the negative side, autoML cannot replace your work on feature engineering and its solutions tend
+      to be too opaque and complicated to run and maintain in production.
+  - name: Raluca Nicoara
+    text: Thanks for sharing, Luca
+- name: Oscar Pena
+  text: I have another question. Is there a preferred methodology for hyperparameter tuning of xgboost
+    models? I typically use bayesian optimization with Optuna or hyperopt libraries in Python.
+  replies:
+  - name: Luca Massaron
+    text: Depending on the number of parameters, you can also use random optimization. If your search
+      space is very large, random optimization may produce as optimal hyperparameters as bayesian optimization
+      or even better (because the starting point matters in bayesian optimization)
+  - name: Luca Massaron
+    text: however, for most situations, you can even tune your model by trial and error. In the book we
+      describe a simple process based on heuristics from top Kagglers. You basically first decide how
+      many trees, then tune the learning rate and only then try sampling rows and columns as well as tree
+      depth and minimum leaf count. That's all, these few parameters should provide you a very good working
+      model, not surely the best possible, but too far from it and in a very reasonable time (you just
+      try and try again, if the training is too long just stop after a few iterations after having got
+      a validation score).
+- name: Bilal Zakaria
+  text: I am building my own little library of books and I have had a blast reading each one thus far.
+  replies:
+  - name: Mark Ryan
+    text: Thanks very much!
+  - name: Luca Massaron
+    text: That's fantastic!
+- name: luca pugliese
+  text: I have a table 80x450 to analyze of clinical + immunological data. Imputation of Nans is paramount
+    in my case. Apart from imputation to mean/median by column, can you suggest others techniques with
+    their strengths and weaknesses?
+  replies:
+  - name: Luca Massaron
+    text: Hi Luca, if you aim for something predictive, you can actually use gradient boosting implementations
+      like XGBoost or LightGBM, they don't need any imputation of the data because they have a default
+      direction when splitting on variabile with missing values. This works especially well if your data
+      is missing completely at random (MCAR)
+  - name: Luca Massaron
+    text: If your data is MAR or NMAR, such solution could prove underperforming and trying imputing the
+      missing values could help more
+  - name: Luca Massaron
+    text: If your data are NMAR which implies that they depend on unobserved variables, well, there is
+      no magical solution. You may have to rethink how you collect the data or try some quite specialized
+      solutions (for instance, bayesian methods) which are based on assumptions and understanding of the
+      underlying generative process for missing values.
+  - name: Luca Massaron
+    text: Instead if your data is MAR, meaning that your missing data depends on some other observed variable,
+      you can use KNN, MICE or Iterative Imputation.
+  - name: Luca Massaron
+    text: presuming your missing data is MAR, I can suggest having a look at approaches such as missforest
+      ([https://academic.oup.com/bioinformatics/article/28/1/112/219101](https://academic.oup.com/bioinformatics/article/28/1/112/219101))
+      or Amelia II ([https://gking.harvard.edu/amelia](https://gking.harvard.edu/amelia))
+  - name: luca pugliese
+    text: Thank you very much Luca for the complete frame of  cases. I think that I am in the MAR case.
+      I will give a look at the references
+  - name: luca pugliese
+    text: 'To add something. I am trying to understand the solution proposed in this repo [https://github.com/LogIN-/mulset](https://github.com/LogIN-/mulset)
+
+      Seems like they generete multiple subsets of the original dataset each one of which contain only
+      non Nan data..'
+  - name: Luca Massaron
+    text: If your data is MAR and you use XGBoost or LightGBM, it is also helpful to let them handle missing
+      values by default and to create indicator variables pointing out if data is missing (a binary for
+      each feature with missing values with 0 is the value is not missing and 1 if it is missing).
+  - name: Luca Massaron
+    text: I don't know LogIN, but intuitively I suspect it may introduce bias if your missing data is
+      MAR. Reading the associated paper could help.
+  - name: luca pugliese
+    text: In this figure from the article is explained the main idea of this mulset algorithm. Just in
+      case you can give a quick look..seems like they consider all the possible sets obtained by intersection
+      rows-cols as new datasets over which the prediction can be done?
+  - name: Luca Massaron
+    text: Looking at the picture, I can get a better idea of how it works, and I confirm that in the case
+      of MAR, all these subsamples should be biased because the samples would depend on specific values
+      of the features that influence the missing values.
+  - name: luca pugliese
+    text: Sorry I read late your answer. Thank you much for the tips!
+- name: Oscar Pena
+  text: How can one effectively model imbalanced data? While some suggest undersampling or oversampling,
+    others caution against this approach. Is it preferable to retain the original data and employ a more
+    suitable metric tailored to imbalanced datasets?
+  replies:
+  - name: Luca Massaron
+    text: 'As for XGBoost and LightGBM, you actually do not need to worry much because they tend to work
+      fine (with some tuning) even with unbalanced data and they also provide quite probability calibrated
+      results. In case, you can try scale_pos_weight to see if it help with your problem (but you may
+      have to calibrate the results if you need correct probabilities). Here there are good heuristics,
+      which are also valid for LightGBM: [https://xgboost.readthedocs.io/en/stable/tutorials/param_tuning.html#handle-imbalanced-dataset](https://xgboost.readthedocs.io/en/stable/tutorials/param_tuning.html#handle-imbalanced-dataset)'
+- name: Avikumar talaviya
+  text: I have a question regarding the use of machine learning models against deep learning based models.
+    As we can use both in tabular data, are there any specific areas where we can use ML vs DL algorithms?
+    what are tradeoffs to consider while choosing type of modalities in certain scenarios? would appreciate
+    your inputs in this
+  replies:
+  - name: Mark Ryan
+    text: Hi - chapter 3 of the book has a concrete comparison of DL and ML (XGBoost) for a specific problem.
+      Overall, the XGBoost code is simpler for this example. Chapter 12 explores a more detailed example
+      where you could use DL or ML. In that case, two DL solutions are explored. The ML solution has better
+      performance out of the box, but the best performance is a blended solution of DL and ML. There are
+      definitely cases where DL won't be competitive (such as small datasets) and cases where DL shines
+      (such as datasets that include column types that ML doesn't handle well), but the short answer to
+      your question is "it depends".
+- name: Carlos Pumar
+  text: 'hi Luca Massaron and Mark Ryan, many thx for the opportunity to reading on the interesting topics
+    your book covers.
+
+
+    I am soon to work on a project with the objective to automize credit decisions. Part of the work will
+    consist in training models of financial statements (Balance Sheet, P&amp;L and Cash Flow statement).
+    In essence, these data are excel sheets, one sheet per financial
+
+    statement.
+
+
+    I wonder if your book could contribute to answering the following questions in the abovementioned
+    context:
+
+    1. what would be an appropriate format for fitting models? Fit models, each one on a separate financial
+    statement or fit models based on some combined version of these statements?
+
+    2. it seems to me that both tree-based algos as well as DL models tend to overfit in a bank context,
+    often  because data on arrears is rather small in size; does the book cover aspects, which might be
+    helpful for thinking about how to avoid overfitting (e.g. when training on non-performing loans)?
+
+    3. does it cover aspects on model maintenance after deployment (i.e. how to handle data drift)?
+
+    4. would a reader eventually find also aspects related to best practices for model deployment "locally"
+    =&gt; often, regulators forbid deployment to third party servers (e.g. AWS) cos of data protection
+    issues. Concretely, I wonder if a containerized
+
+    approach of model deployment "locally" could be an option....
+
+
+    Many thanks for reading this far and looking forward to your thoughts!
+
+    Carlos'
+  replies:
+  - name: Mark Ryan
+    text: Hi - I'll take a crack at questions 3 and 4. For 3, chapter 11 describes setting up an end-to-end
+      pipeline for a model to facilitate maintenance (e.g. retraining the model as the underlying dataset
+      changes). For 4, chapters 10 and 11 deal with model deployment locally as well as in a cloud environment
+      (Google Cloud, in the case of the examples in the book).
+  - name: Carlos Pumar
+    text: Thx for this! It's awesome to see that u've dedicated that much content to model deployment
+      &amp; maintenance
+  - name: Luca Massaron
+    text: 'Question 1 depends on what you are targeting. Generally speaking, modeling single financial
+      statements will allow you to have more cases, although it may compress variance on many features.
+      However, you will lose the opportunity to model specific time dynamics because models won''t be
+      able to compare different rows. You also have to be careful when setting up your CV strategy because
+      you have to group cases so that each company has all its statements in training or validation.
+
+
+      If you pool the statements and make the company the unit of your modeling, you will be able to use
+      simpler CV strategies, and you can create features comparing different periods.'
+  - name: Luca Massaron
+    text: 'Question 2: Yes, in the book, we specify how to deal with small datasets, both in terms of
+      what models to use and what hyperparameters to control (also for GBDT, for instance, by setting
+      higher minimum values for terminal leaves and by setting low tree depth).'
+  - name: Carlos Pumar
+    text: many thanks again to you both for your detailed replies, Luca Massaron and Mark Ryan !
 summary: 'Business runs on tabular data in databases, spreadsheets, and logs. Crunch that data using deep
   learning, gradient boosting, and other machine learning techniques.
 
