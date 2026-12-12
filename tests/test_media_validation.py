@@ -51,6 +51,7 @@ def _build_repository(tmp_path: Path, *, article_image: str | None = None) -> Pa
                 "title: Podcast",
                 "season: 1",
                 "episode: 1",
+                "dateadded: 2026-12-11",
                 "guests: []",
                 "description: Podcast description",
                 "image: images/podcast/podcast.png",

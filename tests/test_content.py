@@ -7,6 +7,11 @@ import pytest
 import yaml
 
 from scripts.podcast_layout import discover_episode_paths
+from scripts.podcast_release_date import (
+    EXCEPTIONS_PATH,
+    load_release_date_exceptions,
+    validate_release_date,
+)
 from scripts.validate_content import ContentError, validate_repository
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +42,7 @@ def _build_minimal_repository(
                 "title: Episode",
                 "season: 1",
                 "episode: 1",
+                "dateadded: 2026-12-11",
                 "guests: []",
                 "image: images/podcast/episode.jpg",
                 *description_lines,
@@ -120,6 +126,7 @@ def test_validator_rejects_embedded_transcript(tmp_path: Path) -> None:
                 "title: Episode",
                 "season: 1",
                 "episode: 1",
+                "dateadded: 2026-12-11",
                 "guests: []",
                 "description: Episode description",
                 "transcript: []",
@@ -164,3 +171,64 @@ def test_validator_keeps_legacy_flat_podcast_layout_readable(tmp_path: Path) -> 
     seasonal_path.rename(root / "podcasts/episode.yaml")
 
     assert validate_repository(root)["podcasts"] == 1
+
+
+@pytest.mark.parametrize(
+    "published_line",
+    (
+        "",
+        "dateadded:",
+        "dateadded: ' '",
+        "dateadded: '2026-02-29'",
+        "dateadded: '20261211'",
+        "dateadded: 2026-12-11T19:00:00+01:00",
+        "dateadded: true",
+    ),
+)
+def test_new_podcast_requires_a_calendar_publication_date(
+    tmp_path: Path, published_line: str
+) -> None:
+    root = _build_minimal_repository(tmp_path, ("description: Episode description",))
+    episode = root / "podcasts/s01/e01.yaml"
+    contents = episode.read_text(encoding="utf-8")
+    episode.write_text(contents.replace("dateadded: 2026-12-11", published_line), encoding="utf-8")
+
+    with pytest.raises(ContentError, match="dateadded"):
+        validate_repository(root)
+
+
+def test_invalid_yaml_calendar_date_has_a_file_specific_error(tmp_path: Path) -> None:
+    root = _build_minimal_repository(tmp_path, ("description: Episode description",))
+    episode = root / "podcasts/s01/e01.yaml"
+    contents = episode.read_text(encoding="utf-8")
+    episode.write_text(contents.replace("2026-12-11", "2026-02-29"), encoding="utf-8")
+
+    with pytest.raises(ContentError, match="podcasts/s01/e01.yaml: invalid YAML"):
+        validate_repository(root)
+
+
+def test_published_archive_exception_is_bound_to_the_exact_episode_bytes(tmp_path: Path) -> None:
+    relative = Path("podcasts/s25/e01.yaml")
+    episode = tmp_path / relative
+    episode.parent.mkdir(parents=True)
+    episode.write_bytes((ROOT / relative).read_bytes())
+    manifest = tmp_path / EXCEPTIONS_PATH
+    manifest.parent.mkdir()
+    manifest.write_bytes((ROOT / EXCEPTIONS_PATH).read_bytes())
+    exceptions = load_release_date_exceptions(tmp_path)
+    raw = episode.read_text(encoding="utf-8")
+
+    validate_release_date(tmp_path, episode, yaml.safe_load(raw), exceptions)
+
+    changed = f"{raw}\n# A different episode metadata blob.\n"
+    episode.write_text(changed, encoding="utf-8")
+    with pytest.raises(ValueError, match="dateadded"):
+        validate_release_date(tmp_path, episode, yaml.safe_load(changed), exceptions)
+
+    backfilled = f"{changed}dateadded: 2026-08-14\n"
+    episode.write_text(backfilled, encoding="utf-8")
+    validate_release_date(tmp_path, episode, yaml.safe_load(backfilled), exceptions)
+
+    manifest.write_bytes(manifest.read_bytes() + b" ")
+    with pytest.raises(ValueError, match="pinned contract"):
+        load_release_date_exceptions(tmp_path)

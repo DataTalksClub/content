@@ -28,6 +28,7 @@ try:
         seasonal_podcast_paths,
     )
     from scripts.podcast_platform import is_legacy_anchor_url
+    from scripts.podcast_release_date import load_release_date_exceptions, validate_release_date
     from scripts.removal_manifest import (
         MANIFEST_RELATIVE_PATH as REMOVAL_MANIFEST_RELATIVE_PATH,
     )
@@ -53,6 +54,7 @@ except ModuleNotFoundError:  # pragma: no cover - supports direct script executi
         seasonal_podcast_paths,
     )
     from podcast_platform import is_legacy_anchor_url
+    from podcast_release_date import load_release_date_exceptions, validate_release_date
     from removal_manifest import (
         MANIFEST_RELATIVE_PATH as REMOVAL_MANIFEST_RELATIVE_PATH,
     )
@@ -97,7 +99,7 @@ class ContentError(ValueError):
 def load_yaml_mapping(path: Path) -> dict[str, Any]:
     try:
         value = yaml.safe_load(path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeError, yaml.YAMLError) as error:
+    except (OSError, ValueError, yaml.YAMLError) as error:
         raise ContentError(f"{path}: invalid YAML") from error
     if not isinstance(value, dict):
         raise ContentError(f"{path}: expected a YAML mapping")
@@ -142,6 +144,11 @@ def validate_repository(root: Path) -> dict[str, int]:
             validate_removal_manifest(root)
         except (OSError, RemovalManifestError) as error:
             errors.append(str(error))
+    try:
+        release_date_exceptions = load_release_date_exceptions(root)
+    except (OSError, ValueError) as error:
+        errors.append(str(error))
+        release_date_exceptions = {}
     articles_dir = root / "articles"
     podcasts_dir = root / "podcasts"
     books_dir = root / "books"
@@ -266,6 +273,10 @@ def validate_repository(root: Path) -> dict[str, int]:
             referenced_media,
         )
         _validate_podcast_platform_links(path, metadata, errors)
+        try:
+            validate_release_date(root, path, metadata, release_date_exceptions)
+        except (OSError, ValueError) as error:
+            errors.append(str(error))
     try:
         seasonal_paths = seasonal_podcast_paths(seasonal_identities)
     except ValueError as error:

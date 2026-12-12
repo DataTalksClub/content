@@ -80,6 +80,14 @@ yet, so it is safe to run again. It prints the feed items it could not match
 (conference specials and minis that are not episodes on the site) and any
 episode still without audio. `--dry-run` reports without writing.
 
+## Podcast publication date
+
+Every new episode needs `dateadded` as a calendar date in `YYYY-MM-DD` format.
+Use the verified publication date from the audio provider, checked against the
+DataOps release record. Never use the recording or site-sync date. The pinned
+exceptions are unchanged archive files that were already published without a
+known release date. A verified date can be backfilled into any such file.
+
 ## Podcast example
 
 ```yaml
@@ -89,6 +97,7 @@ title: Data Engineering Career
 description: A practical discussion of data engineering roles, skills, and career development.
 season: 2
 episode: 10
+dateadded: 2021-02-23
 guests:
   - person-short-id
 transcript: e10-transcript.yaml

@@ -75,6 +75,7 @@ def test_validator_rejects_legacy_anchor_url(tmp_path: Path) -> None:
                 "title: Episode",
                 "season: 1",
                 "episode: 1",
+                "dateadded: 2026-12-11",
                 "guests: []",
                 "image: images/podcast/episode.jpg",
                 "description: Episode description",

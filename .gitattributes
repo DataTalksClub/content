@@ -3,3 +3,6 @@
 # whitespace that is covered by the migration fidelity check.
 articles/** whitespace=-trailing-space,-blank-at-eof
 images/** whitespace=-trailing-space,-blank-at-eof
+
+# The release gate pins this compatibility manifest byte for byte.
+migration/podcast-release-date-exceptions.json text eol=lf
