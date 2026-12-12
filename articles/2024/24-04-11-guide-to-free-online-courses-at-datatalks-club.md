@@ -274,7 +274,7 @@ You'll work with industry-standard tools including Scikit-Learn, TensorFlow, and
 
 The core modules cover Python, SQL and ingestion with DuckDB, workflow orchestration, warehouses and lakehouses, analytics engineering with dbt Core, the AI data platform with Bruin, and shipping pipelines with Docker. Optional workshops cover Spark, streaming with Kafka and Flink, and Terraform. For the final project, you build an end-to-end data pipeline.
 
-The cohort starts on Monday, 18 January 2027, with a launch stream at 17:00 Europe/Berlin. [2027 cohort page](/courses/de-zoomcamp/2027)
+The cohort starts on Monday, 18 January 2027, with a launch stream at 17:00 Europe/Berlin. [2027 cohort page](/courses/de-zoomcamp)
 
 [Join Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp#register){.button-primary}
 

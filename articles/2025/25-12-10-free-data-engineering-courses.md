@@ -31,7 +31,7 @@ This blog post compares 15 free data engineering courses and 5 paid options, det
 
 Free or paid? [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is free all the way, certificate included if you take it with a live cohort. On most Coursera and edX courses below you can audit for free and pay only for the certificate. We also keep a list of [free machine learning courses](/blog/free-machine-learning-courses.html).
 
-Whichever course you pick, track your progress with the free Data Engineering Roadmap Tracker. It's a printable PDF with the 14 concepts you need to learn to become a data engineer, each with a checklist and a mini task. The concepts follow [Data Engineering Zoomcamp 2027](/courses/de-zoomcamp/2027).
+Whichever course you pick, track your progress with the free Data Engineering Roadmap Tracker. It's a printable PDF with the 14 concepts you need to learn to become a data engineer, each with a checklist and a mini task. The concepts follow [Data Engineering Zoomcamp 2027](/courses/de-zoomcamp).
 
 [Get the roadmap tracker](/resources/data-engineering-roadmap-tracker){.button}
 
