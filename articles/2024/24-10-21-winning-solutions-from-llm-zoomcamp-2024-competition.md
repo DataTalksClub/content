@@ -18,10 +18,10 @@ In October 2024, we announced the winners of the [LLM Zoomcamp 2024 Competition]
 
 <figure>
 <img src="/images/posts/2024-10-21-winning-solutions-from-llm-zoomcamp-2024-competition/image1.png"  />
-<figcaption>[LLM Zoomcamp](https://datatalks.club/courses/llm-zoomcamp) 2024 Competition <a href="https://www.kaggle.com/competitions/llm-zoomcamp-2024-competition/overview">(source)</a>.</figcaption>
+<figcaption>LLM Zoomcamp 2024 Competition <a href="https://www.kaggle.com/competitions/llm-zoomcamp-2024-competition/overview">(source)</a>.</figcaption>
 </figure>
 
-In this article, we’ll share insights from the competition and spotlight some of the top solutions. Here’s what we’ll cover:
+In this article, we’ll share insights from the [LLM Zoomcamp](https://datatalks.club/courses/llm-zoomcamp) 2024 competition and spotlight some of the top solutions. Here’s what we’ll cover:
 
 -   [Overview of the LLM Zoomcamp 2024 Competition](#overview-of-the-llm-zoomcamp-2024-competition)
 -   [Dataset Description](#dataset-description)

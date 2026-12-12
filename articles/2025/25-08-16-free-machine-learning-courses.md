@@ -80,7 +80,7 @@ Free courses provide access to educational content without upfront payment, thou
 </thead>
 <tbody>
 <tr>
-<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#ml-zoomcamp">[ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)</a></td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#ml-zoomcamp">ML Zoomcamp</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DataTalks.Club</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Beginner-Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">4 months</td>
@@ -326,7 +326,7 @@ We describe each scenario in the table below:
 <figcaption><p>Free practical machine learning course with hands-on projects and deployment skills</p></figcaption>
 </figure>
 
-1. **Platform:** DataTalks.Club (ML Zoomcamp)
+1. **Platform:** DataTalks.Club ([ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp))
 2. **Provider:** DataTalks.Club (instructor: Alexey Grigorev)
 3. **Difficulty Level:** Beginner-Intermediate (coding experience required; no prior ML needed)
 4. **Format:** Free course offered in two modes—self-paced (full materials) or a 4-month live cohort with weekly assignments, project reviews, and Slack community

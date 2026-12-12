@@ -275,7 +275,7 @@ For each of these stages we saw how MLOps helps:
 * Best engineering practices keep our code clean and reliable
 
 
-## [MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp)
+## MLOps Zoomcamp
 
 
 <figure>
@@ -283,7 +283,7 @@ For each of these stages we saw how MLOps helps:
 <figcaption><p>Join the free MLOps Zoomcamp to practice production ML tools end to end.</p></figcaption>
 </figure>
 
-Are you interested in learning MLOps? At DataTalks.Club we launch a free online course. We will cover all the topics discussed here and teach you how to apply all these concepts in practice. 
+Are you interested in learning MLOps? At DataTalks.Club we run [MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp), a free online course. We will cover all the topics discussed here and teach you how to apply all these concepts in practice. 
 
 More information here: [https://github.com/DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp).
 

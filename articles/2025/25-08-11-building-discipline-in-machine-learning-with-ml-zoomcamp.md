@@ -19,9 +19,9 @@ date: '2025-08-11'
 
 In our previous article, we wrote about an [end-to-end blood cell classifier for cancer prediction](/blog/how-to-build-blood-cell-classifier-for-cancer-prediction-case-study-from-ml-zoomcamp.html), a final project for [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) created by graduate Alexander Daniel Rios. In this follow-up, Alexander reflects on how the course shifted his approach from ad-hoc experimentation to a structured, professional workflow. He walks through the skills he developed, the two final projects he completed, and why working in public and with a community made a difference for his professional growth.
 
-> [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on machine learning fundamentals and deploying models to production.
+> [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on machine learning fundamentals and deploying models to production. The syllabus and registration are on the [course page](https://datatalks.club/courses/ml-zoomcamp).
 
-## What were your projects like before [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)?
+## What were your projects like before ML Zoomcamp?
 
 Alexander: Chaotic. I learned many concepts on my own in a disorganized way. My notebooks were hard to maintain, I didn’t follow a clear structure, and I often jumped from one model to another without proper validation or traceability.
 

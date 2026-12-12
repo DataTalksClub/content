@@ -22,10 +22,10 @@ date: '2025-08-05'
 
 <figure>
 <img src="/images/posts/2025-08-05-how-to-build-waste-classifier-case-study-from-ml-zoomcamp/image9.png"  />
-<figcaption>GitHub of Serena’s final project from [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)</figcaption>
+<figcaption>GitHub of Serena’s final project from ML Zoomcamp</figcaption>
 </figure>
 
-How does [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) turn course content into practical ML engineering? In this case study, **Serena Haidar** walks through her final project from ML Zoomcamp: training an Xception-based image classifier on ~15,000 waste images, reaching **93.3%** test accuracy, and serving predictions via a Flask API packaged in Docker.
+How does [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) turn course content into practical ML engineering? In this case study, **Serena Haidar** walks through her final project from [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp): training an Xception-based image classifier on ~15,000 waste images, reaching **93.3%** test accuracy, and serving predictions via a Flask API packaged in Docker.
 
 If you’re evaluating this free course, this article shows how a graduate moves from a notebook to a small production app—what gets built, why each step matters, and how to approach the work methodically.
 

@@ -19,11 +19,11 @@ date: '2025-08-05'
 
 In our previous article, we profiled [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) graduate Serena Haidar’s [end-to-end waste-classifier capstone](/blog/how-to-build-waste-classifier-case-study-from-ml-zoomcamp.html). In this follow-up, Serena shares the lessons that mattered most—study cadence, how to get unstuck, and how the program shaped her approach to ML engineering.
 
-> DataTalks.Club’s [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on machine-learning fundamentals and deploying models to production. To earn a certificate, students must deliver an end-to-end final project and participate in peer review.
+> DataTalks.Club’s [ML Zoomcamp](/blog/machine-learning-zoomcamp.html) is a free, four-month online course on machine-learning fundamentals and deploying models to production. To earn a certificate, students must deliver an end-to-end final project and participate in peer review. The syllabus and registration are on the [course page](https://datatalks.club/courses/ml-zoomcamp).
 
 ## Key Lessons Learned
 
-### Could you tell us a bit about your background and the moment you decided to join [ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp)?
+### Could you tell us a bit about your background and the moment you decided to join ML Zoomcamp?
 
 **Serena**: Sure! I study computer and communications engineering (CCE) at college. While much of my coursework focuses on electronics, communications systems, and network protocols, I have always been moer drawn to math and programming. When I discovered the field of machine learning, I instantly knew it was the area I wanted to pursue.
 
