@@ -27,7 +27,7 @@ related:
     href: /academy/sessions/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 # The session recording: paste its public YouTube URL here (youtube.com/watch?v=... or youtu.be/...).
 # Empty shows "Recording coming soon" in the same frame.
 recording: https://youtu.be/roiT85s5vxA
@@ -112,7 +112,7 @@ Don't try to turn every conversation into a referral right away. Get to know the
 
 ## Program Length
 
-Someone asked how long the program takes. It's three months, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq/), the program runs Monday to Friday, 09:00 to 16:30 Berlin time, for 13 weeks. Start: April 2027.
+Someone asked how long the program takes. It's 54 teaching days, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq/), the program runs Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027). Start: 5 April 2027.
 
 ## A Skill List That Keeps Growing
 

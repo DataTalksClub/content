@@ -23,7 +23,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 The [Agentic Engineering program](/academy/agentic-engineering/) of DataTalks.Club Academy is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/agentic-engineering/?utm_source=article&utm_medium=article&utm_campaign=what-is-agentic-engineering&utm_content=top#signup-hero).
@@ -110,7 +110,7 @@ Start with [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp), my free cour
 
 If you want to practise this full-time with a group, there's the [Agentic Engineering program](/academy/agentic-engineering/). I based it on AI Dev Tools Zoomcamp and my experience running coding agents 24/7 for the last year. You take an idea to production: specs, a local version, deployment, CI/CD, monitoring and running agents in parallel. The [AI Engineering program](/academy/ai-engineering/) also covers working with coding agents, as part of building products on LLMs.
 
-Both programs run 3 months (13 weeks), Monday to Friday, 09:00 to 16:30 Berlin time, in Berlin or live online, with 15 seats. Both start in April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains how it works.
+Both programs run 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. Both start on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains how it works.
 
 ## FAQ
 

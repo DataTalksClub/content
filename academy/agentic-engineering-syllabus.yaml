@@ -5,7 +5,7 @@
 #                        {{ weeks }} is filled in from the weeks above
 #   de                   the German of the page's own sections, for the syllabus PDF
 program: agentic-engineering
-last_updated: '2026-11-28'
+last_updated: '2026-12-14'
 syllabus:
 - title:
     en: Foundations
@@ -140,7 +140,7 @@ overview:
   en: |-
     # Agentic Engineering
 
-    Last updated on 28 November 2026.
+    Last updated on 14 December 2026.
 
     In particular, I cover:
 
@@ -149,14 +149,14 @@ overview:
     - The prerequisites
     - The funding status
 
-    On 28 November 2026, on the [Agentic Engineering program page](https://datatalks.club/academy/agentic-engineering/) I list:
+    On 14 December 2026, on the [Agentic Engineering program page](https://datatalks.club/academy/agentic-engineering/) I list:
 
-    - Length: 3 months ({{ weeks }} weeks)
+    - Length: 54 teaching days ({{ weeks }} weeks, 5 April – 22 June 2027)
     - Language: English
-    - Format: Full-time, Monday to Friday 09:00 to 16:30 Berlin time, live, in Berlin or online
+    - Format: Full-time, Monday to Friday 08:30 to 16:45 Berlin time, live, in Berlin or online
     - Entry Level: Developers with 2+ years of experience
     - Group: 15 seats
-    - Start: April 2027
+    - Start: 5 April 2027
     - Teacher: Alexey Grigorev
     - Tools named on the page: Claude Code and Cursor
 
@@ -185,7 +185,7 @@ overview:
 
     ## Bildungsgutschein
 
-    On 28 November 2026 the program page states: "The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon."
+    On 14 December 2026 the program page states: "The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon."
 
     The case worker at the Agentur für Arbeit decides in a personal appointment whether a voucher is granted, before the course starts.
 
@@ -193,7 +193,7 @@ overview:
   de: |-
     # Agentic Engineering
 
-    Stand: 28. November 2026.
+    Stand: 14. Dezember 2026.
 
     Im Einzelnen gehe ich auf Folgendes ein:
 
@@ -202,14 +202,14 @@ overview:
     - Die Voraussetzungen
     - Den Stand der Förderung
 
-    Auf der [Programmseite Agentic Engineering](https://datatalks.club/academy/agentic-engineering/) liste ich am 28. November 2026 auf:
+    Auf der [Programmseite Agentic Engineering](https://datatalks.club/academy/agentic-engineering/) liste ich am 14. Dezember 2026 auf:
 
-    - Dauer: 3 Monate ({{ weeks }} Wochen)
+    - Dauer: 54 Unterrichtstage ({{ weeks }} Wochen, 5. April – 22. Juni 2027)
     - Sprache: Englisch
-    - Format: Vollzeit, montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit, live, in Berlin oder online
+    - Format: Vollzeit, montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit, live, in Berlin oder online
     - Zugang: Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung
     - Gruppe: 15 Plätze
-    - Start: April 2027
+    - Start: 5. April 2027
     - Dozent: Alexey Grigorev
     - Auf der Seite genannte Werkzeuge: Claude Code und Cursor
 
@@ -238,7 +238,7 @@ overview:
 
     ## Bildungsgutschein
 
-    Am 28. November 2026 steht auf der Programmseite dieser Satz: "Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze."
+    Am 14. Dezember 2026 steht auf der Programmseite dieser Satz: "Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze."
 
     Die Beraterin oder der Berater bei der Agentur für Arbeit entscheidet im persönlichen Gespräch, ob ein Bildungsgutschein bewilligt wird, und zwar bevor der Kurs beginnt.
 

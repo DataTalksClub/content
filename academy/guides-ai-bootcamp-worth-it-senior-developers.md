@@ -2,7 +2,7 @@
 layout: article
 path: /academy/guides/ai-bootcamp-worth-it-senior-developers/
 title: Is an AI Bootcamp Worth It for Senior Developers? | DataTalks.Club Academy
-description: A beginner bootcamp repeats what a senior developer already does. When a full-time AI program is worth three months, and when free courses are enough.
+description: A beginner bootcamp repeats what a senior developer already does. When a full-time AI program is worth 54 teaching days, and when free courses are enough.
 og_image: images/academy/og/home.png
 sitemap: 6
 eyebrow: Guide
@@ -23,7 +23,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 [DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamp-worth-it-senior-developers&utm_content=top#signup-hero).
@@ -38,7 +38,7 @@ A beginner course on a senior CV doesn't tell an interviewer much. They want to 
 
 ## The Four Questions to Ask About Any Program
 
-Before you give any program three months, check these four things:
+Before you give any program 54 teaching days, check these four things:
 
 1. Who's in the group? Ask what experience you need to get in. If the page says "no prior programming knowledge is required", it's a beginner program, whatever the title says.
 2. What's new for you? Go through the syllabus week by week and mark what you've already done at work. If you've marked most of the weeks, the program isn't for you.
@@ -93,10 +93,10 @@ For named programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-boo
 ## DataTalks.Club Academy in Short
 
 - Two programs: [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/)
-- 3 months (13 weeks), full-time, live, in English
-- Monday to Friday, 09:00 to 16:30 Berlin time, in Berlin or live online
+- 54 teaching days (5 April – 22 June 2027), full-time, live, in English
+- Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats
-- Start: April 2027
+- Start: 5 April 2027
 - Taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses
 - Bildungsgutschein (coming soon), explained in the [German Bildungsgutschein guide](/academy/bildungsgutschein/)
 

@@ -8,7 +8,7 @@ sitemap: 1
 hero:
   eyebrow: DataTalks.Club Academy
   headline: Live Full-Time Courses in Berlin or Online
-  lead: 'Two full-time programs for experienced developers in Germany: Agentic Engineering and AI Engineering. Three months of live classes in English, weekdays 09:00 to 16:30 Berlin time, in Berlin or online. You build a project every week.'
+  lead: 'Two full-time programs for experienced developers in Germany: Agentic Engineering and AI Engineering. 54 teaching days of live classes in English (5 April – 22 June 2027), weekdays 08:30 to 16:45 Berlin time, in Berlin or online. You build a project every week.'
 tracks:
   label: Choose a Program
   button_prefix: Explore

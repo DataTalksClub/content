@@ -23,7 +23,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 The [AI Engineering program](/academy/ai-engineering/) of DataTalks.Club Academy is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/ai-engineering/?utm_source=article&utm_medium=article&utm_campaign=backend-developer-to-ai-engineer&utm_content=top#signup-hero).
@@ -140,7 +140,7 @@ Start with [LLM Zoomcamp](/courses/llm-zoomcamp), my free course on building app
 
 If you want to do this full-time with a group, there's the [AI Engineering program](/academy/ai-engineering/). I based it on LLM Zoomcamp, AI Engineering Buildcamp, and my experience building AI products and putting them into production. You build and evaluate products that use LLMs. The program also covers working with coding agents, which is the focus of the [Agentic Engineering program](/academy/agentic-engineering/).
 
-The program is 3 months (13 weeks), Monday to Friday, 09:00 to 16:30 Berlin time, in Berlin or live online, with 15 seats. It starts in April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains how it works.
+The program is 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. It starts on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains how it works.
 
 ## FAQ
 

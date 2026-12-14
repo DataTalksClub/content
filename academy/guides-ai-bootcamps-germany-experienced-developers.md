@@ -7,7 +7,7 @@ og_image: images/academy/og/home.png
 sitemap: 6
 eyebrow: Guide
 heading: 'AI Bootcamps in Germany in 2027: Which Ones Are Built for Experienced Developers'
-lead: 'Most AI bootcamps in Germany take people who have never worked as developers. Ironhack''s AI Engineering bootcamp (9 weeks full-time) and Le Wagon''s AI Software bootcamp (2 months full-time) need no prior programming, and WBS Coding School says most of its courses are for beginners and career changers. Spiced Academy runs a 32-week AI Engineering program that asks for programming and maths, and Turing College asks for at least a year of coding. DataTalks.Club Academy is a 3-month full-time live program in English for developers with 2+ years of experience, with 15 seats. Start: April 2027. Bildungsgutschein funding is coming soon.'
+lead: 'Most AI bootcamps in Germany take people who have never worked as developers. Ironhack''s AI Engineering bootcamp (9 weeks full-time) and Le Wagon''s AI Software bootcamp (2 months full-time) need no prior programming, and WBS Coding School says most of its courses are for beginners and career changers. Spiced Academy runs a 32-week AI Engineering program that asks for programming and maths, and Turing College asks for at least a year of coding. DataTalks.Club Academy is a full-time live program in English for developers with 2+ years of experience (54 teaching days, 5 April – 22 June 2027), with 15 seats. Start: 5 April 2027. Bildungsgutschein funding is coming soon.'
 author: DataTalks.Club Academy
 published: '2026-11-24'
 related:
@@ -25,7 +25,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 Read about the [AI bootcamp in Berlin for experienced developers](/academy/) or [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamps-germany-experienced-developers&utm_content=top#signup-hero).
@@ -54,7 +54,7 @@ The entry levels below are quoted from each provider's own page, as of November 
 - neue fische, AI Engineering. Entry level: Basic programming and maths, though the page also says no IT background is needed. Length: 32 weeks full-time. Language: English or German. Where: Berlin or online.
 - Digitale Leute School, AI Software Engineering. Entry level: Ideally first practical experience in software development. Length: 3 months full-time, part-time or video course. Language: English. Where: Online.
 - Turing College, AI Engineering. Entry level: At least 1 year of Python or JavaScript. Length: 3 to 4 months, self-paced, 10+ hours a week. Language: English or German. Where: Online.
-- DataTalks.Club Academy, Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 3 months (13 weeks) full-time, live. Language: English. Where: Berlin or live online.
+- DataTalks.Club Academy, Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 54 teaching days (5 April – 22 June 2027) full-time, live. Language: English. Where: Berlin or live online.
 
 Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains the voucher in German.
 
@@ -84,7 +84,7 @@ So "for people who already code" usually means a year of experience or basic pro
 If you have several years of experience and want to learn AI skills, you can sort the options into three groups by length:
 
 - Short workshops of 2 to 5 days are good for an overview or one tool, but too short to build and evaluate a real project.
-- Programs of about 3 months: Digitale Leute School, Turing College and DataTalks.Club Academy are in this group. Check whether the teaching is live or self-paced, and what experience the other people in the group have.
+- Programs of about 11 weeks: Digitale Leute School, Turing College and DataTalks.Club Academy are in this group. Check whether the teaching is live or self-paced, and what experience the other people in the group have.
 - Long programs of 8 months or more: Spiced Academy and neue fische take 32 weeks for AI Engineering, and WBS Coding School lists programs of 10 or 12 months. You cover a lot of topics, but it takes up a large part of a year.
 
 ## Short Courses and Workshops
@@ -99,7 +99,7 @@ It mostly depends on how long you've worked as a developer:
 
 - Under 2 years as a developer: a career-starter program or a free course is the right fit. The free [DataTalks.Club Zoomcamps](/courses) are a good place to start, for example [LLM Zoomcamp](/courses/llm-zoomcamp).
 - 2+ years as a developer: look for a program that skips the basics and focuses on building with LLMs or coding agents. Ask who else is in the group.
-- Team leads: you may not need a full program. A short workshop for the overview, plus time to build one project yourself, can be enough. If you want to get hands-on again, a 3-month program makes sense.
+- Team leads: you may not need a full program. A short workshop for the overview, plus time to build one project yourself, can be enough. If you want to get hands-on again, an 11-week program makes sense.
 
 If you're unsure about full-time, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
 
@@ -112,12 +112,12 @@ Le Wagon teaches in person in Berlin as well as online. Spiced Academy and neue 
 DataTalks.Club Academy is a full-time live program in English for experienced developers in Germany.
 
 - For: developers with 2+ years of experience
-- Schedule: Monday to Friday, 09:00 to 16:30 Berlin time
-- Length: 3 months (13 weeks)
+- Schedule: Monday to Friday, 08:30 to 16:45 Berlin time
+- Length: 54 teaching days (5 April – 22 June 2027)
 - Language: English
 - Where: Berlin or live online
 - Group: 15 seats
-- Start: April 2027
+- Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
 There are two programs. In the [Agentic Engineering program](/academy/agentic-engineering/) you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. In the [AI Engineering program](/academy/ai-engineering/) you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.
@@ -142,8 +142,8 @@ No, but most are. For several of them you don't need to know how to program. The
 
 ### How Long Does an AI Bootcamp in Germany Take?
 
-From 5 days for short courses to 32 weeks for the longest AI Engineering programs. Programs for experienced developers take about 3 months.
+From 5 days for short courses to 32 weeks for the longest AI Engineering programs. Programs for experienced developers take about 11 weeks.
 
 ### Is DataTalks.Club Academy an AI Bootcamp?
 
-It's a 3-month full-time live program in English for developers with 2+ years of experience. There are two programs: Agentic Engineering and AI Engineering. It starts in April 2027.
+It's a full-time live program in English (54 teaching days, 5 April – 22 June 2027) for developers with 2+ years of experience. There are two programs: Agentic Engineering and AI Engineering. It starts on 5 April 2027.

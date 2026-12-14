@@ -7,7 +7,7 @@ og_image: images/academy/og/home.png
 sitemap: 6
 eyebrow: Guide
 heading: 'Free Zoomcamps or the Full-Time Academy: Which DataTalks.Club Course Fits You'
-lead: 'DataTalks.Club Zoomcamps are free online courses that anyone can join. DataTalks.Club Academy is a separate full-time live program in English for experienced developers in Germany, with two programs, Agentic Engineering and AI Engineering, each 3 months, Monday to Friday, 09:00 to 16:30 Berlin time, with 15 seats. Start: April 2027. Bildungsgutschein funding is coming soon.'
+lead: 'DataTalks.Club Zoomcamps are free online courses that anyone can join. DataTalks.Club Academy is a separate full-time live program in English for experienced developers in Germany, with two programs, Agentic Engineering and AI Engineering, each 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, with 15 seats. Start: 5 April 2027. Bildungsgutschein funding is coming soon.'
 author: DataTalks.Club Academy
 published: '2026-11-24'
 related:
@@ -25,7 +25,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 The Zoomcamps and the Academy both come from DataTalks.Club, and the Academy builds on Zoomcamp material, but they're for different people.
@@ -44,9 +44,9 @@ You'll find the current list on the [courses page](/courses). The two closest to
 
 [DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience.
 
-- Start: April 2027
-- Length: 3 months (13 weeks)
-- Schedule: Monday to Friday, 09:00 to 16:30 Berlin time
+- Start: 5 April 2027
+- Length: 54 teaching days (5 April – 22 June 2027)
+- Schedule: Monday to Friday, 08:30 to 16:45 Berlin time
 - Where: Berlin or live online
 - Language: English
 - Group: 15 seats
@@ -67,7 +67,7 @@ So the Academy doesn't replace the Zoomcamps. Each Academy program starts from o
 ## Side by Side
 
 - Cost: the Zoomcamps are free. DataTalks.Club Academy is paid, and Bildungsgutschein funding is coming soon.
-- Schedule: the Zoomcamps have recorded modules and live office hours, at your own pace. The Academy is full-time and live, Monday to Friday, 09:00 to 16:30 Berlin time, for 3 months.
+- Schedule: the Zoomcamps have recorded modules and live office hours, at your own pace. The Academy is full-time and live, Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027).
 - Who it's for: the Zoomcamps are for anyone who wants to learn, anywhere. The Academy is for developers in Germany with 2+ years of experience.
 - Group size: the Zoomcamps have no limit, since anyone can join. The Academy has 15 seats.
 - Who teaches: course instructors teach the Zoomcamps, with help from the community in Slack. At the Academy, Alexey Grigorev teaches live, every session.
@@ -80,13 +80,13 @@ The Zoomcamps are a better fit if:
 - You have less than 2 years of experience as a developer, or you've never programmed. Start with the Zoomcamps and come back later.
 - You want to keep your job and study in the evenings or at weekends. The Academy takes your whole working day.
 - You live outside Germany and want to learn at your own pace.
-- You want to try a topic before you spend 3 months on it.
+- You want to try a topic before you spend 54 teaching days on it.
 
 A Zoomcamp is also good preparation for the Academy, but you don't need to finish one to apply.
 
 ## Who the Academy Is For
 
-The Academy is for developers with 2+ years of experience who live in Germany and can study full days, Monday to Friday, for 3 months. You might have been laid off, be in a notice period, be looking for a job, or have a job and want to learn new skills.
+The Academy is for developers with 2+ years of experience who live in Germany and can study full days, Monday to Friday, for 54 teaching days (5 April – 22 June 2027). You might have been laid off, be in a notice period, be looking for a job, or have a job and want to learn new skills.
 
 Neither program starts with basics like installing Git or Docker. You should already write code and want to learn agentic engineering or AI engineering in depth, with a teacher in the room or on the call every day.
 
@@ -119,4 +119,4 @@ No. The Academy is for developers with 2+ years of experience. If you have less 
 
 ### When Does DataTalks.Club Academy Start?
 
-It starts in April 2027, with 15 seats. Join the waitlist and you'll hear first when applications open.
+It starts on 5 April 2027, with 15 seats. Join the waitlist and you'll hear first when applications open.

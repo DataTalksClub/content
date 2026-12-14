@@ -107,7 +107,7 @@ audience:
   note: If you've never written code, these sessions will move too fast. My free [Zoomcamps](/courses/) are a better place to start.
 schedule:
   heading: Two Mondays at 17:00, a Final Tuesday at 16:30 Berlin Time
-  after: After the talk and Q&A I spend about ten minutes on the full-time program starting April 2027 and on how the Bildungsgutschein works. If you're not interested, you can leave before that part.
+  after: After the talk and Q&A I spend about ten minutes on the full-time program starting 5 April 2027 and on how the Bildungsgutschein works. If you're not interested, you can leave before that part.
 host:
   heading: Who Runs the Sessions
   text: I'm Alexey Grigorev. I've worked in software engineering and machine learning for 15 years and have been teaching online since 2020, when I founded DataTalks.Club. I have taught more than 100,000 students in DataTalks.Club courses. I also wrote Machine Learning Bookcamp.
@@ -126,7 +126,7 @@ faq:
   - question: I Don't Live in Berlin. Can I Join?
     answer: Yes. The job market and Agentur für Arbeit examples are for Germany, while the rest applies anywhere.
   - question: Is This a Sales Pitch for a Course?
-    answer: Each session starts with a 15 to 20 minute talk and Q&A. At the end I spend about 10 minutes on the full-time program for 15 people starting April 2027. Bildungsgutschein (coming soon).
+    answer: Each session starts with a 15 to 20 minute talk and Q&A. At the end I spend about 10 minutes on the full-time program for 15 people starting 5 April 2027. Bildungsgutschein (coming soon).
   - question: I've Already Done an AI Bootcamp or a Prompting Course. Will This Be the Same?
     answer: No. These sessions assume you write software, so there's no ChatGPT intro.
   - question: Do I Need to Know Python?
@@ -149,7 +149,7 @@ form:
     label: Employed, want to upskill
   - value: other
     label: Something else
-  optin_label: Also tell me about the April 2027 full-time program
+  optin_label: Also tell me about the 5 April 2027 full-time program
   privacy_label: Privacy
 calendar:
   prodid: -//DataTalks.Club//Hireable with AI//EN

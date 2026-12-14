@@ -28,7 +28,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 English-speaking developers in Germany hear about the voucher from colleagues and on Reddit, and then find out that the official pages are only in German. This page explains how it all works in English, with the German terms you'll see on the forms and links to the official rules. If you prefer German, there's also a [German Bildungsgutschein guide](/academy/bildungsgutschein/) that covers the same programs.
@@ -121,9 +121,9 @@ You'll find courses you can pay for with a voucher in [mein NOW](https://mein-no
 
 ## DataTalks.Club Academy and the Bildungsgutschein
 
-DataTalks.Club Academy is a full-time live program in English for experienced developers in Germany. It's taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses. There are two programs, [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/). Each runs 3 months (13 weeks), Monday to Friday, 09:00 to 16:30 Berlin time, in Berlin or live online, with 15 seats.
+DataTalks.Club Academy is a full-time live program in English for experienced developers in Germany. It's taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses. There are two programs, [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/). Each runs 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats.
 
-Both start in April 2027, and Bildungsgutschein funding is coming soon.
+Both start on 5 April 2027, and Bildungsgutschein funding is coming soon.
 
 ## German Terms You Will See
 
@@ -160,4 +160,4 @@ No. If you already have a profession, further training is at the adviser's discr
 
 ### Can I Pay for DataTalks.Club Academy with a Bildungsgutschein?
 
-Bildungsgutschein funding is coming soon. The Agentur für Arbeit decides on each voucher in a counselling appointment before the course starts. The price is EUR 10,000 plus VAT; VAT-exempt for Bildungsgutschein-funded seats.
+Bildungsgutschein funding is coming soon. The Agentur für Arbeit decides on each voucher in a counselling appointment before the course starts. The price is EUR 10,000 + VAT if applicable.

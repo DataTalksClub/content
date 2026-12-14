@@ -25,7 +25,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 [DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=laid-off-developer-germany-first-four-weeks&utm_content=top#signup-hero).
@@ -90,7 +90,7 @@ You can use it in several ways, and combine them:
 - Job search: networking and referrals work better than mass applications. I wrote about this in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai/).
 - Free courses in your own time, while you keep looking for work.
 - Short workshops for one specific skill.
-- A full-time program of about three months, if you want to change how you work.
+- A full-time program of about 11 weeks, if you want to change how you work.
 
 Many developer job ads now ask for AI skills. We counted developer jobs in Germany on arbeitnow in the week of 7 to 14 November 2026: 86 of 588 ads named Claude Code, Cursor, Copilot, Codex or AI-assisted coding. It's an approximate count, since we just searched the ad texts for these terms.
 
@@ -100,7 +100,7 @@ If you want to use the time to learn AI skills, these are your options, from the
 
 1. Free Zoomcamps: [LLM Zoomcamp](/courses/llm-zoomcamp) for building applications on LLMs, and [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp) for working with coding agents. They're free, online and at your own pace.
 2. Short workshops of a few hours to a few days, for one skill.
-3. Programs of about three months: check who they're for, because many long programs start from programming basics. For four questions to ask about any program, read [Is an AI Bootcamp Worth It for Senior Developers in Germany](/academy/guides/ai-bootcamp-worth-it-senior-developers/). For a list of programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers/). If you're deciding between formats, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
+3. Programs of about 11 weeks: check who they're for, because many long programs start from programming basics. For four questions to ask about any program, read [Is an AI Bootcamp Worth It for Senior Developers in Germany](/academy/guides/ai-bootcamp-worth-it-senior-developers/). For a list of programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers/). If you're deciding between formats, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
 
 ## Training While You Are Unemployed: What Exists
 
@@ -109,10 +109,10 @@ The Agentur für Arbeit can fund further training with a Bildungsgutschein (educ
 ## DataTalks.Club Academy in Short
 
 - Two programs: [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/)
-- 3 months (13 weeks), full-time, live, in English
-- Monday to Friday, 09:00 to 16:30 Berlin time, in Berlin or live online
+- 54 teaching days (5 April – 22 June 2027), full-time, live, in English
+- Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats
-- Start: April 2027
+- Start: 5 April 2027
 - Taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses
 - Bildungsgutschein (coming soon)
 

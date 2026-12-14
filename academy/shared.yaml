@@ -27,9 +27,9 @@ facts:
   label: Key Facts
   items:
   - label: Start
-    value: April 2027
+    value: 5 April 2027
   - label: Format
-    value: Full-time, live, 13 weeks
+    value: Full-time, live online, 54 teaching days (5 April – 22 June 2027)
   - label: Where
     value: Berlin or live online
   - label: Language
@@ -66,7 +66,7 @@ interviews:
 schedule:
   heading: Schedule
   paragraphs:
-  - Monday to Friday, 09:00 to 16:30 Berlin time, for 13 weeks from April 2027.
+  - Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days from 5 April to 22 June 2027 (520 UE, live online).
   - Every day is live, in Berlin or online on the same schedule. Each week ends with something you ship and I review.
 fit:
   heading: Who This Is For
@@ -103,13 +103,13 @@ faq:
   - question: Who Is This For, and Who Is It Not For?
     answer: For developers with 2+ years of programming experience who live and work in Germany, whether you are laid off, in your notice period, job hunting or employed and upskilling. It is not for beginners and does not start with basics like Git or Docker, and it does not fit if you can only study in the evenings.
   - question: When Does the Next Cohort Start?
-    answer: 'April 2027. Join the waitlist and you hear first when applications open.'
+    answer: '5 April 2027. Join the waitlist and you hear first when applications open.'
   - question: How Much Time Does It Take?
-    answer: 'Full-time: Monday to Friday, 09:00 to 16:30 Berlin time, live, for 3 months (13 weeks). You need to be available for the full schedule.'
+    answer: 'Full-time: Monday to Friday, 08:30 to 16:45 Berlin time, live, for 54 teaching days (5 April – 22 June 2027). You need to be available for the full schedule.'
   - question: Is It Online or in Berlin?
     answer: Berlin or live online. Online participants join live on the same Monday to Friday schedule. After you join the waitlist you can say which one you prefer.
   - question: Can the Agentur für Arbeit or the Jobcenter Pay for It?
-    answer: 'Soon. Bildungsgutschein funding for both programs is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 plus VAT; VAT-exempt for Bildungsgutschein-funded seats. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
+    answer: 'Soon. Bildungsgutschein funding for both programs is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 + VAT if applicable. The program runs regardless of AZAV certification; the funding decision is expected in January–February 2027. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
   - question: Do I Need a Powerful Computer or a GPU?
     answer: No, a laptop with internet access is enough. Coding agents and the applications you build send API requests to model providers.
   - question: Do You Cover Job Search and Portfolio?
@@ -120,7 +120,7 @@ faq:
     answer: I use it only to write to you about this program and its application. You can ask me to delete it at any time. Details are in the [privacy notice](/academy/privacy/).
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 signup:
   program_label: Program
   name_label: Name
@@ -171,7 +171,7 @@ signup:
       - value: native
         label: Native
     - key: full_day_availability
-      question: Can you study full days, Monday to Friday, 09:00 to 16:30, for 3 months?
+      question: Can you study full days, Monday to Friday, 08:30 to 16:45, for 54 teaching days (5 April – 22 June 2027)?
       options:
       - value: 'yes'
         label: 'Yes'
@@ -237,11 +237,11 @@ syllabus_pdf:
     en: 'DataTalks.Club Academy: Syllabus'
     de: 'DataTalks.Club Academy: Lehrplan'
   facts:
-    en: 3 months, full-time, live, in English, Berlin or online, 15 seats, start April 2027
-    de: '3 Monate, Vollzeit, live, auf Englisch, in Berlin oder live online, 15 Plätze, Start: April 2027.'
+    en: 520 UE, 54 teaching days, full-time, live online in English, 15 seats, 5 April – 22 June 2027
+    de: '520 UE, 54 Unterrichtstage, Vollzeit, live online auf Englisch, 15 Plätze, 5. April – 22. Juni 2027.'
   hours:
-    en: Class Monday to Friday, 09:00 to 16:30 Berlin time.
-    de: Unterricht montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit.
+    en: Class Monday to Friday, 08:30 to 16:45 Berlin time.
+    de: Unterricht montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit.
   funding:
     en: The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
     de: Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze.

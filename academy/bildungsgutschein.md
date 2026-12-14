@@ -9,12 +9,12 @@ alternates:
 - lang: x-default
   path: /academy/guides/bildungsgutschein-in-english/
 title: Bildungsgutschein für KI-Weiterbildung auf Englisch | DataTalks.Club Academy
-description: 'KI-Weiterbildung auf Englisch für erfahrene Softwareentwickler in Deutschland, konzipiert für den Bildungsgutschein (AZAV-Zertifizierung folgt). Start: April 2027.'
+description: 'KI-Weiterbildung auf Englisch für erfahrene Softwareentwickler in Deutschland, konzipiert für den Bildungsgutschein (AZAV-Zertifizierung folgt). Start: 5. April 2027.'
 sitemap: 5
 hero:
   eyebrow: DataTalks.Club Academy
   headline: Bildungsgutschein für KI‑Weiterbildung auf Englisch
-  lead: 'DataTalks.Club Academy bietet zwei Vollzeit-Weiterbildungen auf Englisch für erfahrene Softwareentwickler in Deutschland: Agentic Engineering (KI-gestützte Softwareentwicklung mit Coding Agents wie Claude Code und Cursor) und AI Engineering (KI-Agenten und LLM-Anwendungen entwickeln und in Produktion bringen). Beide dauern 13 Wochen, montags bis freitags 09:00 bis 16:30 Uhr, in Berlin oder live online, Start April 2027, 15 Plätze, Unterricht durch Alexey Grigorev. Die Programme sind für die Förderung per Bildungsgutschein (AZAV) konzipiert, die Zertifizierung folgt in Kürze.'
+  lead: 'DataTalks.Club Academy bietet zwei Vollzeit-Weiterbildungen auf Englisch für erfahrene Softwareentwickler in Deutschland: Agentic Engineering (KI-gestützte Softwareentwicklung mit Coding Agents wie Claude Code und Cursor) und AI Engineering (KI-Agenten und LLM-Anwendungen entwickeln und in Produktion bringen). Beide dauern 54 Unterrichtstage (5. April – 22. Juni 2027), montags bis freitags 08:30 bis 16:45 Uhr, in Berlin oder live online, Start 5. April 2027, 15 Plätze, Unterricht durch Alexey Grigorev. Die Programme sind für die Förderung per Bildungsgutschein (AZAV) konzipiert, die Zertifizierung folgt in Kürze.'
 english:
   text: 'For English, check this page:'
   link:
@@ -24,9 +24,9 @@ facts:
   label: Fakten im Überblick
   items:
   - label: Start
-    value: April 2027
+    value: 5 April 2027
   - label: Format
-    value: Vollzeit, live, 13 Wochen
+    value: Vollzeit, live online, 54 Unterrichtstage (5. April – 22. Juni 2027)
   - label: Ort
     value: Berlin oder live online
   - label: Sprache
@@ -49,7 +49,7 @@ fit:
   - Sie noch keine Berufserfahrung im Entwickeln haben oder einen Quereinstieg von Null suchen.
 programs:
   heading: Die beiden Programme
-  intro: Beide Programme sind Vollzeit, live, auf Englisch, in Berlin oder live online. Der Unterricht findet montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit statt und dauert 3 Monate (13 Wochen). Alexey Grigorev unterrichtet selbst und prüft jedes Projekt.
+  intro: Beide Programme sind Vollzeit, live, auf Englisch, in Berlin oder live online. Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit statt und dauert 54 Unterrichtstage (5. April – 22. Juni 2027). Alexey Grigorev unterrichtet selbst und prüft jedes Projekt.
   items:
   - slug: agentic-engineering
     name: Agentic Engineering
@@ -81,7 +81,7 @@ guide:
     href: https://www.arbeitsagentur.de/unternehmen/finanziell/foerderung-von-weiterbildung/individuelle-foerderung
 join:
   heading: Auf die Warteliste
-  text: 'Start: April 2027. Tragen Sie sich auf der englischen Programmseite in die Warteliste ein. Sie hören zuerst, wenn die Bewerbung öffnet.'
+  text: 'Start: 5. April 2027. Tragen Sie sich auf der englischen Programmseite in die Warteliste ein. Sie hören zuerst, wenn die Bewerbung öffnet.'
   actions:
   - label: Agentic Engineering
     href: /academy/agentic-engineering/#signup-hero
@@ -92,13 +92,13 @@ faq:
   heading: Häufige Fragen
   items:
   - question: 'Wann startet das Programm, und wo findet es statt?'
-    answer: 'Das Programm startet im April 2027 und dauert 3 Monate (13 Wochen). Der Unterricht findet montags bis freitags von 09:00 bis 16:30 Uhr Berliner Zeit statt, in Berlin oder live online. Es gibt 15 Plätze.'
+    answer: 'Das Programm startet am 5. April 2027 und dauert 54 Unterrichtstage (5. April – 22. Juni 2027). Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit statt, in Berlin oder live online. Es gibt 15 Plätze.'
   - question: 'In welcher Sprache wird unterrichtet?'
     answer: 'Der Unterricht ist auf Englisch. Wenn Sie den Unterricht auf Deutsch haben möchten, ist eine andere Schule besser geeignet.'
   - question: 'Für wen ist das Programm gedacht?'
     answer: 'Es ist für Softwareentwicklerinnen und Softwareentwickler mit mindestens 2 Jahren Berufserfahrung, die in Deutschland leben und Vollzeit lernen können. Wer noch keine Berufserfahrung im Entwickeln hat oder einen Quereinstieg von Null sucht, ist hier nicht richtig.'
   - question: 'Kann ich das Programm mit einem Bildungsgutschein fördern lassen?'
-    answer: 'Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze. Ob ein Bildungsgutschein in Ihrem Fall bewilligt wird, entscheidet Ihre Beraterin oder Ihr Berater bei der Agentur für Arbeit im persönlichen Gespräch, bevor der Kurs beginnt. Der Preis beträgt 10.000 EUR zzgl. MwSt.; für Bildungsgutschein-geförderte Plätze umsatzsteuerfrei nach § 4 Nr. 15b UStG.'
+    answer: 'Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze. Ob ein Bildungsgutschein in Ihrem Fall bewilligt wird, entscheidet Ihre Beraterin oder Ihr Berater bei der Agentur für Arbeit im persönlichen Gespräch, bevor der Kurs beginnt. Das Programm findet unabhängig von der AZAV-Zertifizierung statt; die Förderentscheidung wird im Januar–Februar 2027 erwartet. Der Preis beträgt 10.000 EUR zzgl. MwSt., falls zutreffend.'
   - question: 'Was bringe ich zum Beratungsgespräch mit?'
     answer: 'Bringen Sie fünf bis zehn aktuelle, möglichst regionale Stellenanzeigen mit, in denen genau diese Kenntnisse verlangt werden, außerdem Ihren Lebenslauf mit einer kurzen Übersicht Ihrer bisherigen Bewerbungen und eine knappe Begründung, warum dieses Programm für erfahrene Entwickler die Lücke schließt.'
   - question: 'Wo finde ich das Unternehmensleitbild?'

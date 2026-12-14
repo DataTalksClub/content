@@ -2,7 +2,7 @@
 layout: program
 path: /academy/agentic-engineering/
 title: Agentic Engineering Course in English for Experienced Developers | DataTalks.Club Academy
-description: 'Learn to ship software with coding agents like Claude Code. Full-time live program in English for developers with 2+ years in Germany. Start: April 2027.'
+description: 'Learn to ship software with coding agents like Claude Code. Full-time live program in English for developers with 2+ years in Germany. Start: 5 April 2027.'
 og_image: images/academy/og/agentic-engineering.png
 sitemap: 2
 program:
@@ -17,7 +17,7 @@ highlights:
 hero:
   eyebrow: Agentic Engineering
   headline: Ship Software with Coding Agents
-  lead: 'Agentic Engineering is a 3-month full-time live program in English for developers with 2+ years of experience in Germany. You learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result.'
+  lead: 'Agentic Engineering is a full-time live program in English for developers with 2+ years of experience in Germany (54 teaching days, 5 April – 22 June 2027). You learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result.'
   basis: This program builds on AI Dev Tools Zoomcamp, my free course on the basics of agentic engineering. It also builds on my experience running coding agents 24/7 for the last year. I write a lot about that on my Substack.
 outcomes:
   heading: What You Can Do by the End
@@ -64,5 +64,5 @@ schema:
   instructor: Alexey Grigorev
   provider: DataTalks.Club
   provider_url: https://datatalks.club
-  workload: Monday to Friday, 09:00 to 16:30 Berlin time, 13 weeks
+  workload: Monday to Friday, 08:30 to 16:45 Berlin time, 54 teaching days (5 April – 22 June 2027)
 ---

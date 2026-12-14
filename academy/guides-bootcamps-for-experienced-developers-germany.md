@@ -7,7 +7,7 @@ og_image: images/academy/og/home.png
 sitemap: 6
 eyebrow: Guide
 heading: 'Le Wagon, Ironhack, Spiced Academy or WBS Coding School: Which Bootcamp Fits an Experienced Developer in Germany'
-lead: 'Le Wagon, Ironhack, Spiced Academy and WBS Coding School mainly teach people who are new to the field. Le Wagon (2 months full-time) and Ironhack (9 to 11 weeks full-time) say their main bootcamps need no prior programming, WBS Coding School (mostly 12 to 17 weeks full-time) says most of its courses are designed for beginners and career changers, and Spiced Academy runs programs from 16 weeks for beginners to 32 weeks for AI Engineering. Turing College and Digitale Leute School ask for some coding experience. DataTalks.Club Academy is a 3-month full-time live program in English for developers with 2+ years of experience, with 15 seats. Start: April 2027. Bildungsgutschein funding is coming soon.'
+lead: 'Le Wagon, Ironhack, Spiced Academy and WBS Coding School mainly teach people who are new to the field. Le Wagon (2 months full-time) and Ironhack (9 to 11 weeks full-time) say their main bootcamps need no prior programming, WBS Coding School (mostly 12 to 17 weeks full-time) says most of its courses are designed for beginners and career changers, and Spiced Academy runs programs from 16 weeks for beginners to 32 weeks for AI Engineering. Turing College and Digitale Leute School ask for some coding experience. DataTalks.Club Academy is a full-time live program in English for developers with 2+ years of experience (54 teaching days, 5 April – 22 June 2027), with 15 seats. Start: 5 April 2027. Bildungsgutschein funding is coming soon.'
 author: DataTalks.Club Academy
 published: '2026-11-24'
 related:
@@ -25,7 +25,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 Read about [DataTalks.Club Academy](/academy/) or [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=bootcamps-for-experienced-developers-germany&utm_content=top#signup-hero).
@@ -52,7 +52,7 @@ The entry levels below are in each school's own words, as of November 2026.
 - Ironhack. Programs: AI Engineering, Web Development, Data Analytics, UX/UI Design, Data Science & ML. Entry level: No prior technical experience needed for AI Engineering, Web Development, Data Analytics and UX/UI Design. Length: 9 to 11 weeks full-time, 24 weeks part-time. Language: English. Where: Live online, including the Berlin cohorts.
 - Spiced Academy. Programs: Software Development with AI, Data Science & AI, Data Analytics & AI, AI Engineering and more. Entry level: From open to everyone to programming and maths required, by program. Length: 16 to 32 weeks full-time. Language: English or German, by program. Where: Berlin or online, by program.
 - WBS Coding School. Programs: AI Software Development, Data Science, Data Analytics, AI Agents & Automations and more. Entry level: Most courses are for beginners and career changers. Length: Mostly 12 to 17 weeks full-time, some programs of 10 or 12 months. Language: English or German. Where: Online.
-- DataTalks.Club Academy. Programs: Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 3 months (13 weeks) full-time, live. Language: English. Where: Berlin or live online.
+- DataTalks.Club Academy. Programs: Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 54 teaching days (5 April – 22 June 2027) full-time, live. Language: English. Where: Berlin or live online.
 
 Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains the voucher in German.
 
@@ -127,12 +127,12 @@ For the full list, sorted by entry level, read [AI Bootcamps in Germany for Expe
 DataTalks.Club Academy is a full-time live program in English for experienced developers in Germany.
 
 - For: developers with 2+ years of experience
-- Schedule: Monday to Friday, 09:00 to 16:30 Berlin time
-- Length: 3 months (13 weeks)
+- Schedule: Monday to Friday, 08:30 to 16:45 Berlin time
+- Length: 54 teaching days (5 April – 22 June 2027)
 - Language: English
 - Where: Berlin or live online
 - Group: 15 seats
-- Start: April 2027
+- Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
 There are two programs, the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/). Neither starts with basics like installing Git or Docker.
@@ -155,4 +155,4 @@ Turing College wants at least a year of Python or JavaScript, and Digitale Leute
 
 ### Is DataTalks.Club Academy a Coding Bootcamp?
 
-No. It doesn't teach programming from scratch. It's a 3-month full-time live program in English for developers with 2+ years of experience. There are two programs: Agentic Engineering and AI Engineering. It starts in April 2027.
+No. It doesn't teach programming from scratch. It's a full-time live program in English (54 teaching days, 5 April – 22 June 2027) for developers with 2+ years of experience. There are two programs: Agentic Engineering and AI Engineering. It starts on 5 April 2027.

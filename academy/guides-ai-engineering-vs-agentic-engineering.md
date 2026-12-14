@@ -25,7 +25,7 @@ related:
     href: /academy/faq/
 join:
   heading: Join the Waitlist
-  text: 'Start: April 2027. Join the waitlist and you hear first when applications open.'
+  text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
 Job ads now mention "AI", "agents", "LLM" and "Claude Code" side by side. Below I explain what each term means, what companies ask for under each one, and how to choose based on the work you already do.
@@ -92,7 +92,7 @@ In DataTalks.Club Academy each program includes a module on the other one:
 
 Start with the free courses. [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) covers the basics of agentic engineering. [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) covers building applications on top of LLMs.
 
-If you want to go further full-time, DataTalks.Club Academy has two programs. Both are 3 months (13 weeks), full-time and live, Monday to Friday, 09:00 to 16:30 Berlin time. They're in English, in Berlin or live online, with 15 seats, and they start in April 2027. Bildungsgutschein funding is coming soon. To see how the voucher works, read the [Bildungsgutschein guide in English](/academy/guides/bildungsgutschein-in-english/) or the [German Bildungsgutschein guide](/academy/bildungsgutschein/).
+If you want to go further full-time, DataTalks.Club Academy has two programs. Both are 54 teaching days (5 April – 22 June 2027), full-time and live, Monday to Friday, 08:30 to 16:45 Berlin time. They're in English, in Berlin or live online, with 15 seats, and they start in April 2027. Bildungsgutschein funding is coming soon. To see how the voucher works, read the [Bildungsgutschein guide in English](/academy/guides/bildungsgutschein-in-english/) or the [German Bildungsgutschein guide](/academy/bildungsgutschein/).
 
 I based the [Agentic Engineering program](/academy/agentic-engineering/) on AI Dev Tools Zoomcamp and on my experience running coding agents 24/7 for the last year. At the end, you ship a working web application for a real user task.
 

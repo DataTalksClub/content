@@ -2,7 +2,7 @@
 layout: program
 path: /academy/ai-engineering/
 title: AI Engineering Course in English for Experienced Developers | DataTalks.Club Academy
-description: 'Learn to build and evaluate LLM products. Full-time live program in English for developers with 2+ years in Germany. Start: April 2027, 15 seats.'
+description: 'Learn to build and evaluate LLM products. Full-time live program in English for developers with 2+ years in Germany. Start: 5 April 2027, 15 seats.'
 og_image: images/academy/og/ai-engineering.png
 sitemap: 3
 program:
@@ -17,7 +17,7 @@ highlights:
 hero:
   eyebrow: AI Engineering
   headline: Build and Evaluate LLM Applications
-  lead: 'AI Engineering is a 3-month full-time live program in English for developers with 2+ years of experience in Germany. You learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.'
+  lead: 'AI Engineering is a full-time live program in English for developers with 2+ years of experience in Germany (54 teaching days, 5 April – 22 June 2027). You learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.'
   basis: This program turns AI Engineering Buildcamp, the course I have taught for a year and a half, into a full-time program. It also builds on LLM Zoomcamp and my experience building AI products and putting them in production.
 outcomes:
   heading: What You Can Do by the End
@@ -62,5 +62,5 @@ schema:
   instructor: Alexey Grigorev
   provider: DataTalks.Club
   provider_url: https://datatalks.club
-  workload: Monday to Friday, 09:00 to 16:30 Berlin time, 13 weeks
+  workload: Monday to Friday, 08:30 to 16:45 Berlin time, 54 teaching days (5 April – 22 June 2027)
 ---
