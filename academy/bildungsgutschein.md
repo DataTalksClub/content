@@ -9,12 +9,12 @@ alternates:
 - lang: x-default
   path: /academy/guides/bildungsgutschein-in-english/
 title: Bildungsgutschein für KI-Weiterbildung auf Englisch | DataTalks.Club Academy
-description: 'KI-Weiterbildung auf Englisch für erfahrene Softwareentwickler in Deutschland. Förderung per Bildungsgutschein in Kürze. Start: April 2027.'
+description: 'KI-Weiterbildung auf Englisch für erfahrene Softwareentwickler in Deutschland, konzipiert für den Bildungsgutschein (AZAV-Zertifizierung folgt). Start: April 2027.'
 sitemap: 5
 hero:
   eyebrow: DataTalks.Club Academy
   headline: Bildungsgutschein für KI‑Weiterbildung auf Englisch
-  lead: 'DataTalks.Club Academy bietet zwei Vollzeit-Weiterbildungen auf Englisch für erfahrene Softwareentwickler in Deutschland: Agentic Engineering und AI Engineering. Beide dauern 3 Monate, montags bis freitags von 09:00 bis 16:30 Uhr, in Berlin oder live online. Förderung per Bildungsgutschein in Kürze. Start: April 2027.'
+  lead: 'DataTalks.Club Academy bietet zwei Vollzeit-Weiterbildungen auf Englisch für erfahrene Softwareentwickler in Deutschland: Agentic Engineering (KI-gestützte Softwareentwicklung mit Coding Agents wie Claude Code und Cursor) und AI Engineering (KI-Agenten und LLM-Anwendungen entwickeln und in Produktion bringen). Beide dauern 13 Wochen, montags bis freitags 09:00 bis 16:30 Uhr, in Berlin oder live online, Start April 2027, 15 Plätze, Unterricht durch Alexey Grigorev. Die Programme sind für die Förderung per Bildungsgutschein (AZAV) konzipiert, die Zertifizierung folgt in Kürze.'
 english:
   text: 'For English, check this page:'
   link:
@@ -34,7 +34,7 @@ facts:
   - label: Plätze
     value: '15'
   - label: Förderung
-    value: Bildungsgutschein (in Kürze)
+    value: Bildungsgutschein (AZAV-Zertifizierung folgt)
 fit:
   heading: Für wen das gedacht ist
   for_title: Passend für Sie, wenn
@@ -66,7 +66,7 @@ guide:
   paragraphs:
   - Ein Bildungsgutschein ist eine Förderung der Agentur für Arbeit. Damit kann eine anerkannte berufliche Weiterbildung übernommen werden, wenn sie in Ihrem Fall nötig ist. Die Entscheidung trifft Ihre Beraterin oder Ihr Berater im persönlichen Gespräch, bevor der Kurs beginnt.
   - Seit dem 1. Januar 2025 übernimmt die Agentur für Arbeit die Weiterbildungsberatung und entscheidet über den Bildungsgutschein, auch wenn Sie Bürgergeld beziehen und zunächst über das Jobcenter kommen.
-  - Förderung per Bildungsgutschein in Kürze. Sprechen Sie früh mit Ihrer Agentur für Arbeit, damit Ihr Beratungstermin rechtzeitig stattfindet.
+  - Die Programme sind für die Förderung per Bildungsgutschein (AZAV) konzipiert, die Zertifizierung folgt in Kürze. Sprechen Sie früh mit Ihrer Agentur für Arbeit, damit Ihr Beratungstermin rechtzeitig stattfindet.
   steps_title: Was Sie zum Beratungsgespräch mitnehmen sollten
   steps:
   - Fünf bis zehn aktuelle, möglichst regionale Stellenanzeigen, in denen genau diese Kenntnisse verlangt werden (Coding Agents oder LLM-Anwendungen).
