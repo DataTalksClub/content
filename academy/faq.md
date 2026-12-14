@@ -36,6 +36,8 @@ items:
   answer: 'Yes, live online, if you can follow the full schedule, Monday to Friday, 08:30 to 16:45 Berlin time. The programs are built for people who live and work in Germany. Funding is different: the Bildungsgutschein is only for people in Germany, and Bildungsgutschein funding is coming soon. I don''t know a simple way to get funding from another country. Usually an employer covers the cost.'
 - question: Where Is Your Quality Mission Statement (Unternehmensleitbild)?
   answer: On the [Unternehmensleitbild](/academy/leitbild/) page. Our Unternehmensleitbild, the AZAV quality mission statement (Version 1.0, signed 30.11.2026), is published there in German with an English translation; the German version is binding. It is Annex A to our quality management manual.
+- question: Do You Train Whole Teams for Employers?
+  answer: 'Yes. AI Engineering for Teams is a one-month part-time course, Monday to Thursday, 09:00 to 13:00 Berlin time, live online in English, EUR 5,000 + VAT if applicable per participant. Agentic Engineering for Teams is a separate two-week part-time course at the same hours, EUR 2,500 + VAT if applicable per participant. Teams get a discount on request: write to [alexey@datatalks.club](mailto:alexey@datatalks.club). Details are on the [employer page](/academy/for-employers/), with a short [German summary](/academy/fuer-arbeitgeber/). The short courses carry no AZAV or Bildungsgutschein claim and no funding is promised; funding routes for the full-time program are explained in the [employer funding guide](/academy/guides/employer-funding/).'
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'

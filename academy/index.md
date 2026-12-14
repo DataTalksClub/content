@@ -24,11 +24,16 @@ funding:
   paragraphs:
   - Bildungsgutschein funding is coming soon. A Bildungsgutschein is a voucher from the Agentur für Arbeit that can pay for recognized training when your adviser agrees you need it.
   - Talk to your adviser early, so your appointment happens before applications open.
+  - For companies: part-time team training in AI engineering, live online in English, Monday to Thursday 09:00 to 13:00 Berlin time. See the employer pages.
   links:
   - label: Bildungsgutschein guide (English)
     href: /academy/guides/bildungsgutschein-in-english/
   - label: Bildungsgutschein guide (Deutsch)
     href: /academy/bildungsgutschein/
+  - label: Training for employers (English)
+    href: /academy/for-employers/
+  - label: Training für Arbeitgeber (Deutsch)
+    href: /academy/fuer-arbeitgeber/
 sessions:
   heading: 'Free Sessions: Hireable With AI'
   text: Three free online talks for experienced developers looking for their next job, each followed by Q&A.

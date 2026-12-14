@@ -51,6 +51,8 @@ related:
     href: /academy/guides/bildungsgutschein-in-english/
   - label: How to Get Hired as an Experienced Developer in an AI Job Market
     href: /academy/guides/getting-hired-with-ai/
+  - label: AI training for employers
+    href: /academy/for-employers/
 schema:
   start_date: 2027-04
   course_modes:
