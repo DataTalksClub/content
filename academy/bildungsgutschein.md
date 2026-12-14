@@ -98,7 +98,7 @@ faq:
   - question: 'Für wen ist das Programm gedacht?'
     answer: 'Es ist für Softwareentwicklerinnen und Softwareentwickler mit mindestens 2 Jahren Berufserfahrung, die in Deutschland leben und Vollzeit lernen können. Wer noch keine Berufserfahrung im Entwickeln hat oder einen Quereinstieg von Null sucht, ist hier nicht richtig.'
   - question: 'Kann ich das Programm mit einem Bildungsgutschein fördern lassen?'
-    answer: 'Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze. Ob ein Bildungsgutschein in Ihrem Fall bewilligt wird, entscheidet Ihre Beraterin oder Ihr Berater bei der Agentur für Arbeit im persönlichen Gespräch, bevor der Kurs beginnt.'
+    answer: 'Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze. Ob ein Bildungsgutschein in Ihrem Fall bewilligt wird, entscheidet Ihre Beraterin oder Ihr Berater bei der Agentur für Arbeit im persönlichen Gespräch, bevor der Kurs beginnt. Der Preis beträgt 10.000 EUR zzgl. MwSt.; für Bildungsgutschein-geförderte Plätze umsatzsteuerfrei nach § 4 Nr. 15b UStG.'
   - question: 'Was bringe ich zum Beratungsgespräch mit?'
     answer: 'Bringen Sie fünf bis zehn aktuelle, möglichst regionale Stellenanzeigen mit, in denen genau diese Kenntnisse verlangt werden, außerdem Ihren Lebenslauf mit einer kurzen Übersicht Ihrer bisherigen Bewerbungen und eine knappe Begründung, warum dieses Programm für erfahrene Entwickler die Lücke schließt.'
   - question: 'Wo finde ich das Unternehmensleitbild?'

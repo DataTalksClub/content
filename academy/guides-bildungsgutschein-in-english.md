@@ -160,4 +160,4 @@ No. If you already have a profession, further training is at the adviser's discr
 
 ### Can I Pay for DataTalks.Club Academy with a Bildungsgutschein?
 
-Bildungsgutschein funding is coming soon. The Agentur für Arbeit decides on each voucher in a counselling appointment before the course starts.
+Bildungsgutschein funding is coming soon. The Agentur für Arbeit decides on each voucher in a counselling appointment before the course starts. The price is EUR 10,000 plus VAT; VAT-exempt for Bildungsgutschein-funded seats.
