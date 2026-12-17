@@ -20,8 +20,6 @@ related:
   links:
   - label: Bildungsgutschein Leitfaden auf Deutsch
     href: /academy/bildungsgutschein/
-  - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
   - label: The AI Engineering program
     href: /academy/ai-engineering/
   - label: Questions about the Academy
@@ -31,9 +29,9 @@ join:
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-English-speaking developers in Germany hear about the voucher from colleagues and on Reddit, and then find out that the official pages are only in German. This page explains how it all works in English, with the German terms you'll see on the forms and links to the official rules. If you prefer German, there's also a [German Bildungsgutschein guide](/academy/bildungsgutschein/) that covers the same programs.
+English-speaking developers in Germany hear about the voucher from colleagues and on Reddit, and then find out that the official pages are only in German. This page explains how it all works in English, with the German terms you'll see on the forms and links to the official rules. If you prefer German, there's also a [German Bildungsgutschein guide](/academy/bildungsgutschein/) with information about the same course.
 
-[DataTalks.Club Academy](/academy/) runs two full-time live programs in English for experienced developers in Germany. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=bildungsgutschein-in-english&utm_content=top#signup-hero) to be the first to hear when applications open.
+[DataTalks.Club Academy](/academy/) is preparing AI Engineering, a full-time course taught live online in English for experienced developers in Germany. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=bildungsgutschein-in-english&utm_content=top#signup-hero) to be the first to hear when applications open.
 
 ## What a Bildungsgutschein Pays For
 
@@ -82,7 +80,7 @@ An approved course gets a Maßnahmenummer, the course number you see on its list
 
 For developers, it usually comes down to one thing: do the jobs you apply for ask for skills you don't have yet? Many voucher courses in IT are made for career changers and start with basics like installing Git or Docker. Only a few are for people with professional experience, and even fewer are taught in English.
 
-If you're an experienced developer, look for training that adds skills to your profession rather than retraining you from zero. [DataTalks.Club Academy](/academy/) has two programs like this in English, [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/).
+If you're an experienced developer, look for training that adds skills to your profession rather than retraining you from zero. [AI Engineering](/academy/ai-engineering/) is the Academy’s English-language program for experienced developers.
 
 ## Agentur für Arbeit or Jobcenter
 
@@ -121,9 +119,9 @@ You'll find courses you can pay for with a voucher in [mein NOW](https://mein-no
 
 ## DataTalks.Club Academy and the Bildungsgutschein
 
-DataTalks.Club Academy is a full-time live program in English for experienced developers in Germany. It's taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses. There are two programs, [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/). Each runs 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats.
+[AI Engineering](/academy/ai-engineering/) is the Academy's full-time course for experienced developers in Germany. Alexey Grigorev teaches it live online in English. There are 15 seats. The first course runs Monday to Friday from 08:30 to 16:45 Berlin time, with 54 teaching days from 5 April to 22 June 2027.
 
-Both start on 5 April 2027, and Bildungsgutschein funding is coming soon.
+The course is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
 
 ## German Terms You Will See
 
