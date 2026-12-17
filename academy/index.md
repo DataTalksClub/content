@@ -1,30 +1,42 @@
 ---
 layout: home
 path: /academy/
-title: DataTalks.Club Academy | Live Full-Time Courses with Alexey Grigorev
-description: 'Full-time live programs in English for experienced developers in Germany: Agentic Engineering and AI Engineering. Bildungsgutschein (coming soon).'
+title: AI Engineering | DataTalks.Club Academy
+description: 'Full-time AI Engineering for experienced developers in Germany. Live online in English from April 2027, with projects and interview practice.'
 og_image: images/academy/og/home.png
 sitemap: 1
 hero:
   eyebrow: DataTalks.Club Academy
-  headline: Live Full-Time Courses in Berlin or Online
-  lead: 'Two full-time programs for experienced developers in Germany: Agentic Engineering and AI Engineering. 54 teaching days of live classes in English (5 April – 22 June 2027), weekdays 08:30 to 16:45 Berlin time, in Berlin or online. You build a project every week.'
+  headline: AI Engineering
+  lead: 'You already write software. In this full-time course for experienced developers in Germany, you''ll build LLM apps and practice AI engineering interviews.'
+  funding: 'The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.'
 tracks:
-  label: Choose a Program
+  label: Projects and interview practice
   button_prefix: Explore
-  compare:
-    label: AI Engineering vs Agentic Engineering
-    href: /academy/guides/ai-engineering-vs-agentic-engineering/
-  outcomes:
-  - 1
-  - 3
-  - 5
+  outcomes: [1, 3, 5]
+  primary: ai-engineering
+  overview:
+  - 'In class you''ll add document search and tool calls to an LLM application. Put together an evaluation set before you deploy, and log enough to see why a request failed.'
+  - 'We''ll write Python in class to see how the data moves. For projects you can use coding agents. Each week you''ll show what you built.'
+  - 'You''ll start applying for jobs and meeting people in the first week. We''ll spend two weeks practicing interviews, including AI system design.'
+  curriculum:
+    label: See the AI Engineering curriculum
+    href: /academy/ai-engineering/
+  planned:
+    heading: Planned programs
+    link_label: Join the waitlist
+    items:
+    - label: Agentic Engineering
+      href: /academy/program-updates/agentic-engineering/
+      description: Write specifications, build with coding agents and test the software they produce.
+    - label: AI Engineering (Part-Time)
+      href: /academy/program-updates/ai-engineering-part-time/
+      description: A part-time course for employed developers who want to add LLM features to software.
 funding:
   heading: Funding
   paragraphs:
-  - Bildungsgutschein funding is coming soon. A Bildungsgutschein is a voucher from the Agentur für Arbeit that can pay for recognized training when your adviser agrees you need it.
+  - Full-time AI Engineering is the Academy's only program designed for the Bildungsgutschein, Germany's training voucher. Your adviser decides if it can pay for your training.
   - Talk to your adviser early, so your appointment happens before applications open.
-  - For companies: part-time team training in AI engineering, live online in English, Monday to Thursday 09:00 to 13:00 Berlin time. See the employer pages.
   links:
   - label: Bildungsgutschein guide (English)
     href: /academy/guides/bildungsgutschein-in-english/
@@ -35,8 +47,8 @@ funding:
   - label: Training für Arbeitgeber (Deutsch)
     href: /academy/fuer-arbeitgeber/
 sessions:
-  heading: 'Free Sessions: Hireable With AI'
-  text: Three free online talks for experienced developers looking for their next job, each followed by Q&A.
+  heading: Hireable With AI session recaps
+  text: Three talks for experienced developers, with answers to audience questions.
   link_label: See the sessions
 articles:
   heading: Guides
@@ -61,5 +73,4 @@ schema:
     - https://datatalks.club/slack.html
   courses:
   - ai-engineering
-  - agentic-engineering
 ---

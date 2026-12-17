@@ -6,8 +6,8 @@ header:
   tagline: Live courses for experienced developers
   label: DataTalks.Club Academy
   links:
-  - label: Agentic Engineering
-    href: /academy/agentic-engineering/
+  - label: Planned programs
+    href: /academy/#planned-programs
   - label: AI Engineering
     href: /academy/ai-engineering/
   - label: Free sessions
@@ -31,15 +31,15 @@ facts:
   - label: Start
     value: 5 April 2027
   - label: Format
-    value: Full-time, live online, 54 teaching days (5 April – 22 June 2027)
-  - label: Where
-    value: Berlin or live online
+    value: Full-time, live online
+  - label: End
+    value: 22 June 2027
   - label: Language
     value: English
   - label: Seats
     value: '15'
-  - label: Funding
-    value: Bildungsgutschein (coming soon)
+  - label: Duration
+    value: 54 teaching days
 hero:
   instructor_line: I'm Alexey Grigorev. I have taught more than 100,000 students in DataTalks.Club courses.
 instructor:
@@ -52,8 +52,6 @@ instructor:
   proof:
   - label: DataTalks.Club
     href: /
-  - label: My courses on Maven
-    href: https://maven.com/alexey-grigorev
 project_heading: The Final Project
 interviews:
   heading: Interview Preparation
@@ -69,7 +67,7 @@ schedule:
   heading: Schedule
   paragraphs:
   - Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days from 5 April to 22 June 2027 (520 UE, live online).
-  - Every day is live, in Berlin or online on the same schedule. Each week ends with something you ship and I review.
+  - The first cohort meets live online. Each week ends with something you ship and I review.
 fit:
   heading: Who This Is For
   for_title: This Is for You If
@@ -109,13 +107,13 @@ faq:
   - question: How Much Time Does It Take?
     answer: 'Full-time: Monday to Friday, 08:30 to 16:45 Berlin time, live, for 54 teaching days (5 April – 22 June 2027). You need to be available for the full schedule.'
   - question: Is It Online or in Berlin?
-    answer: Berlin or live online. Online participants join live on the same Monday to Friday schedule. After you join the waitlist you can say which one you prefer.
+    answer: The first cohort meets live online on a Monday to Friday schedule.
   - question: Can the Agentur für Arbeit or the Jobcenter Pay for It?
-    answer: 'Soon. Bildungsgutschein funding for both programs is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 + VAT if applicable. The program runs regardless of AZAV certification; the funding decision is expected in January–February 2027. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
+    answer: 'Soon. Bildungsgutschein funding for AI Engineering is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 + VAT if applicable. The program runs regardless of AZAV certification; the funding decision is expected in January–February 2027. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
   - question: Do I Need a Powerful Computer or a GPU?
     answer: No, a laptop with internet access is enough. Coding agents and the applications you build send API requests to model providers.
   - question: Do You Cover Job Search and Portfolio?
-    answer: Yes, the program spends 2 to 3 weeks on networking, finding projects to solve and building your portfolio, and includes mock interviews.
+    answer: Yes. You work on networking and job applications from the first week. Two weeks are set aside for interview practice.
   - question: How Do You Choose Who Gets a Seat?
     answer: 'By the same published criteria for everyone: programming experience that fits the program, availability for the full schedule, English, a concrete goal, and a short practical task. Your employment or benefit status is not a criterion.'
   - question: What Happens to My Email?

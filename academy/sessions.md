@@ -70,6 +70,9 @@ sessions:
 
 
     Then I''ll answer your questions.'
+  recap:
+    label: Read the recap and answers
+    href: /academy/sessions/how-i-build-software-with-coding-agents/
 - id: session-3
   number: 3
   date_label: Tue 15 Dec
@@ -97,6 +100,9 @@ sessions:
 
 
     Then I''ll answer your questions.'
+  recap:
+    label: Read the recap and answers
+    href: /academy/sessions/building-apps-on-top-of-llms/
 audience:
   heading: Who These Sessions Are For
   intro: 'I made these sessions for developers in Berlin who already write code:'
