@@ -5,6 +5,8 @@ title: Agentic Engineering Course in English for Experienced Developers | DataTa
 description: 'Learn to ship software with coding agents like Claude Code. Full-time live program in English for developers with 2+ years in Germany. Start: 5 April 2027.'
 og_image: images/academy/og/agentic-engineering.png
 sitemap: 2
+noindex: true
+planned_updates: /academy/program-updates/agentic-engineering/
 program:
   slug: agentic-engineering
   name: Agentic Engineering
