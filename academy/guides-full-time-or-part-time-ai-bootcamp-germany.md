@@ -97,11 +97,11 @@ If you can't do full days or fixed evenings, take a self-paced course. The free 
 
 A self-paced course works if you're good at keeping your own deadlines. If you've tried before and given up halfway, a live format with a group may suit you better. To compare the two, read [Free Zoomcamps or the Full-Time Academy](/academy/guides/zoomcamps-vs-academy/).
 
-## Planning Three Months Without a Salary
+## Planning for Full-Time Study Without a Salary
 
 If you choose a full-time program, answer these questions before it starts:
 
-- How will you pay rent and living costs for 54 teaching days, plus the time until you find a new job?
+- How will you pay rent and living costs during the program, from 5 April to 22 June 2027, plus the time until you find a new job?
 - When does your notice period end, and does the start date fit?
 - If you're already registered with the Agentur für Arbeit, does your adviser know your plan?
 - Do you have a quiet place to study all day, at home or in Berlin?

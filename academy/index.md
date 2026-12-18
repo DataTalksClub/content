@@ -36,6 +36,7 @@ funding:
   heading: Funding
   paragraphs:
   - Full-time AI Engineering is the Academy's only program designed for the Bildungsgutschein, Germany's training voucher. Your adviser decides if it can pay for your training.
+  - The price is EUR 10,000 + VAT if applicable.
   - Talk to your adviser early, so your appointment happens before applications open.
   links:
   - label: Bildungsgutschein guide (English)

@@ -39,7 +39,7 @@ facts:
   - label: Seats
     value: '15'
   - label: Duration
-    value: 54 teaching days
+    value: 54 teaching days (520 UE)
 hero:
   instructor_line: I'm Alexey Grigorev. I have taught more than 100,000 students in DataTalks.Club courses.
 instructor:
@@ -243,8 +243,8 @@ syllabus_pdf:
     en: Class Monday to Friday, 08:30 to 16:45 Berlin time.
     de: Unterricht montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit.
   funding:
-    en: The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
-    de: Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze.
+    en: The price is EUR 10,000 + VAT if applicable. The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
+    de: Der Preis beträgt 10.000 EUR zzgl. MwSt., falls zutreffend. Das Programm ist für die Förderung per Bildungsgutschein (AZAV) konzipiert, und die Zertifizierung folgt in Kürze.
   outcomes_heading:
     en: What You Can Do by the End
     de: Was Sie am Ende können

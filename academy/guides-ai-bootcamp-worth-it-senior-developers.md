@@ -60,7 +60,7 @@ Short formats, from a few hours to a few days, help when you need one specific s
 
 You won't get a portfolio project or a new way of working out of them. For that you need weeks of practice, not days.
 
-## When Three Months Full-Time Makes Sense
+## When Full-Time Training Makes Sense
 
 A full-time program makes sense if you have the time and want to change how you work, not just add one tool:
 

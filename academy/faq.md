@@ -15,7 +15,7 @@ items:
 - question: When Does the Next Cohort Start?
   answer: '5 April 2027. Join the waitlist and you hear first when applications open. AI Engineering runs for 54 teaching days, from 5 April to 22 June 2027.'
 - question: What Are the Daily Hours and Schedule?
-  answer: Monday to Friday, 08:30 to 16:45 Berlin time, full-time for 54 teaching days (5 April – 22 June 2027). All sessions are taught live by Alexey Grigorev, with no pre-recorded lectures. You need to be available for the full schedule.
+  answer: Monday to Friday, 08:30 to 16:45 Berlin time, full-time for 54 teaching days (520 UE) from 5 April to 22 June 2027. All sessions are taught live by Alexey Grigorev, with no pre-recorded lectures. You need to be available for the full schedule.
 - question: What Language Is the Program Taught In?
   answer: AI Engineering is taught in English. You need to be able to follow technical teaching and work with other developers in English. The German page at /academy/bildungsgutschein/ explains the Bildungsgutschein context in German.
 - question: Where Do the Classes Take Place?

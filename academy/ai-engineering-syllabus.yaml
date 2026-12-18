@@ -2,7 +2,7 @@
 # the public overview PDF and the syllabus PDF sent by email all follow.
 #   syllabus, capstone   the weeks, English and German, as the page lays them out
 #   overview             the public short overview (overview.pdf, overview-de.pdf);
-#                        {{ weeks }} is filled in from the weeks above
+#                        {{ weeks }} gives the last numbered curriculum section
 #   de                   the German of the page's own sections, for the syllabus PDF
 program: ai-engineering
 last_updated: '2026-12-14'
@@ -151,7 +151,7 @@ overview:
 
     On 14 December 2026, on the [AI Engineering program page](https://datatalks.club/academy/ai-engineering/) I list:
 
-    - Length: 54 teaching days ({{ weeks }} weeks, 5 April – 22 June 2027)
+    - Length: 54 teaching days (5 April – 22 June 2027)
     - Language: English
     - Format: Full-time, Monday to Friday 08:30 to 16:45 Berlin time, live, in Berlin or online
     - Entry Level: Developers with 2+ years of experience
@@ -188,7 +188,7 @@ overview:
 
     The case worker at the Agentur für Arbeit decides in a personal appointment whether a voucher is granted, before the course starts.
 
-    The week-by-week syllabus is on the program page. I can also send it by email if you leave your address there.
+    The syllabus below lists the curriculum through the section labeled Week {{ weeks }}. I can also send it by email if you leave your address there.
   de: |-
     # AI Engineering
 
@@ -203,7 +203,7 @@ overview:
 
     Auf der [Programmseite AI Engineering](https://datatalks.club/academy/ai-engineering/) liste ich am 14. Dezember 2026 auf:
 
-    - Dauer: 54 Unterrichtstage ({{ weeks }} Wochen, 5. April – 22. Juni 2027)
+    - Dauer: 54 Unterrichtstage (5. April – 22. Juni 2027)
     - Sprache: Englisch
     - Format: Vollzeit, montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit, live, in Berlin oder online
     - Zugang: Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung
@@ -240,7 +240,7 @@ overview:
 
     Die Beraterin oder der Berater bei der Agentur für Arbeit entscheidet im persönlichen Gespräch, ob ein Bildungsgutschein bewilligt wird, und zwar bevor der Kurs beginnt.
 
-    Der Lehrplan Woche für Woche steht auf der Programmseite. Ich kann ihn auch per E-Mail schicken, wenn Sie dort Ihre Adresse hinterlassen.
+    Der Lehrplan unten reicht bis zum Abschnitt „Woche {{ weeks }}“. Ich kann ihn auch per E-Mail schicken, wenn Sie dort Ihre Adresse hinterlassen.
 de:
   title: 'AI Engineering: LLM-Anwendungen bauen und bewerten'
   intro: AI Engineering ist ein 3-monatiges Vollzeitprogramm, live und auf Englisch, für Entwicklerinnen und Entwickler mit mindestens 2 Jahren Berufserfahrung in Deutschland. Sie lernen, Produkte zu bauen und zu bewerten, die LLMs nutzen, zum Beispiel Chatbots, Suche über Firmendokumente und Agenten.
