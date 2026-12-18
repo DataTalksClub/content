@@ -1,0 +1,1012 @@
+podcast: s26e03-how-reliable-are-ai-agents-that-query-live-data
+segments:
+- header: Welcome and introduction to Edoardo Dusi
+- line: Today we want to talk about using reliable AI agents and how we can make them reliable. We have
+    a special guest today, Edoardo, Edo. Edo is a senior developer advocate at AWS, part of the EMEA DevRel
+    team based in Bologna. Before developer relations, he spent years as an engineer and team lead. Most
+    recently, he led the DevRel and community team at Storyblok. He also hosts the Italian tech podcast
+    Buongiorno da Edo, which I just discovered. Lately, he's been measuring how AI agents behave when
+    they query real data, which is exactly what we want to talk about today. Welcome, Edo, to the interview.
+  sec: 13
+  time: 0:13
+  who: Alexey
+- line: Thank you. Thank you for having me.
+  sec: 58
+  time: 0:58
+  who: Edoardo
+- line: 'You have a very interesting career, and to be honest, I was also considering doing something
+    like what you did. My background is software engineering, and then I was doing data science for quite
+    a while. As I was doing more and more things in the open, building in public, learning in public,
+    posting things online, sharing what I learned, writing articles, and eventually starting DataTalks.Club,
+    I was considering a DevRel career for myself because I think this is what you do as a DevRel: teach.
+    So tell us about your career journey so far. I briefly outlined what you do, but maybe you can start
+    a bit earlier and tell us. Also, what would be particularly interesting for me is how you decided
+    to focus on DevRel work.'
+  sec: 60
+  time: '1:00'
+  who: Alexey
+- header: Career journey from developer to DevRel at Storyblok and AWS
+- line: Okay. I've always been a developer. For most of my career, I've been a developer, but I've been
+    the kind who explains things to other developers. So at some point, I just decided that the job title
+    should catch up, right? I started 20 something years ago. Solo developer first, then I was a full
+    stack developer at a consultancy firm in Milan, in Italy. Then I was leading a team of developers.
+    At some point, I decided to create a role that didn't exist in that company. The company still exists;
+    it's called SparkFabrik in Milan. The role didn't exist, the developer relations role, so I pitched
+    that role to the bosses of the company. It's quite unusual to find a developer relations engineer
+    at a consultancy firm because you're not selling a product. But they had a specific need at the time.
+    They wanted to attract talent, right? If you want to attract talent, you need to be visible in public,
+    especially at developer events and to the developer audience. So they needed someone taking care of
+    public developer relations. I was the perfect fit at the time, so I effectively became a developer
+    relations engineer at SparkFabrik and created this role.
+  sec: 111
+  time: '1:51'
+  who: Edoardo
+- line: Two years after that, I decided to move to a global company based in Austria, Storyblok. Storyblok
+    is a headless CMS, a SaaS. They had a structured DevRel program and a DevRel engineering team, so
+    I joined as a senior DevRel engineer. A year and a half after I joined, I was leading the DevRel and
+    community team. It was also the time when agents were becoming more and more popular, so I started
+    wiring agents everywhere, especially to analytics data, because I'm data obsessed. I want all my decisions
+    to be backed by data, especially when I challenge something coming from other people or other teams;
+    I want my challenges to be backed by data. Having agents querying real, live data was the right thing
+    to do. That's why I wrote the blog post that made you discover me, on wiring Storyblok and PostHog,
+    which is an analytics tool.
+  sec: 213
+  time: '3:33'
+  who: Edoardo
+- line: As you said, since October, I'm a senior developer advocate at AWS. Here I do pretty much what
+    I was doing at Storyblok, but at a much bigger scale. I try to help developers build with AI coding
+    assistants and agents, and of course, I try to carry their feedback back to the product teams. As
+    you said, I also write blog posts, host a podcast, and speak at conferences. I love public speaking,
+    so I speak at conferences across Europe. What I especially love is speaking about the internals. I'm
+    very fascinated by the internals of tools. If you look at my speaking career, you'll find talks about
+    bundlers, HTTP compression, and now, of course, agents. What I like to do is challenge myself with
+    something that I don't really know and submit a talk proposal about that. I don't know something,
+    but I know it's very fascinating, so I submit an abstract, and when they accept it, I have to study
+    the topic very deeply and come up with a talk.
+  sec: 286
+  time: '4:46'
+  who: Edoardo
+- line: I do the same thing. This really works well. There's a conference in Munich, and I go there every
+    year; they usually accept my talks, luckily. I hope next year will not be an exception. They have
+    the call for proposals in December, and the actual conference is in June. Between the time I know
+    I'm accepted and the time the conference happens, I have a lot of time to actually learn the topic.
+    So I think, okay, what do I want to learn in order to present? Then I come up with a proposal, I submit
+    it, they accept, and then I go and learn. This works really, really well, right? Because you have
+    no choice but to learn, right?
+  sec: 370
+  time: '6:10'
+  who: Alexey
+- line: Exactly. I really believe in continuous learning. You have to constantly learn new things no matter
+    your role or your job in IT. If you constantly learn and if you know more than your competitors, because
+    in this market we are all competitors in the end, if you know more, then you have better chances for
+    your career. I strongly believe that, and AI hasn't really changed that.
+  sec: 414
+  time: '6:54'
+  who: Edoardo
+- header: Discovering Edoardo via ChatGPT and lightweight WebMCP
+- line: 'And the story of how I came across your profile is that I was just chatting with ChatGPT: "Hey,
+    I want to invite guests who can speak about these topics," and then I gave a list of topics, and you
+    were one of them. I think that day I sent 20 emails. Three people replied, and of course there''s
+    a funnel, but it''s interesting how it works these days, right? You just say, "Hey, I want to have
+    somebody to speak on this topic," and here you go, five people you can contact. I guess in this case,
+    because you constantly put yourself out there and publish content, it makes you discoverable through
+    these tools. That also made me think: is my personal page optimized for this kind of content? If somebody
+    wants to invite me to talk about a topic that I know something about, will they discover me? So this
+    is something I should think about, and make sure that my personal pages and my blog posts are actually
+    optimized for these things.'
+  sec: 441
+  time: '7:21'
+  who: Alexey
+- line: I agree. One of my colleagues, Salih Güler, recently added a WebMCP to his personal website.
+  sec: 512
+  time: '8:32'
+  who: Edoardo
+- line: Okay, interesting.
+  sec: 521
+  time: '8:41'
+  who: Alexey
+- line: This is something that I also want to explore.
+  sec: 522
+  time: '8:42'
+  who: Edoardo
+- line: WebMCP, I'm starting to hear about this more and more often; people are starting to talk about
+    it. Because to me, MCP sounds heavy, right?
+  sec: 526
+  time: '8:46'
+  who: Alexey
+- line: Well, it is in a way, but it also makes you discoverable and it's portable across different tools.
+    So probably it's not a bad idea.
+  sec: 538
+  time: '8:58'
+  who: Edoardo
+- line: Yeah, but WebMCP makes it a bit more lightweight as I understand, right? I haven't really played
+    with this topic yet.
+  sec: 549
+  time: '9:09'
+  who: Alexey
+- line: Yeah, it's lightweight. It's as lightweight as you want it to be. You could include a few tools
+    and a few responses and it's lightweight, or if you want, you can just bloat it with everything about
+    you. It's about how you write your MCPs, like any MCP server.
+  sec: 557
+  time: '9:17'
+  who: Edoardo
+- line: Okay, very interesting story. Thanks for sharing that. You mentioned that you really like analytics
+    and now you use AI constantly for that, which made me think about the use case I have right now. I'm
+    building my personal finance assistant. What I do is I just dump everything from all my bank accounts
+    there and say, "Go figure out what is happening there." Because it has access to this data, I say,
+    "Okay, now let's build a system that makes it easier to access this data," right? Now I can categorize,
+    I can see clearly how much money I spent on what, and which part of the money I can invest. It's super
+    powerful. I couldn't really do this before, but now I just say, "Hey, here's the data for November,
+    please go categorize it, figure this out, and make recommendations." This is really powerful. Do you
+    have any similar stories? How exactly do you use AI for this kind of analytics? Is it only work based,
+    or do you also use it for personal stuff?
+  sec: 576
+  time: '9:36'
+  who: Alexey
+- line: I think like you, I'm an AI enthusiast, so I wire AI agents into every aspect of my personal and
+    work life. I shouldn't say that, probably. But yeah, financial...
+  sec: 645
+  time: '10:45'
+  who: Edoardo
+- line: Why shouldn't you say that?
+  sec: 661
+  time: '11:01'
+  who: Alexey
+- line: Because most people are scared about wiring AI tools to their personal data.
+  sec: 664
+  time: '11:04'
+  who: Edoardo
+- line: What can go wrong? I mean, yes, Anthropic will know that yesterday I went and had Chinese noodles.
+    Okay, so what?
+  sec: 671
+  time: '11:11'
+  who: Alexey
+- line: Yeah, well, not only that, agents can also do bad things if you don't put the right guardrails
+    on them.
+  sec: 682
+  time: '11:22'
+  who: Edoardo
+- line: I mean, I just give it a CSV file.
+  sec: 693
+  time: '11:33'
+  who: Alexey
+- header: Wiring website analytics to signups at Storyblok
+- line: No, I do the same, honestly. And speaking of analytics data especially, what I was doing when
+    I was leading the team at Storyblok was trying to gather as much data as possible. Imagine you are
+    running marketing campaigns or trying to change your communication or your plans for the future. What
+    do you do? You could vibe things based on your perceptions or your feelings, or you can use data.
+    You can back your decisions and your strategy with data, and that's what I always like to do.
+  sec: 696
+  time: '11:36'
+  who: Edoardo
+- line: So what I did was wire the Storyblok website. Storyblok, as I said, is a CMS, so of course the
+    Storyblok website is also built in Storyblok. You have this API that lets you query data and query
+    your content. Then you have the analytics tool, which in our case was PostHog. So you have a bunch
+    of data coming from PostHog as well. Both tools, Storyblok and PostHog, expose an MCP server, so you
+    had two MCP servers. What I did was wire those two MCPs to a Claude agent. I ended up basically backing
+    all my decisions with questions I posed to my agents, so that my decisions, my strategies, and also
+    my challenges to other teams' decisions were backed by actual data.
+  sec: 738
+  time: '12:18'
+  who: Edoardo
+- line: What kind of tasks did you have? You said it was a marketing campaign. I imagine it's things like,
+    what kind of content should I write if I want to rank for these kinds of keywords, or what kind of
+    posts should I do on social media? What exactly, or all of the above?
+  sec: 811
+  time: '13:31'
+  who: Alexey
+- line: 'The easiest example: what type of content should you invest your time the most into? For example,
+    would you invest more in technical tutorials, or in product announcements and presentations, or in
+    use cases coming from your customers? You have different content types. How do you decide which...'
+  sec: 830
+  time: '13:50'
+  who: Edoardo
+- line: And then you have some metric, right? Eventually, your metric is probably signups, right?
+  sec: 861
+  time: '14:21'
+  who: Alexey
+- line: Exactly, exactly. And then you wire your metrics to your content types, and then you decide, well,
+    maybe tutorials are the content type that brings you the most signups. Then you should probably invest
+    more in tutorials. It's just a simple example, but I think it's relevant, right?
+  sec: 868
+  time: '14:28'
+  who: Edoardo
+- line: Okay. And what was the best type of content for you?
+  sec: 887
+  time: '14:47'
+  who: Alexey
+- line: Tutorials.
+  sec: 892
+  time: '14:52'
+  who: Edoardo
+- line: Tutorials, okay. Not use cases.
+  sec: 893
+  time: '14:53'
+  who: Alexey
+- line: Not use cases. No, we knew that, but we found out by wiring the entire user journey all the way
+    to signups that a lot of signups came from the technical tutorials, more than from a product announcement.
+    Sometimes people were reading the announcement of a new feature, then looking at the tutorial, and
+    from there signing up. So that was a signal that, first of all, our target was technical, because
+    technical tutorials are meant for a technical target, and then that our target signed up after looking
+    at a good getting started guide or a good tutorial. That was what made us invest more in tutorials.
+  sec: 896
+  time: '14:56'
+  who: Edoardo
+- header: Data-driven product promotion and identifying target personas
+- line: 'Makes sense. Yeah, that''s a lot of interesting things. The reason I actually wanted to invite
+    you is because in DataTalks.Club we have a course. It''s called AI Dev Tools Zoomcamp. This course
+    is free, and we teach people how to use tools like Claude and Codex in order to bring your idea to
+    production. What we don''t teach yet is: okay, you have some idea, but how do you actually bring this
+    idea to users? How do you market this idea? How do you promote this idea? How do you select the right
+    channel for promoting? For me as a developer, this is not something I was doing at my day job, right?
+    For me, the job was writing code. I never needed to do marketing. I did some marketing for my own
+    posts, but it''s not an easy topic, right?'
+  sec: 954
+  time: '15:54'
+  who: Alexey
+- line: I thought, okay, I need to invite somebody who is knowledgeable about this so I can ask them how
+    to do this. Let's say I have a product and I want to make data driven decisions about this product.
+    Data driven decisions about how I promote this product. Should I do content marketing? Should I do
+    paid ads? There are many, many different things. How do I even start? Let's assume I have a product
+    that is already working more or less, at least it's solving my problem, and I want to promote it to
+    users. How do you go about this?
+  sec: 1013
+  time: '16:53'
+  who: Alexey
+- line: So first of all, it's true that I work in marketing, because developer relations ultimately is
+    marketing. But I'm not really a marketer by...
+  sec: 1053
+  time: '17:33'
+  who: Edoardo
+- line: None of us are.
+  sec: 1066
+  time: '17:46'
+  who: Alexey
+- line: Exactly. Marketers are really studying human behavior related to how people make decisions based
+    on what. We, on the contrary, focus more on how to communicate something to a specific audience, which
+    is the technical audience. Now the technical audience is a very peculiar type of audience. It's very
+    different than all the other audiences in the world. It's so different that we had to come up with
+    a new job title for marketing or communications. If you look at other industries, they don't have
+    a specific role for that.
+  sec: 1067
+  time: '17:47'
+  who: Edoardo
+- line: Because it's simple, right? When I go to a conference and I attend a talk, and this talk is not
+    from a technical person, I lose trust, right? So they thought, okay, how do we make sure developers
+    actually trust what they see? And they thought, how about we put another developer on the stage so
+    developers trust that developer, right? And then these developers started to specialize, and then
+    we had developer relations. Usually many people in DevRel come from an engineering background like
+    yourself, right?
+  sec: 1106
+  time: '18:26'
+  who: Alexey
+- line: 'Yes. And that''s why you should first of all identify your target. So you are productifying a
+    product and deploying it: who is your target? If your target is a technical target, if your target
+    is the developer, then you know that you need developer relations. If your target is anybody, then
+    you can invest in ads or traditional marketing, because studies discovered that traditional marketing
+    doesn''t work with developers. So if you have a technical product and your target is the developer,
+    probably traditional marketing won''t work. Investing in advertising probably won''t work.'
+  sec: 1139
+  time: '18:59'
+  who: Edoardo
+- line: And then, in my opinion, according to the product you have and the target you have, you need to
+    decide who is the persona you want to reach. Now that you identified that your target is developers
+    in the world, okay, do you want to just reach them with the notion that your product exists, or do
+    you want to pick a specific kind of developer so you tailor your message to the specific kind of developer
+    you are targeting? If you have a product tailored to Java developers, probably you don't go to a PHP
+    conf and talk about your product. That's very easy, but trust me, for many people, especially in marketing,
+    this is not easy because in other industries it doesn't work that way. We are really siloed sometimes,
+    right? A PHP developer probably doesn't talk with a Java developer. We are siloed. So you need to
+    identify that.
+  sec: 1185
+  time: '19:45'
+  who: Edoardo
+- line: And then there's probably no magic wand. There's not a trick that lets you sell your product.
+    First of all, it must be a good product, because if it's not, no marketing in the world can save you.
+    So it must be good. Good means that it not only solves your problem, but it must solve other people's
+    problems, because maybe your problem is not other people's problem, or not in the way other people
+    want their problems to be solved. So run tests, especially behavioral tests, especially with real
+    people, gather feedback, gather data, and then find the right channel where to promote it, because
+    you need to promote it where your target is, where your persona is.
+  sec: 1254
+  time: '20:54'
+  who: Edoardo
+- header: Community feedback and running behavioral tests with AI
+- line: 'Yeah, it all makes sense. We can select DataTalks.Club as a community, right? Let''s say we want
+    to promote it, because the audience are technical people. The audience are people who are interested
+    in building things, learning things about technologies like data engineering or new AI tools. I don''t
+    know if a community is a good example, it could be any product, but you mentioned: we need to select
+    the target audience, understand where they are hanging out, what are the places where we can reach
+    them, and then check if the problem I''m solving is only my problem or a problem for other people
+    too. And we run behavioral tests and we gather feedback and data. So how do we exactly do these behavioral
+    tests? Is it something AI can help us with?'
+  sec: 1309
+  time: '21:49'
+  who: Alexey
+- line: No, I think you need real people.
+  sec: 1370
+  time: '22:50'
+  who: Edoardo
+- line: Real people.
+  sec: 1373
+  time: '22:53'
+  who: Alexey
+- line: Real people to do this.
+  sec: 1373
+  time: '22:53'
+  who: Edoardo
+- line: But can AI help me conduct this? Because I'm just a developer. I have no idea what a behavioral
+    test is.
+  sec: 1374
+  time: '22:54'
+  who: Alexey
+- line: AI can help you identify edge cases, errors, or improve the overall experience of your app. But
+    in my experience, you cannot use AI to identify other people's needs, other people's problems.
+  sec: 1380
+  time: '23:00'
+  who: Edoardo
+- line: How do I go about this?
+  sec: 1399
+  time: '23:19'
+  who: Alexey
+- line: Sorry?
+  sec: 1400
+  time: '23:20'
+  who: Edoardo
+- line: How do I go about this? I don't have the background in any of this stuff. So I probably can ask
+    Claude or Codex or whatever to coach me in running behavioral tests, right? And then go and do these
+    tests.
+  sec: 1401
+  time: '23:21'
+  who: Alexey
+- line: Yeah, on how to write a test, sure. And you can automate behavioral tests to find errors and edge
+    cases. But at some point you need to put your product in front of real people.
+  sec: 1418
+  time: '23:38'
+  who: Edoardo
+- line: Yeah. But what is a behavioral test? What is a behavioral test?
+  sec: 1430
+  time: '23:50'
+  who: Alexey
+- line: So a behavioral test is, given a scenario...
+  sec: 1435
+  time: '23:55'
+  who: Edoardo
+- line: This given when then kind of thing, like user stories.
+  sec: 1444
+  time: '24:04'
+  who: Alexey
+- line: When something happens, then what to do.
+  sec: 1449
+  time: '24:09'
+  who: Edoardo
+- line: Okay. As a user, as a product manager, when I log in to the tool and want to create a task, basically
+    this format of user stories, so we check that they work, right?
+  sec: 1452
+  time: '24:12'
+  who: Alexey
+- line: Exactly.
+  sec: 1467
+  time: '24:27'
+  who: Edoardo
+- line: Okay.
+  sec: 1468
+  time: '24:28'
+  who: Alexey
+- line: Exactly. Of course, you can automate that. But first of all, who writes the behavioral test? You
+    can ask Claude, you can come up with fixed standard tests, but to me, first of all, the domain knowledge
+    and the experience of real people is what you probably need to come up with a good product, not only
+    relying on your AI agents.
+  sec: 1469
+  time: '24:29'
+  who: Edoardo
+- line: And then you need to put your product in front of people. What I mean is, you have your community
+    like DataTalks.Club, and you want to reach a technical audience in the data space or the AI space.
+    So you probably want to go to an AI conference or a data conference, right? And maybe in your talk,
+    you're talking about something related to the podcast, and then you show something you did for the
+    podcast, a tool you made, or something you made. In that process, you're advertising the podcast,
+    so you're putting your product in front of people, but you're not really advertising it, right? You're
+    talking about it, but you're not directly advertising, because we as developers are afraid of advertisement.
+    We don't want that. But you're mentioning it and you're talking about it.
+  sec: 1496
+  time: '24:56'
+  who: Edoardo
+- line: And maybe after that, some people will reach out to you asking more about that product. At that
+    point, if you're good enough, maybe you also have programs to showcase specific aspects of your product
+    to the people you're in front of and programs for gathering feedback. Maybe if you plan that in advance,
+    you have things. But to me, talking with real people is the thing that makes the difference.
+  sec: 1542
+  time: '25:42'
+  who: Edoardo
+- header: Scaling developer reach with cheap experiments and technical stories
+- line: Okay. So let's say I have a product, I talk to some people, they're happy, and now I want to reach
+    more people. And I have a metric. Let's say my metric is people joining the community, right? There
+    are some things I can do. I can go to conferences and talk about this little tool I created for podcasts.
+    For example, as we talked about at the beginning, right now instead of using a bunch of Google Docs
+    and spreadsheets, I have one central tool that I vibe coded with Claude. So potentially I can go to
+    conferences and talk about how I optimize the operations of running a podcast with AI, whatever, right?
+    This could be interesting for me to share my knowledge, and it could be interesting for people. Then
+    I mention DataTalks.Club. They think, okay, what is this? They Google it, they join the community.
+    But there are other things I can do, right? Instead of doing the talk and preparing all these materials,
+    I can focus on creating videos online, or writing articles, or doing other things. So how do I select
+    what to work on, and how can I use AI to help me?
+  sec: 1577
+  time: '26:17'
+  who: Alexey
+- line: That's a big question.
+  sec: 1647
+  time: '27:27'
+  who: Edoardo
+- line: Yeah. But how would you approach it if you needed to solve a problem like that?
+  sec: 1649
+  time: '27:29'
+  who: Alexey
+- line: Okay, I would start with the cheapest ones. The ones that are cheap, that you could do quickly,
+    probably I would start with that. Now I'm thinking about the product we recently released at AWS,
+    which is the emulator. So we recently released this AWS emulator, which is...
+  sec: 1653
+  time: '27:33'
+  who: Edoardo
+- line: LocalStack, but from...
+  sec: 1675
+  time: '27:55'
+  who: Alexey
+- line: Exactly, like LocalStack. So what we did, instead of randomly advertising that product, we focused
+    on the technical part. We focused on telling the story of how we created the emulator using an army
+    of agents to create it, how it is created, why, the GitHub repo, how it is managed, the issues, the
+    feedback loop, the PRs, the reviews; everything is handled by agents. So this story is interesting
+    regardless of the product. We decided to invest in this story because even if you don't end up selling
+    the product, you are talking about something valuable for the developer community and you're talking
+    about your expertise. Even if you go and talk about this aspect, you invest your money, your time.
+    If you don't sell your product, you can think you've lost your money and your time, but this is not
+    true because you're showcasing your expertise. So you can use what you've earned from that with other
+    products or with other iterations of your product.
+  sec: 1676
+  time: '27:56'
+  who: Edoardo
+- line: Since you know that the developer community really values technical knowledge and technical depth,
+    you are pretty sure that if you have an interesting story, you will reach a lot of people even if
+    selling the product will not end up being the goal. You're reaching them, and then they know you,
+    they know your expertise, and they know how you do the work. So maybe they don't buy your product
+    now, but they know you. They trust you, and maybe they will buy your next product.
+  sec: 1760
+  time: '29:20'
+  who: Edoardo
+- line: 'I think it''s like this: there is this marketing funnel, or awareness funnel, or whatever it''s
+    called. The first stage is you don''t know that the problem exists, and the second stage is you know
+    that the problem exists, but you don''t know about the solutions, right? I think there''s something
+    along these lines. So at least they''re aware that DataTalks.Club is a thing. They''re not sure yet
+    if they want to join, but now they know that there are communities where people hang out, right?'
+  sec: 1803
+  time: '30:03'
+  who: Alexey
+- line: Yeah, you're also creating something that exists regardless of the product. So if tomorrow you
+    decide to end the product, what you created around it still remains, right? You're not throwing everything
+    away. Whereas if you create a very cool advertisement for that product, if the product dies, your
+    advertisement dies as well. So you're investing money and time into something that disappears when
+    your product disappears.
+  sec: 1832
+  time: '30:32'
+  who: Edoardo
+- header: Using AI agents to query and store live analytics data
+- line: 'Yeah, okay. The direction I wanted to go into with this question, going back to the topic of
+    how we can query live data: we talked about analytics a little bit at the beginning, I shared my story
+    about how I do personal finances, and you shared the story about how you used AI to gather data and
+    pull it from different sources to decide what kind of content to produce. So I wanted to look at this
+    story from that angle, right? What kind of things can I set up in my product in order to make these
+    data driven decisions and be able to use agents to help me with these decisions? Because previously
+    I probably needed frontend engineers to install all these tracking things, somebody to create a dashboard,
+    and then marketing to look at this dashboard. Now I can just dump all this data to the agent and let
+    the agent figure it out. But even before I do this, I still need to at least know the direction and
+    what kind of things I need to collect so the agent can be helpful later.'
+  sec: 1863
+  time: '31:03'
+  who: Alexey
+- line: Yes, I think this remains. What you need and what you want to know is still on you. The agent
+    helps you with gathering and visualizing data, and most importantly cross checking and cross referencing
+    data. So in my example, you have a CMS and you have an analytics tool, and you decide that you want
+    to discover which content type brings the most signups, right? That's probably one dashboard in PostHog
+    or in Google Analytics. But then you need to remember to look at the dashboard every time, every day,
+    every week. So you set up an automation that collects data and tells you, "Hey, the content type that
+    drove the most signups is this one for this week, and the week after, and the week after, and the
+    user journey is changing because now these content types are more valuable than a month before."
+  sec: 1940
+  time: '32:20'
+  who: Edoardo
+- line: This is also the important part. While you collect data with the agents, some of it you need to
+    keep. You need to store it and put it somewhere so that you have historical data you can check. You
+    still need to have knowledge of your domain, because the agent only has access to data. For the agent,
+    everything is a number, and it can pick up numbers for you. But what you do with these numbers and
+    what numbers you really want is up to you. This is why we are still relevant in the industry, right,
+    because we have the domain knowledge. And we can also spot the errors that the agent makes, because
+    people refer to agents as probabilistic machines, stochastic parrots, whatever. The fact is they are
+    not deterministic, so they are not answering my questions with the exact same query every time. No,
+    they change their behavior. So you need to make sure you're setting boundaries, guardrails, expectations,
+    rules, and so on. The stricter you are, the better results you get. And in order to be strict and
+    set great rules and great guardrails, you need to have the domain knowledge. That's very important.
+  sec: 2006
+  time: '33:26'
+  who: Edoardo
+- line: Do you have some sort of go to architecture to make sure that AI can support your data driven
+    decision making? What I mean is, let's say I have Google Analytics and other things, and then I can
+    just ask AI, "What kind of content should I publish?" And then it can pull data from here, pull data
+    from there, and give me the answer. The next day I ask a similar question, and again it needs to go
+    to all those places and pull data, and if I need to pay for data retrieval, then every time I fetch
+    the data I'm going to pay. Especially if we talk about tools like SEO tools, there are APIs that can
+    give you this data, but you have to pay, right? So do you have some sort of setup where you have a
+    staging area or a data warehouse or something between the source data and your agent asking questions?
+    Or how do you usually set it up?
+  sec: 2101
+  time: '35:01'
+  who: Alexey
+- header: Local testing, context injection, and iterative guardrails
+- line: 'You should start local, honestly. You should start by having a local representation of your public
+    data, of your public deploy, and test locally your queries and your runs even with a small agent.
+    I discovered that the size of the model is not the problem here. Sometimes a good prompt, good rules,
+    and good guardrails are way more important than the size of the model. So even if you test with a
+    small model, you''re spending very little money, and if you''re able to guide the agent, you get better
+    results than with a bigger model. So if you start local with a small model, even a local model if
+    you have a powerful machine, you start with your first prompts and first questions, and then fine
+    tune them. Every time you get an answer, you learn how the agent is behaving on your platform, and
+    you add constraints and guardrails. As an example:'
+  sec: 2167
+  time: '36:07'
+  who: Edoardo
+- line: 'The date, like today, for me is known information. I know what day it is. The agent doesn''t
+    know what day it is, right? So you need to make sure that the agent is aware of today, what day it
+    is. Today is a fixed piece of information that you need to put in your harness. So you start developing
+    a harness around your agent. Running the date command is the first thing. Another thing is the period.
+    You want to query data, yes, but since when? What is the default? If you''re asking your agent to
+    pull every piece of data, everything it knows in this database, you end up with a very big query and
+    you spend a lot of money. If you test locally, you end up looking at the actual query the agent is
+    running, and you understand that you didn''t set boundaries. So you set another fixed boundary in
+    your harness: by default, you query the last 30 days, for example. That''s another fixed thing that
+    you can then change in prompts or subsequent calls.'
+  sec: 2236
+  time: '37:16'
+  who: Edoardo
+- line: So you use this feedback loop, this constant loop where you learn how the agent is behaving and
+    you're adding more guardrails, adding more data, and you end up having a very long AGENTS.md or CLAUDE.md
+    or something with a lot of rules. I don't follow a template; I know there are frameworks for AGENTS.md
+    or something, but I end up having it structured the way I like to read them, with the system prompt,
+    then the rules...
+  sec: 2307
+  time: '38:27'
+  who: Edoardo
+- line: Read them.
+  sec: 2341
+  time: '39:01'
+  who: Alexey
+- line: Yeah, basically the way I read them. So I set all my rules and guardrails in those files, and
+    sometimes I set other rules specific to a skill in other files that the router can collect if needed.
+    You end up having a structured harness, starting small. You start from a small file, do some back
+    and forth with the agent, and every time you learn something new, you put it back into the rules and
+    learn from the mistakes. You see that the agent is making mistakes, you fix the mistake, and you ask
+    the agent to memorize it, though you're not really asking the agent. You're putting that fix into
+    a memory file that you put in your harness.
+  sec: 2342
+  time: '39:02'
+  who: Edoardo
+- line: Mhm.
+  sec: 2389
+  time: '39:49'
+  who: Alexey
+- line: So you end up having a system that learns from its mistakes because of you, and having a harness
+    you can actually trust. The keyword here is trust. You need to trust what your agent tells you.
+  sec: 2390
+  time: '39:50'
+  who: Edoardo
+- line: So what you described is pretty similar to how we use AI assistants for coding, except here it's
+    analytics, but in the end it's very similar, right? You see how the agent is doing, you sometimes
+    correct it, you ask the agent to make sure that the corrections are put in these .md files, and then
+    you make sure next time you start your agent session it reads these new updated files, right?
+  sec: 2404
+  time: '40:04'
+  who: Alexey
+- header: Evaluation datasets and checking agent answers against live data
+- line: I think one big difference here is that you know the right answer because you can query live data
+    yourself. Imagine you have this agent querying live data, right? And you ask it every week, "Tell
+    me which content type performed the best," right?
+  sec: 2433
+  time: '40:33'
+  who: Edoardo
+- line: Mhm.
+  sec: 2454
+  time: '40:54'
+  who: Alexey
+- line: But you know it. You know this information because you can go to the PostHog dashboard and collect
+    it, right? So this is information that you know. Or you have other information in your mind, like
+    a page in a CMS can't have 100% direct access because that's crazy. Usually people don't type the
+    address in the URL, so you have domain knowledge. You gather some of these facts and build a dataset
+    of facts that you know to be true. And then you test your agent prompts and your agent queries against
+    the known facts that you have. If you're familiar with vector databases, this is retrieval at K, right?
+    So you're testing that every time you change something in your agent, the top results that you know
+    are true are in the top K results that the agent retrieves.
+  sec: 2454
+  time: '40:54'
+  who: Edoardo
+- line: Okay.
+  sec: 2512
+  time: '41:52'
+  who: Alexey
+- line: So you have a way to automate tests in order to make sure that the agent is trustworthy.
+  sec: 2512
+  time: '41:52'
+  who: Edoardo
+- line: Mhm. So you have this evaluation dataset as part of your...
+  sec: 2517
+  time: '41:57'
+  who: Alexey
+- line: You should. When you are querying data, you should add that. It's a small dataset. It depends,
+    of course, on the size of the data you have, but if you have a small website or blog or something,
+    even five or ten answers are good enough.
+  sec: 2522
+  time: '42:02'
+  who: Edoardo
+- line: Yeah. Okay, so in your case, you mentioned PostHog multiple times. What else did you use? What
+    kind of data sources did you use?
+  sec: 2540
+  time: '42:20'
+  who: Alexey
+- line: Storyblok as the CMS.
+  sec: 2550
+  time: '42:30'
+  who: Edoardo
+- line: Okay. So you could also access Storyblok's CMS to pull data, I guess registration data, right?
+    And then you could cross check the behavior of people from the analytics tool with the signups, right?
+    And the agent would tell you, "Okay, this type of content, you should double down on this," right?
+    Do you still use this setup at your current place, or something similar?
+  sec: 2552
+  time: '42:32'
+  who: Alexey
+- line: With different systems, of course.
+  sec: 2577
+  time: '42:57'
+  who: Edoardo
+- line: Conceptually, what kind of elements are there? Because I guess at AWS you might have some internal
+    tools that nobody knows about, right?
+  sec: 2579
+  time: '42:59'
+  who: Alexey
+- line: Conceptually it's the same, but the scale is bigger. Imagine at AWS we have thousands of services,
+    right? So it means we have thousands of APIs and we have a very big knowledge base.
+  sec: 2593
+  time: '43:13'
+  who: Edoardo
+- line: Mhm.
+  sec: 2606
+  time: '43:26'
+  who: Alexey
+- line: The idea here is to challenge the answers of the agent against the knowledge base every time.
+    So when I want an answer to my questions with the agent, I need to trust the agent's answers, so it
+    needs to double check the answers with the knowledge base. And you can do that in multiple ways. I
+    like the supervisor pattern, for example, where you have a supervisor that is basically another agent
+    checking the answers from your agent. Of course, you don't always use it. You use it when the question
+    is new, and then you can memorize the mistakes or what the agent got correct and so on, because it's
+    expensive since you're querying another model.
+  sec: 2606
+  time: '43:26'
+  who: Edoardo
+- line: 'But you can also run some deterministic checks, or simply open that knowledge base by hand, ask
+    the agent to give you the URL of the sources and check by hand, or check the internal reasoning of
+    the agent to make sure that it''s querying the right sources and cross checking with different sources.
+    So when you are setting up a system from scratch, I think the first week is checking every answer
+    and setting up the harness because you can''t trust it. You need to check everything: the queries,
+    the reasoning, and everything. Then at some point, when you have a robust enough system, you can start
+    trusting the answers.'
+  sec: 2660
+  time: '44:20'
+  who: Edoardo
+- header: MCP vs REST APIs and CLI tools for agent integrations
+- line: Mhm. And when you use these systems, maybe this question is going to be a bit provocative. In
+    your opinion, all these tools have MCPs, and many tools also have APIs and CLIs. So what do you prefer,
+    MCP versus just using the API directly?
+  sec: 2707
+  time: '45:07'
+  who: Alexey
+- line: 'Yeah, I wrote a blog post about that comparing MCPs and plain REST APIs. Ultimately, I think
+    there''s no one size fits all. There''s no one answer to everything. If your tool is very small and
+    maybe you are the only one using it, or it''s doing a very specific thing, REST is perfect because
+    ultimately you have something that you can control. You have a small API surface. The description
+    of the API itself is in a JSON schema, for example, or in an OpenAPI spec. So it''s easy: you wire
+    this HTTP schema, this API, to your agent and you use the API. I used to also love CLI tools for the
+    same reason, because they are small and deterministic most of the time. So very cool.'
+  sec: 2730
+  time: '45:30'
+  who: Edoardo
+- line: But then, when the surface of your systems and your APIs gets bigger and bigger, like take the
+    AWS knowledge base or the AWS services, then you realize that you can't teach your agent how to query
+    data in a REST API because sometimes the answer is not obvious. Take country codes, for example. If
+    you have an endpoint asking for a country code, the format of this country code is not obvious. It
+    could be IT, it could be EU, it could be EUR. So it's not obvious. So if you have an endpoint...
+  sec: 2788
+  time: '46:28'
+  who: Edoardo
+- line: Swagger, right? Or OpenAPI.
+  sec: 2830
+  time: '47:10'
+  who: Alexey
+- line: You need to have a specification. And the specification is also something that you need to include
+    in the prompt, so the prompt gets bigger and bigger, blah blah blah.
+  sec: 2834
+  time: '47:14'
+  who: Edoardo
+- line: Right, right.
+  sec: 2840
+  time: '47:20'
+  who: Alexey
+- line: While if you have an MCP, the description is in the MCP server, and it can scale because the more
+    tools you add, you add the description, and so on. And it's portable because once you wire a new client,
+    you already have the description you need in the MCP tool. So I ended up thinking that if you have
+    a very big tool that you know needs to scale and needs to be portable across different clients, MCP
+    is the right answer. If you have a very short API surface, a specific tool, and something dedicated
+    to you or a specific developer's needs, REST is enough. And REST is also fast. In this case, REST
+    is faster than MCP because REST can also leverage HTTP caching, while MCP can't. So in this case,
+    I prefer to use REST. You need to use the right tool for the right scenario.
+  sec: 2841
+  time: '47:21'
+  who: Edoardo
+- line: Yeah. With MCP, you have the problem that the description of the tools gets loaded into your context
+    regardless of whether you need these tools in your session or not, right? With CLI, you don't really
+    have this problem.
+  sec: 2900
+  time: '48:20'
+  who: Alexey
+- line: Yeah, but how do you know which command you want to run?
+  sec: 2920
+  time: '48:40'
+  who: Edoardo
+- line: Yeah, then the agent would explore, run the CLI name. For example, I really like using GitHub.
+    With GitHub, I use gh, the CLI from GitHub, versus the MCP. Okay, all the agents are quite good at
+    using this GitHub CLI, but if there is a similar tool, for example one I personally develop, I make
+    sure that when it runs help, it's clear how to use all these subcommands. Of course, the moment it
+    needs to use the tool, then this help is loaded and it starts exploring it. Versus with MCP, it's
+    already clear and it can go directly.
+  sec: 2925
+  time: '48:45'
+  who: Alexey
+- line: Exactly. Yeah, the problem is you need to tell your agent the things that it doesn't know. Probably
+    with a GitHub client, every agent nowadays knows how to use the GitHub client. But if you have your
+    own app and it's very specific to your needs, you need something that teaches your agent how to use
+    it. So at some point, which one is more expensive? To describe the REST surface to your agent every
+    time, or to write it once in your MCP server so that if you want to scale tomorrow or add more agents,
+    it's quick.
+  sec: 2964
+  time: '49:24'
+  who: Edoardo
+- line: Mhm. I personally don't like MCP, but the thing is there are some environments where I cannot
+    use CLI, right? For example, in ChatGPT, we have these bots. It just wouldn't use my CLI, so then
+    I have to use MCP, right? And then it's also a question of adoptability. If I want to be able to use
+    my tool and I want others to also use my tool, I should probably adopt the formats that this tool
+    supports, right? I can like CLI as much as I want, but if the platform where I want to use it doesn't
+    support it, yeah, I have no choice, right?
+  sec: 2999
+  time: '49:59'
+  who: Alexey
+- line: Think about connectors, right? Every coding agent or every agent in general now has connectors.
+    So if today you are using Claude and tomorrow you want to move to Gemini or whatever, you just add
+    another connector and you're done. You basically don't feel the migration, right?
+  sec: 3042
+  time: '50:42'
+  who: Edoardo
+- header: Practical guardrails for non-recoverable actions
+- line: 'Mhm. Okay. So one thing I wanted to ask you: you mentioned guardrails multiple times. What are
+    these guardrails? Let''s say the setup I have is I don''t have any custom harness. I have a usual
+    Claude, Codex, Grok, or Gemini subscription, right? So I just have a plain subscription, a plain harness,
+    and then I have a bunch of markdown files, right? You described the approach where you have all these
+    AGENTS.md and other markdown files, and you make sure that they are readable and understandable, right?
+    So where exactly do these guardrails go, what do they look like, and what purpose do they serve? I
+    guess guardrails would make sure that the data we''re getting from agents is correct, right? Or what
+    exactly do they do?'
+  sec: 3062
+  time: '51:02'
+  who: Alexey
+- line: No, they make sure that the agents don't do things that you don't want.
+  sec: 3112
+  time: '51:52'
+  who: Edoardo
+- line: I see. So, for example, dropping the database.
+  sec: 3118
+  time: '51:58'
+  who: Alexey
+- line: 'Yes, that would be one, but also sending an email without your approval, for example, or sending
+    a Slack message. So in my case, I write the rules for the guardrails in AGENTS.md or in CLAUDE.md
+    if they are short enough. If they end up being like a library, you can split them because maybe you
+    end up having different skills or different tools, and some guardrails only apply to a specific skill.
+    But let''s keep it simple: you write your guardrails in your CLAUDE.md file, right? So guardrails
+    are instructions that you give to your agents because you want to make sure your agents don''t do
+    things that you don''t want.'
+  sec: 3122
+  time: '52:02'
+  who: Edoardo
+- line: The point is not avoiding mistakes, because they will always make mistakes. The thing is, are
+    those mistakes recoverable or not? If you know that something is not recoverable, like the agent autonomously
+    sending an email with the report from the analytics tool and with the strategy you want to follow
+    the next month, that is something it's hard to recover from, because if something goes wrong, you
+    need to tell everybody that the email was wrong, blah blah blah. So the blast radius of this move
+    is huge. In this case, you add a guardrail and you say to the agent, "Hey, once you have the data
+    and you want to perform this action, you want to send this email or this Slack message, stop and ask
+    me. You can't autonomously send an email. This is an action you need to ask me about." So you put
+    this kind of guardrail. For some actions, like read only actions or very cheap actions, you don't
+    put guardrails; they're free to go. But with this type of action, you put a guardrail and say, "Hey,
+    stop and ask me," or ask another model, or perform this test, or cross check.
+  sec: 3178
+  time: '52:58'
+  who: Edoardo
+- line: 'For example, the thing that we were talking about at the beginning, the article in the blog post
+    that had 100% direct visitors. This was clearly a mistake. Someone made a mistake, and the mistake
+    was that the article was not published. Since the article was not published, every visit to the article
+    was direct by the editors or other people in the marketing team. So this became a guardrail: if you
+    have 100% or 0% in your numbers, cross check with the data you have that it''s published, it''s approved,
+    it''s in the right status, check the date, blah blah blah. So you add this type of guardrail. They
+    come from your experience, your knowledge of the domain, and the feedback loop with the agent itself.'
+  sec: 3264
+  time: '54:24'
+  who: Edoardo
+- line: Mhm. Yeah, interesting. So basically, in the end, it's just a set of rules you describe, and technically
+    the agent can still send the email, but the latest models are pretty smart, so they will not do this.
+  sec: 3317
+  time: '55:17'
+  who: Alexey
+- line: Exactly.
+  sec: 3334
+  time: '55:34'
+  who: Edoardo
+- line: 'Just like I use Grok Bot, and Grok Bot has access to pretty much everything; it can send any
+    email it wants. I know it''s scary, but with the convenience I get from this, for me it''s okay. ChatGPT
+    can also send these kinds of things for me. Usually they wouldn''t send, right? First they would ask,
+    "Are you okay with me sending these emails or not?" And I say, "Yes, okay." And then I have this rule:
+    if I have a template for answering this email, go ahead and don''t ask for my permission. But if what
+    you want to do is not in the template, then ask me first, wait for my confirmation, and then send.
+    This is something I just learned by trial and error. Every time the agent makes an error, we have
+    a skill that is called self correction. It looks at the actions, looks at my correction later, and
+    goes and updates the documents to make sure that this mistake does not happen again. It still happens
+    sometimes, but there is this process. So I guess what you have is very similar, right?'
+  sec: 3335
+  time: '55:35'
+  who: Alexey
+- line: Yeah, it's very similar. And what I found useful is when the agent replies to your first prompt
+    with a very short summary of what it is about to do and with the defaults. Like, "I'm about to query
+    data from the last 30 days, and today is Wednesday," and so on. A short summary of what it is about
+    to do with the defaults, because if you wanted to change a default, then you need to add it in the
+    prompt. So a very short summary of what it is doing, in my opinion, is very useful.
+  sec: 3400
+  time: '56:40'
+  who: Edoardo
+- header: Where to find Edoardo and closing thoughts
+- line: Mhm. Thanks a lot, and I want to conclude by asking you where people can find you. I just Googled
+    your name and I found your blog, edoardodusi.com.
+  sec: 3436
+  time: '57:16'
+  who: Alexey
+- line: Yes.
+  sec: 3451
+  time: '57:31'
+  who: Edoardo
+- line: I see your blog, and people can conveniently click "Invite me to speak." I think this is the thing
+    that my ChatGPT found when exploring the web. So this is one place on the internet where people can
+    find you. What are the other places?
+  sec: 3452
+  time: '57:32'
+  who: Alexey
+- line: Well, of course LinkedIn, of course YouTube, but only if you are Italian, because my channel is
+    in Italian. And I would say Mastodon, though people are not used to Mastodon these days, but I'm on
+    Mastodon, so if you want.
+  sec: 3473
+  time: '57:53'
+  who: Edoardo
+- line: So you're not mainstream. You don't like Twitter.
+  sec: 3491
+  time: '58:11'
+  who: Alexey
+- line: No, no, no.
+  sec: 3494
+  time: '58:14'
+  who: Edoardo
+- line: There was a big migration from Twitter when Elon Musk bought it, right?
+  sec: 3496
+  time: '58:16'
+  who: Alexey
+- line: Yeah, I was on Twitter, and today I'm not.
+  sec: 3501
+  time: '58:21'
+  who: Edoardo
+- line: Did it happen when it changed from Twitter to X?
+  sec: 3505
+  time: '58:25'
+  who: Alexey
+- line: No, a bit before that.
+  sec: 3511
+  time: '58:31'
+  who: Edoardo
+- line: A bit before. Okay. So you saw it coming, right?
+  sec: 3513
+  time: '58:33'
+  who: Alexey
+- line: Yeah, plus honestly I was also fascinated by the Mastodon architecture, so I wanted to...
+  sec: 3516
+  time: '58:36'
+  who: Edoardo
+- line: It's open source, right?
+  sec: 3522
+  time: '58:42'
+  who: Alexey
+- line: Sorry?
+  sec: 3523
+  time: '58:43'
+  who: Edoardo
+- line: Is it open source?
+  sec: 3524
+  time: '58:44'
+  who: Alexey
+- line: It's open source, yeah.
+  sec: 3525
+  time: '58:45'
+  who: Edoardo
+- line: Oh, that's pretty cool. Okay.
+  sec: 3527
+  time: '58:47'
+  who: Alexey
+- line: The protocol itself is very cool. It has major problems that made it not very popular among people
+    except if you're technical, but yeah, I want technical people around me, so I'm on Mastodon.
+  sec: 3529
+  time: '58:49'
+  who: Edoardo
+- line: And you have an amazing home setup. I really like how good the picture quality is.
+  sec: 3543
+  time: '59:03'
+  who: Alexey
+- line: A light turned off. I don't know why, I need to check. I had another light here, but it turned
+    off.
+  sec: 3548
+  time: '59:08'
+  who: Edoardo
+- line: I mean, it was fine. You have good quality lights, the background, and the camera. Do you just
+    use your phone?
+  sec: 3553
+  time: '59:13'
+  who: Alexey
+- line: No, no, no. I have a dedicated mirrorless camera.
+  sec: 3565
+  time: '59:25'
+  who: Edoardo
+- line: Okay. Is it like some Canon or Sony? It's a proper camera, right?
+  sec: 3569
+  time: '59:29'
+  who: Alexey
+- line: It's a proper camera, yeah.
+  sec: 3574
+  time: '59:34'
+  who: Edoardo
+- line: Okay, cool. Because what I have is just some sort of small camera. I think it's not a Logitech
+    Facecam, just a small camera, better than the built in one.
+  sec: 3576
+  time: '59:36'
+  who: Alexey
+- line: Yeah, yeah.
+  sec: 3585
+  time: '59:45'
+  who: Edoardo
+- line: Okay, Edo. Thanks a lot. I really enjoyed this conversation. Thanks for agreeing to be here and
+    sharing your experience. I took a lot of notes, very useful ones. It's really fascinating what we
+    can do with agents these days and how we can use them to make data driven decisions. So thanks for
+    joining us and sharing your story.
+  sec: 3587
+  time: '59:47'
+  who: Alexey
+- line: Thank you. It was a pleasure.
+  sec: 3610
+  time: '1:00:10'
+  who: Edoardo
+- line: Okay. Well, what do you say in Italian? Ciao at the end, right?
+  sec: 3612
+  time: '1:00:12'
+  who: Alexey
+- line: Ciao.
+  sec: 3617
+  time: '1:00:17'
+  who: Edoardo
+- line: Ciao.
+  sec: 3617
+  time: '1:00:17'
+  who: Alexey

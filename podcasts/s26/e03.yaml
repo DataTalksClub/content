@@ -1,0 +1,32 @@
+slug: s26e03-how-reliable-are-ai-agents-that-query-live-data
+legacy_path: /podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html
+episode: 3
+season: 26
+dateadded: '2026-12-18'
+guests:
+- edoardodusi
+ids:
+  youtube: YzqJqlXTp-E
+links:
+  apple: https://podcasts.apple.com/us/podcast/how-reliable-are-ai-agents-that-query-live-data/id1541710331?i=1000808258392
+  youtube: https://www.youtube.com/watch?v=YzqJqlXTp-E
+  spotify: https://open.spotify.com/episode/0vaHl2pwNwjT2WKbupYxNQ
+duration_seconds: 3615
+audio_url: https://anchor.fm/s/41286f68/podcast/play/131526484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F0a71eb4c-701a-f901-6088-002af125b340.mp3
+short: How Reliable Are AI Agents That Query Live Data
+title: How Reliable Are AI Agents That Query Live Data
+description: Edoardo Dusi describes how he checks answers from an AI agent that queries live website analytics.
+  We discuss how to verify answers against source data and build an evaluation set from real questions.
+  We also cover when an agent should ask before taking an action, and when to connect it to tools through
+  REST, a CLI, or MCP.
+transcript: e03-transcript.yaml
+resources:
+- title: Edoardo Dusi’s website
+  url: https://edoardodusi.com/
+- title: Edoardo Dusi on LinkedIn
+  url: https://www.linkedin.com/in/edoardodusi/
+- title: Edoardo Dusi on YouTube
+  url: https://youtube.com/@edodusi
+- title: Is stateless MCP just REST?
+  url: https://dev.to/aws/is-stateless-mcp-just-rest-i-ran-180-tests-to-find-out-5dib
+image: images/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.png
