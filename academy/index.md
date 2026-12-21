@@ -53,7 +53,7 @@ sessions:
   link_label: See the sessions
 articles:
   heading: Guides
-  link_label: All Academy guides
+  link_label: All guides
 faq:
   heading: Questions
   picks:
