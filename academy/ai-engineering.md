@@ -74,7 +74,7 @@ market:
       postings: 1086
     - label: 6 Nov
       postings: 1709
-    note: Postings per monthly scrape of builtin.com. Each scrape is an independent snapshot of the market. The November snapshot holds 1,709 postings, almost twice the 895 of the first February snapshot.
+    note: 895 postings in February, 1,709 in November, almost twice as many.
   skills:
     heading: Python in 71.6% of postings, RAG in 40.1%
     text: 'Across all 9,760 postings, Python is the most common language, appearing in **71.6%** of postings, and RAG appears in **40.1%**. Junior and entry-level roles stay at about **1%** of postings all year: companies hire mid and senior AI engineers.'
