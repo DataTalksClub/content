@@ -184,7 +184,9 @@ signup:
 # The program pages' downloads: the public short overview PDF beside the
 # week-by-week syllabus, which comes by email only.  The form's copy is the
 # same shape in both languages; a request stores the source
-# syllabus-<program> and the chosen language.
+# syllabus-<program> and the chosen language.  The form also asks for the
+# name and the questions below, all required; the answers are stored by key
+# and value, so keep both the same in English and German.
 downloads:
   overview:
     label:
@@ -194,6 +196,36 @@ downloads:
     en:
       heading: Get the Syllabus by Email
       text: Leave your email and I'll send you the syllabus as a PDF.
+      name_label: Name
+      name_placeholder: Your name
+      name_error: Please enter your name.
+      questions:
+      - key: programming_experience
+        label: Programming experience
+        placeholder: Select an option
+        error: Please choose your programming experience.
+        options:
+        - value: under-2-years
+          label: Less than 2 years
+        - value: 2-to-5-years
+          label: 2 to 5 years
+        - value: over-5-years
+          label: More than 5 years
+      - key: work_situation
+        label: Current work situation
+        placeholder: Select an option
+        error: Please choose your current work situation.
+        options:
+        - value: employed
+          label: Employed
+        - value: notice-period
+          label: In my notice period
+        - value: between-jobs
+          label: Between jobs
+        - value: freelancing
+          label: Freelancing
+        - value: other
+          label: Other
       language_label: Language
       languages:
       - value: en
@@ -213,6 +245,36 @@ downloads:
     de:
       heading: Lehrplan per E-Mail erhalten
       text: Tragen Sie Ihre E-Mail-Adresse ein, und ich schicke Ihnen den Lehrplan als PDF.
+      name_label: Name
+      name_placeholder: Ihr Name
+      name_error: Bitte geben Sie Ihren Namen ein.
+      questions:
+      - key: programming_experience
+        label: Programmiererfahrung
+        placeholder: Bitte auswählen
+        error: Bitte wählen Sie Ihre Programmiererfahrung aus.
+        options:
+        - value: under-2-years
+          label: Weniger als 2 Jahre
+        - value: 2-to-5-years
+          label: 2 bis 5 Jahre
+        - value: over-5-years
+          label: Mehr als 5 Jahre
+      - key: work_situation
+        label: Aktuelle berufliche Situation
+        placeholder: Bitte auswählen
+        error: Bitte wählen Sie Ihre aktuelle berufliche Situation aus.
+        options:
+        - value: employed
+          label: Angestellt
+        - value: notice-period
+          label: In der Kündigungsfrist
+        - value: between-jobs
+          label: Zwischen zwei Jobs
+        - value: freelancing
+          label: Freiberuflich
+        - value: other
+          label: Sonstiges
       language_label: Sprache
       languages:
       - value: en
