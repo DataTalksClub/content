@@ -41,12 +41,12 @@ facts:
   - label: Duration
     value: 54 teaching days (520 UE)
 hero:
-  instructor_line: I'm Alexey Grigorev. I have taught more than 100,000 students in DataTalks.Club courses.
+  instructor_line: I'm Alexey Grigorev. I have taught more than 200,000 students in DataTalks.Club courses.
 instructor:
   heading: I Teach Every Session and Review Every Project
   paragraphs:
-  - I'm Alexey Grigorev. I founded DataTalks.Club and created its free Zoomcamps on data engineering, machine learning, MLOps, LLMs and AI dev tools, which more than 100,000 students have taken. I also wrote Machine Learning Bookcamp.
-  - I built the Academy for experienced developers who want more than a free course can give them, a full-time schedule and a project reviewed every week. I teach every session myself, with no teaching assistants and no pre-recorded lectures.
+  - I'm Alexey Grigorev. I founded DataTalks.Club and created its free Zoomcamps on data engineering, machine learning, MLOps, LLMs and AI dev tools, which more than 200,000 students have taken. I also wrote Machine Learning Bookcamp.
+  - I built the Academy for experienced developers who want more than a free course can give them, a full-time schedule and a project reviewed every week. I teach every session myself, with no pre-recorded lectures.
   photo: images/academy/alexey.jpg
   photo_alt: Alexey Grigorev
   proof:

@@ -9,7 +9,7 @@ hero:
   eyebrow: DataTalks.Club Academy
   headline: AI Engineering
   lead: 'You already write software. In this full-time course for experienced developers in Germany, you''ll build LLM apps and practice AI engineering interviews.'
-  funding: 'The program is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.'
+  funding: 'Self-funded places are available now. Bildungsgutschein support is coming soon.'
 tracks:
   label: Projects and interview practice
   button_prefix: Explore

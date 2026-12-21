@@ -96,7 +96,7 @@ Bildungsgutschein funding for the Academy is coming soon. To see how the voucher
 
 ## Who Teaches
 
-Alexey Grigorev teaches the Academy. He has taught more than 100,000 students in DataTalks.Club courses. He founded DataTalks.Club and created its free Zoomcamps. At the Academy he teaches every session himself and reviews every participant's project every week.
+Alexey Grigorev teaches the Academy. He has taught more than 200,000 students in DataTalks.Club courses. He founded DataTalks.Club and created its free Zoomcamps. At the Academy he teaches every session himself and reviews every participant's project every week.
 
 If you want to see how he teaches before you decide, join one of the [free Hireable With AI sessions](/academy/sessions/), short online talks with Q&A. They're separate events, not part of the Academy program.
 

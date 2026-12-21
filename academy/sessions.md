@@ -116,7 +116,7 @@ schedule:
   after: After the talk and Q&A I spend about ten minutes on the full-time program starting 5 April 2027 and on how the Bildungsgutschein works. If you're not interested, you can leave before that part.
 host:
   heading: Who Runs the Sessions
-  text: I'm Alexey Grigorev. I've worked in software engineering and machine learning for 15 years and have been teaching online since 2020, when I founded DataTalks.Club. I have taught more than 100,000 students in DataTalks.Club courses. I also wrote Machine Learning Bookcamp.
+  text: I'm Alexey Grigorev. I've worked in software engineering and machine learning for 15 years and have been teaching online since 2020, when I founded DataTalks.Club. I have taught more than 200,000 students in DataTalks.Club courses. I also wrote Machine Learning Bookcamp.
 numbers:
   heading: Numbers Behind Session 1
   items:

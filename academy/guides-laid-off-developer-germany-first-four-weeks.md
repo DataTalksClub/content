@@ -113,7 +113,7 @@ The Agentur für Arbeit can fund further training with a Bildungsgutschein (educ
 - Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats
 - Start: 5 April 2027
-- Taught by Alexey Grigorev, who has taught more than 100,000 students in DataTalks.Club courses
+- Taught by Alexey Grigorev, who has taught more than 200,000 students in DataTalks.Club courses
 - Bildungsgutschein (coming soon)
 
 ## German Terms You Will See

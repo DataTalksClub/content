@@ -141,7 +141,7 @@ If you've never programmed, the Academy isn't for you. Start with one of the fou
 
 ## Who Teaches
 
-Alexey Grigorev teaches the programs. He has taught more than 100,000 students in DataTalks.Club courses. He teaches every session himself and reviews every participant's project every week.
+Alexey Grigorev teaches the programs. He has taught more than 200,000 students in DataTalks.Club courses. He teaches every session himself and reviews every participant's project every week.
 
 ## FAQ
 

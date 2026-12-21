@@ -122,7 +122,7 @@ DataTalks.Club Academy has only one format:
 - Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
-There are two programs, the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/), both for developers with 2+ years of experience. There's no part-time format. Alexey Grigorev teaches both programs, and he has taught more than 100,000 students in DataTalks.Club courses.
+There are two programs, the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/), both for developers with 2+ years of experience. There's no part-time format. Alexey Grigorev teaches both programs, and he has taught more than 200,000 students in DataTalks.Club courses.
 
 To see which programs exist for experienced developers, read [AI Bootcamps in Germany for Experienced Developers](/academy/guides/ai-bootcamps-germany-experienced-developers/). To compare the big bootcamp names, read [Le Wagon, Ironhack, Spiced Academy or WBS Coding School](/academy/guides/bootcamps-for-experienced-developers-germany/).
 

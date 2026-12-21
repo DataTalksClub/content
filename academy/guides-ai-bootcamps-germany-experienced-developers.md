@@ -122,7 +122,7 @@ DataTalks.Club Academy is a full-time live program in English for experienced de
 
 There are two programs. In the [Agentic Engineering program](/academy/agentic-engineering/) you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. In the [AI Engineering program](/academy/ai-engineering/) you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.
 
-Alexey Grigorev teaches both programs. He has taught more than 100,000 students in DataTalks.Club courses. Neither program starts with basics like installing Git or Docker. There's no part-time format.
+Alexey Grigorev teaches both programs. He has taught more than 200,000 students in DataTalks.Club courses. Neither program starts with basics like installing Git or Docker. There's no part-time format.
 
 ## Questions to Ask Any Bootcamp Before You Sign
 
