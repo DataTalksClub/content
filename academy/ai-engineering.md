@@ -39,6 +39,53 @@ overview:
   - Companies want assistants and agents that work on their own data. A demo on an LLM API is quick to build and hard to trust. If you already write software, what you need is practice building these systems and showing where they work and where they fail.
   - The program covers retrieval, agents and tools, evaluation, deployment, monitoring and safety, and spends at least one week on local models.
   - It is full-time and live, and you work on one assistant that grows every week.
+market:
+  heading: The AI Engineering Job Market
+  intro: This program is built around what employers actually ask for. DataTalks.Club collects AI engineer job postings every month and analyses the skills, tools and seniority they name.
+  stats:
+  - label: Postings analysed
+    value: '9,760'
+  - label: Companies hiring
+    value: '3,112'
+  - label: Latest snapshot, Nov 2026
+    value: '1,709'
+  - label: Junior roles
+    value: ~1%
+  chart:
+    heading: AI engineering vacancies in each monthly snapshot
+    snapshots:
+    - label: 4 Feb
+      postings: 895
+    - label: 27 Feb
+      postings: 870
+    - label: 27 Mar
+      postings: 680
+    - label: 22 Apr
+      postings: 645
+    - label: 29 May
+      postings: 919
+    - label: 25 Jun
+      postings: 888
+    - label: 22 Jul
+      postings: 846
+    - label: 25 Aug
+      postings: 1222
+    - label: 23 Sep
+      postings: 1086
+    - label: 6 Nov
+      postings: 1709
+    note: Postings per monthly scrape of builtin.com. Each scrape is an independent snapshot of the market. The November snapshot holds 1,709 postings, almost twice the 895 of the first February snapshot.
+  skills:
+    heading: What the postings ask for
+    text: 'Across all 9,760 postings, Python is the most common language, appearing in **71.6%** of postings, and RAG appears in **40.1%**. Junior and entry-level roles stay at about **1%** of postings all year: companies hire mid and senior AI engineers.'
+  source: 'Data: DataTalks.Club AI Engineering Field Guide, 9,760 job postings, February-November 2026.'
+  materials:
+    heading: More materials
+    items:
+    - title: AI Engineering Field Guide
+      text: The full job-market analysis behind the figures above.
+      label: github.com/alexeygrigorev/ai-engineering-field-guide
+      href: https://github.com/alexeygrigorev/ai-engineering-field-guide
 project: You build and deploy an AI assistant for a concrete company use case, for example one that answers questions from messy internal documents that keep changing, with sources and carries out actions after human approval. You show where it works, where it fails, and how you measured that.
 fit_first: You program today, ideally in Python, and can use APIs and work in a repository.
 prerequisites: You are comfortable programming, preferably in Python, and you can use the command line, Git and basic Docker. You don't need a machine-learning background, advanced mathematics or a GPU. A laptop with internet access is enough.
