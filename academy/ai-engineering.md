@@ -53,6 +53,8 @@ related:
     href: /academy/guides/getting-hired-with-ai/
   - label: AI training for employers
     href: /academy/for-employers/
+  - label: AI Engineering Buildcamp, the part-time online cohort
+    href: https://aishippinglabs.com/courses/ai-buildcamp
 schema:
   start_date: 2027-04
   course_modes:
