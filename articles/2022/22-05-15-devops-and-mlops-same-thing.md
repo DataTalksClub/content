@@ -157,6 +157,8 @@ This triggering problem is still under discussion. There are two possible ways t
 
 -   **when data changes** — there is not any scheduler. This aspect is still under investigation and remains an open challenge for the next years.
 
+> **Looking for an MLOps maturity self-assessment?** Take our 3-minute [MLOps maturity scan](/tools/mlops-maturity-scan/) to score your team across six MLOps areas (from Level 0 Manual to Level 3 Full automation) and map every gap to the free MLOps Zoomcamp module that teaches it.
+
 ## Conclusion
 
 DevOps and MLOps share many things in common, but they also have many differences.
