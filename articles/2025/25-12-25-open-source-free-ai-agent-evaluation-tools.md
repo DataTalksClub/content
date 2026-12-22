@@ -35,6 +35,11 @@ sponsor:
 
 Evaluating LLM-based agents is essential for building reliable AI applications. Many assume model quality drives agent quality. In reality, it’s the guidance and evaluation behind it. 
 
+```callout
+variant: info
+body: "**Short on time?** Tick your criteria and get a shortlist in the [Agent Evaluation Tool Finder](/tools/agent-evaluation-tool-finder/)."
+```
+
 For example, OpenAI’s internal [frontier evals](https://openai.com/index/evals-drive-next-chapter-of-ai) combine automated scoring and human grading to benchmark models across safety, factuality, and alignment. Their [Safety Evaluations Hub](https://openai.com/safety/evaluations-hub) also shares public insights into model reliability and alignment. But that’s one part of the story.
 
 Even strong models can face major risks in agentic setups, where errors can spread across multiple tools and reasoning can drift. Multi-step interactions often reveal unexpected behaviors that single-model tests miss, making evaluation tricky.

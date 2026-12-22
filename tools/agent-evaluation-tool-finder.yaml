@@ -1,0 +1,207 @@
+# The tool database behind https://datatalks.club/tools/agent-evaluation-tool-finder/
+#
+# One record per tool, in the order of the comparison article
+# (articles/2025/25-12-25-open-source-free-ai-agent-evaluation-tools.md).
+#
+# Criterion values: "stated" only where the vendor's own documentation or
+# product pages state the capability; "not stated" everywhere else, and the
+# tool then does not match that criterion. Never infer a value from the
+# article, a review or a competitor's comparison.
+#
+# docs_url is the vendor documentation page the values were checked against;
+# verified_on is the date of that check. The page prints the oldest date.
+# Re-verify every tool in the quarterly refresh of the article and set a new
+# date.
+#
+# pricing: "fully free" (no paid plan needed) or "free tier" (a limited free
+# plan of a paid platform). hosted_pricing says what the vendor's hosted form
+# costs when that differs from the self-hosted one.
+
+title: Agent Evaluation Tool Finder
+lead: Tick the criteria your agent setup needs and get a shortlist of free and open-source AI agent evaluation tools, with a reason for each. Every tag is checked against the vendor's documentation.
+
+tools:
+  - slug: arize-phoenix
+    name: Arize Phoenix
+    vendor: Arize AI
+    site_url: https://arize.com/phoenix/
+    docs_url: https://arize.com/docs/phoenix
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: not stated
+    pricing: fully free
+    pricing_note: Free to self-host with no seat fees or usage limits. Arize calls Phoenix open source; the licence is the Elastic License 2.0. For a managed platform Arize points to Arize AX.
+    interface:
+      library: stated
+      platform: stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest at tracing an agent run end to end and scoring those traces on your own infrastructure.
+    summary: Arize Phoenix is an open-source observability and evaluation tool for LLM applications. It traces LLM calls, tool executions and retriever outputs through OpenTelemetry, with auto-instrumentation for frameworks such as LangChain, LlamaIndex, DSPy and OpenAI Agents. It ships pre-built evaluators, including tool selection and tool invocation checks for agents, and lets you write custom LLM-judge or code evaluators. Datasets and experiments compare agent versions, and the playground runs prompt versions side by side. It supports Python and TypeScript.
+
+  - slug: arize-ax-free
+    name: Arize AX Free
+    vendor: Arize AI
+    site_url: https://arize.com/
+    docs_url: https://arize.com/docs/ax
+    verified_on: 2026-12-22
+    deployment:
+      open_source: not stated
+      hosted: stated
+    pricing: free tier
+    pricing_note: AX Free includes 25k trace spans per month and 15 days of retention. Paid plans start at AX Pro. Custom code evaluators are available only in AX Enterprise; custom LLM-judge evaluators are not restricted.
+    interface:
+      library: stated
+      platform: stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest when developers, product managers and domain experts all need one managed place to monitor and evaluate agents.
+    summary: Arize AX is a hosted AI observability and evaluation platform that builds on Phoenix's tracing and evaluation. Each run is recorded with its LLM calls, tool executions and retrieval steps. Online evaluations score live traces as they arrive; offline evaluations run your agent against a dataset and compare experiments side by side. It has predefined LLM-judge templates, including a tool calling one, a prompt playground for comparing prompt versions, and experiments that can run in CI.
+
+  - slug: langsmith
+    name: LangSmith
+    vendor: LangChain
+    site_url: https://www.langchain.com/langsmith
+    docs_url: https://docs.langchain.com/langsmith/evaluation
+    verified_on: 2026-12-22
+    deployment:
+      open_source: not stated
+      hosted: stated
+    pricing: free tier
+    pricing_note: The free Developer plan includes 1 seat and up to 5k base traces per month, then pay-as-you-go. Self-hosting is an add-on to the Enterprise plan.
+    interface:
+      library: stated
+      platform: stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest for teams already building on LangChain, where traces and evaluations plug in directly.
+    summary: LangSmith is LangChain's observability and evaluation platform. It logs agent traces (chat histories, tool calls, function outputs) and supports online evaluation of live traces and offline evaluation on datasets. You can write custom code or LLM-as-judge evaluators, use prebuilt evaluator templates, and check agent trajectories with the agentevals package. A comparison view shows the differences between experiments, and the pytest integration lets evaluations run in CI. It is a hosted service, not an open-source tool.
+
+  - slug: openai-evals
+    name: OpenAI Evals
+    vendor: OpenAI
+    site_url: https://github.com/openai/evals
+    docs_url: https://github.com/openai/evals/blob/main/README.md
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: not stated
+    pricing: fully free
+    pricing_note: MIT licensed. Running evals calls a model API, which has its own cost. The separate hosted Evals API and dashboard on the OpenAI platform shut down on 30 November 2026; this entry is the open-source framework.
+    interface:
+      library: stated
+      platform: not stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: not stated
+    ab_testing: not stated
+    builtin_scoring: stated
+    reason: Strongest as a registry of ready benchmark evals you run from the command line against a model.
+    summary: OpenAI Evals is an open-source framework for evaluating LLMs and a registry of benchmarks. Each eval is defined by a YAML spec pointing to a dataset and a scoring method, and you run it with the oaieval command-line tool. Scoring supports exact comparison against known answers and model-graded evals guided by a rubric. You can write your own custom evals and run them on your own JSONL dataset. Results are written to local log files; the framework has no UI of its own.
+
+  - slug: deepeval
+    name: DeepEval
+    vendor: Confident AI
+    site_url: https://deepeval.com/
+    docs_url: https://deepeval.com/docs/metrics-introduction
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: not stated
+    pricing: fully free
+    pricing_note: Apache 2.0 licensed and free. Viewing results in a web UI needs Confident AI, a separate platform with its own free and paid plans.
+    interface:
+      library: stated
+      platform: not stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest if you want evaluations written like pytest unit tests, with a large set of ready metrics.
+    summary: DeepEval is an open-source Python framework for LLM testing, modelled on unit-test frameworks like pytest. You write test cases in code, attach metrics, and a failed threshold fails the test, which makes it straightforward to run in CI. It ships ready-to-use metrics, most of them LLM-as-judge, including G-Eval, DAG and agent metrics such as tool correctness. You can subclass a base metric to write your own, load your own datasets, and compare prompts or models head to head with the arena metric.
+
+  - slug: ragas
+    name: Ragas
+    vendor: Vibrant Labs
+    site_url: https://www.ragas.io/
+    docs_url: https://docs.ragas.io/en/stable/
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: not stated
+    pricing: fully free
+    pricing_note: Apache-2.0 licensed, with no paid plan.
+    interface:
+      library: stated
+      platform: not stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest for an experiments-first workflow with agent metrics such as tool call accuracy built in.
+    summary: Ragas is an open-source evaluation library built around an experiments-first workflow. You create datasets and run experiments that apply one or more metrics to your application's results. It provides traditional scores and LLM-based metrics, and you can define custom metrics with Python decorators. For agents it includes Tool Call Accuracy and Agent Goal Accuracy. Its documentation covers A/B testing two approaches as an experiment pattern and adding evaluations to a CI pipeline. Results go to the console and CSV files.
+
+  - slug: promptfoo
+    name: Promptfoo
+    vendor: Promptfoo (part of OpenAI)
+    site_url: https://www.promptfoo.dev/
+    docs_url: https://www.promptfoo.dev/docs/intro/
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: not stated
+    pricing: fully free
+    pricing_note: MIT licensed; the Community plan is free forever. Managed cloud deployment is part of the paid Enterprise plan.
+    interface:
+      library: stated
+      platform: stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest for declarative test suites in CI and for red-teaming prompts and models.
+    summary: Promptfoo is an open-source CLI and library for testing and red-teaming LLM applications. You write declarative test specifications in YAML that define prompts, variables and expected behaviours, run them locally, and view a side-by-side matrix of outputs across prompts and models in a local web viewer. Assertions can be custom JavaScript or Python, model-graded rubrics, or built-in checks, including assertions on which tools an agent called and with what arguments. It runs in CI/CD and includes red-teaming test suites.
+
+  - slug: comet-opik
+    name: Comet Opik
+    vendor: Comet
+    site_url: https://www.comet.com/site/products/opik/
+    docs_url: https://www.comet.com/docs/opik/evaluation/metrics/overview
+    verified_on: 2026-12-22
+    deployment:
+      open_source: stated
+      hosted: stated
+    pricing: fully free
+    hosted_pricing: free tier
+    pricing_note: Apache 2.0 licensed and free to self-host. The hosted Opik Cloud has a free plan with 25k spans per month and paid plans above it.
+    interface:
+      library: stated
+      platform: stated
+    custom_metrics: stated
+    test_dataset: stated
+    api_access: stated
+    tool_calling: stated
+    ab_testing: stated
+    builtin_scoring: stated
+    reason: Strongest if you want one open-source platform for tracing, evaluation and experiment comparison that you can self-host or use hosted.
+    summary: Opik is Comet's open-source platform for LLM evaluation and observability. You instrument your agent with its SDK to trace each LLM call, tool use and retrieval step, then apply evaluation metrics. It comes with built-in LLM-judge and heuristic metrics, including an agent tool correctness judge, and you can define your own. You create datasets, run experiments on them and compare experiments side by side in the UI. A REST API and a pytest integration cover programmatic and CI use.
