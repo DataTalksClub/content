@@ -47,10 +47,6 @@ market:
     value: '9,760'
   - label: Companies hiring
     value: '3,112'
-  - label: Latest snapshot, Nov 2026
-    value: '1,709'
-  - label: Junior roles
-    value: ~1%
   chart:
     heading: AI engineering vacancies in each monthly snapshot
     snapshots:
