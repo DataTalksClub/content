@@ -5,7 +5,7 @@
 #                        {{ weeks }} gives the last numbered curriculum section
 #   de                   the German of the page's own sections, for the syllabus PDF
 program: agentic-engineering
-last_updated: '2026-12-14'
+last_updated: '2026-12-18'
 syllabus:
 - title:
     en: Foundations
