@@ -74,7 +74,7 @@ market:
       postings: 1086
     - label: 6 Nov
       postings: 1709
-    note: 895 postings in February, 1,709 in November, almost twice as many.
+    note: 'Based on data from the DataTalks.Club AI Engineering Field Guide: 895 postings in February, 1,709 in November, almost twice as many.'
   skills:
     heading: Python in 71.6% of postings, RAG in 40.1%
     text: 'Across all 9,760 postings, Python is the most common language, appearing in **71.6%** of postings, and RAG appears in **40.1%**. Junior and entry-level roles stay at about **1%** of postings all year: companies hire mid and senior AI engineers.'
