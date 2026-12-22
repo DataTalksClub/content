@@ -45,9 +45,9 @@ market:
   intro: This program is built around what employers actually ask for. DataTalks.Club collects AI engineer job postings every month and analyses the skills, tools and seniority they name.
   stats:
   - label: Postings analysed
-    value: '9,760'
+    value: '11,255'
   - label: Companies hiring
-    value: '3,112'
+    value: '3,459'
   chart:
     heading: AI engineering vacancies in each monthly snapshot
     snapshots:
@@ -71,11 +71,13 @@ market:
       postings: 1086
     - label: 6 Nov
       postings: 1709
-    note: 'Based on data from the DataTalks.Club AI Engineering Field Guide: 895 postings in February, 1,709 in November, almost twice as many.'
+    - label: 17 Dec
+      postings: 1495
+    note: 'Based on data from the DataTalks.Club AI Engineering Field Guide: 895 postings in February, 1,495 in December.'
   skills:
-    heading: Python in 71.6% of postings, RAG in 40.1%
-    text: 'Across all 9,760 postings, Python is the most common language, appearing in **71.6%** of postings, and RAG appears in **40.1%**. Junior and entry-level roles stay at about **1%** of postings all year: companies hire mid and senior AI engineers.'
-  source: 'Data: DataTalks.Club AI Engineering Field Guide, 9,760 job postings, February-November 2026.'
+    heading: Python in 71.5% of postings, RAG in 40.4%
+    text: 'Across all 11,255 postings, Python is the most common language, appearing in **71.5%** of postings, and RAG appears in **40.4%**. Junior and entry-level roles stay at about **1%** of postings all year: companies hire mid and senior AI engineers.'
+  source: 'Data: DataTalks.Club AI Engineering Field Guide, 11,255 job postings, February-December 2026.'
   materials:
     heading: More materials
     items:
