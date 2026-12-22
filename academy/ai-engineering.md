@@ -18,6 +18,7 @@ hero:
   eyebrow: AI Engineering
   headline: Build and Evaluate LLM Applications
   lead: 'AI Engineering is a full-time live program in English for developers with 2+ years of experience in Germany (54 teaching days, 5 April – 22 June 2027). You learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.'
+  funding: Self-funded places are available now. Bildungsgutschein support is coming soon.
   basis: This program turns AI Engineering Buildcamp, the course I have taught for a year and a half, into a full-time program. It also builds on LLM Zoomcamp and my experience building AI products and putting them in production.
 outcomes:
   heading: What You Can Do by the End
