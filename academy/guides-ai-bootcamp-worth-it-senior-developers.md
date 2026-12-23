@@ -14,19 +14,19 @@ related:
   heading: Read next
   links:
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: 'Guide: How to Get Hired as an Experienced Developer in an AI Job Market'
-    href: /academy/guides/getting-hired-with-ai/
+    href: /academy/guides/getting-hired-with-ai
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-[DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamp-worth-it-senior-developers&utm_content=top#signup-hero).
+[DataTalks.Club Academy](/academy) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamp-worth-it-senior-developers&utm_content=top#signup-hero).
 
 ## Why Beginner Bootcamps Do Not Fit Senior Developers
 
@@ -52,7 +52,7 @@ If you learn well on your own and you're disciplined enough to finish, start wit
 - [LLM Zoomcamp](/courses/llm-zoomcamp) is about building applications on LLMs: retrieval, agents, evaluation and monitoring.
 - [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp) is about working with coding agents: giving them context, reviewing what they produce and testing the result.
 
-Both are free and online, so you lose nothing by trying one first. If you finish it and build a project on top of it, you may not need anything else. If you already know the Zoomcamps, read [Free Zoomcamps or the Full-Time Academy](/academy/guides/zoomcamps-vs-academy/) to see how they compare with the full-time programs.
+Both are free and online, so you lose nothing by trying one first. If you finish it and build a project on top of it, you may not need anything else. If you already know the Zoomcamps, read [Free Zoomcamps or the Full-Time Academy](/academy/guides/zoomcamps-vs-academy) to see how they compare with the full-time programs.
 
 ## When a Short Workshop Is Enough
 
@@ -68,7 +68,7 @@ A full-time program makes sense if you have the time and want to change how you 
 - you're in a notice period and know the end date
 - your employer has agreed to give you time off for training
 
-If you're not sure whether full days fit your life, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
+If you're not sure whether full days fit your life, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany).
 
 Before you sign up for anything, make sure you can be there every day, Monday to Friday, for the whole program.
 
@@ -82,23 +82,23 @@ We also collected a sample of 58 AI job ads in November 2026, mostly in Berlin. 
 
 A course on its own doesn't change how a senior CV reads.
 
-Treat a program as interview preparation. Write down what you built, which decisions you made, what broke and how you fixed it. In an interview you talk about that work, the same way you'd talk about projects from a job. I wrote more about this in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai/).
+Treat a program as interview preparation. Write down what you built, which decisions you made, what broke and how you fixed it. In an interview you talk about that work, the same way you'd talk about projects from a job. I wrote more about this in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai).
 
 ## Which Programs in Germany Start Above Beginner Level
 
 In November 2026 we went through the AI course descriptions in the Bundesagentur für Arbeit catalogue. Most long programs started either from programming basics or from classical machine learning. Programs on LLM products or coding agents for people who already write code are rare, and many of them are short modules.
 
-For named programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers/) and the comparison of [Le Wagon, Ironhack, Spiced Academy and WBS Coding School](/academy/guides/bootcamps-for-experienced-developers-germany/). Ask the four questions above about every program you consider, including ours.
+For named programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers) and the comparison of [Le Wagon, Ironhack, Spiced Academy and WBS Coding School](/academy/guides/bootcamps-for-experienced-developers-germany). Ask the four questions above about every program you consider, including ours.
 
 ## DataTalks.Club Academy in Short
 
-- Two programs: [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/)
+- Two programs: [Agentic Engineering](/academy/agentic-engineering) and [AI Engineering](/academy/ai-engineering)
 - 54 teaching days (5 April – 22 June 2027), full-time, live, in English
 - Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats
 - Start: 5 April 2027
 - Taught by Alexey Grigorev, who has taught more than 200,000 students in DataTalks.Club courses
-- Bildungsgutschein (coming soon), explained in the [German Bildungsgutschein guide](/academy/bildungsgutschein/)
+- Bildungsgutschein (coming soon), explained in the [German Bildungsgutschein guide](/academy/bildungsgutschein)
 
 ## FAQ
 

@@ -7,19 +7,19 @@ header:
   label: DataTalks.Club Academy
   links:
   - label: Planned programs
-    href: /academy/#planned-programs
+    href: /academy#planned-programs
   - label: AI Engineering
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Free sessions
-    href: /academy/sessions/
+    href: /academy/sessions
   - label: FAQ
-    href: /academy/faq/
+    href: /academy/faq
   - label: For employers
-    href: /academy/for-employers/
+    href: /academy/for-employers
   - label: Bildungsgutschein (Deutsch)
-    href: /academy/bildungsgutschein/
+    href: /academy/bildungsgutschein
   - label: Leitbild (Deutsch)
-    href: /academy/leitbild/
+    href: /academy/leitbild
 sticky:
   caption: 15 seats, live
 contact: Questions? Email [alexey@datatalks.club](mailto:alexey@datatalks.club).
@@ -77,7 +77,7 @@ fit:
   - You can follow technical teaching and work with others in English.
   - You want to work as a software or AI engineer, and you may be between jobs right now.
   not:
-  - You have never programmed. Start with the [free Zoomcamps](/courses/) and come back.
+  - You have never programmed. Start with the [free Zoomcamps](/courses) and come back.
   - You need an evenings-only course.
   - You want a certificate without building anything.
 syllabus:
@@ -109,7 +109,7 @@ faq:
   - question: Is It Online or in Berlin?
     answer: The first cohort meets live online on a Monday to Friday schedule.
   - question: Can the Agentur für Arbeit or the Jobcenter Pay for It?
-    answer: 'Soon. Bildungsgutschein funding for AI Engineering is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 + VAT if applicable. The program runs regardless of AZAV certification; the funding decision is expected in January–February 2027. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english/) and [in German](/academy/bildungsgutschein/).'
+    answer: 'Soon. Bildungsgutschein funding for AI Engineering is on its way. The Bildungsgutschein is a training voucher from the Agentur für Arbeit or the Jobcenter that pays the course fees for further training. Your adviser decides whether you get a voucher, and that decision is separate from getting a seat, so tell your adviser about your plan early. The price is EUR 10,000 + VAT if applicable. The program runs regardless of AZAV certification; the funding decision is expected in January–February 2027. The guide walks through the steps, [in English](/academy/guides/bildungsgutschein-in-english) and [in German](/academy/bildungsgutschein).'
   - question: Do I Need a Powerful Computer or a GPU?
     answer: No, a laptop with internet access is enough. Coding agents and the applications you build send API requests to model providers.
   - question: Do You Cover Job Search and Portfolio?
@@ -117,7 +117,7 @@ faq:
   - question: How Do You Choose Who Gets a Seat?
     answer: 'By the same published criteria for everyone: programming experience that fits the program, availability for the full schedule, English, a concrete goal, and a short practical task. Your employment or benefit status is not a criterion.'
   - question: What Happens to My Email?
-    answer: I use it only to write to you about this program and its application. You can ask me to delete it at any time. Details are in the [privacy notice](/academy/privacy/).
+    answer: I use it only to write to you about this program and its application. You can ask me to delete it at any time. Details are in the [privacy notice](/academy/privacy).
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'

@@ -14,21 +14,21 @@ related:
   heading: Read next
   links:
   - label: 'Guide: Is an AI Bootcamp Worth It for Senior Developers in Germany'
-    href: /academy/guides/ai-bootcamp-worth-it-senior-developers/
+    href: /academy/guides/ai-bootcamp-worth-it-senior-developers
   - label: 'Guide: How to Get Hired as an Experienced Developer in an AI Job Market'
-    href: /academy/guides/getting-hired-with-ai/
+    href: /academy/guides/getting-hired-with-ai
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-[DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=laid-off-developer-germany-first-four-weeks&utm_content=top#signup-hero).
+[DataTalks.Club Academy](/academy) is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=laid-off-developer-germany-first-four-weeks&utm_content=top#signup-hero).
 
 This guide isn't legal advice. It goes through the official steps in order, with the German words you'll see on the forms and, for every rule, a link to the Bundesagentur für Arbeit or to the law. We checked the rules and pages on 24 November 2026. For questions about your own case, ask the Agentur für Arbeit.
 
@@ -87,7 +87,7 @@ A gap on a CV isn't a problem if you can explain what you did with the time.
 
 You can use it in several ways, and combine them:
 
-- Job search: networking and referrals work better than mass applications. I wrote about this in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai/).
+- Job search: networking and referrals work better than mass applications. I wrote about this in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai).
 - Free courses in your own time, while you keep looking for work.
 - Short workshops for one specific skill.
 - A full-time program of about 11 weeks, if you want to change how you work.
@@ -100,15 +100,15 @@ If you want to use the time to learn AI skills, these are your options, from the
 
 1. Free Zoomcamps: [LLM Zoomcamp](/courses/llm-zoomcamp) for building applications on LLMs, and [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp) for working with coding agents. They're free, online and at your own pace.
 2. Short workshops of a few hours to a few days, for one skill.
-3. Programs of about 11 weeks: check who they're for, because many long programs start from programming basics. For four questions to ask about any program, read [Is an AI Bootcamp Worth It for Senior Developers in Germany](/academy/guides/ai-bootcamp-worth-it-senior-developers/). For a list of programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers/). If you're deciding between formats, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
+3. Programs of about 11 weeks: check who they're for, because many long programs start from programming basics. For four questions to ask about any program, read [Is an AI Bootcamp Worth It for Senior Developers in Germany](/academy/guides/ai-bootcamp-worth-it-senior-developers). For a list of programs, see [AI Bootcamps in Germany in 2027](/academy/guides/ai-bootcamps-germany-experienced-developers). If you're deciding between formats, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany).
 
 ## Training While You Are Unemployed: What Exists
 
-The Agentur für Arbeit can fund further training with a Bildungsgutschein (education voucher). You have no general right to it. The Agentur decides case by case whether you need the training to find work again ([§ 81 SGB III](https://www.gesetze-im-internet.de/sgb_3/__81.html), [Förderung der beruflichen Weiterbildung](https://www.arbeitsagentur.de/karriere-und-weiterbildung/foerderung-berufliche-weiterbildung)). To see how it works, read [Bildungsgutschein in English](/academy/guides/bildungsgutschein-in-english/) or the [German Bildungsgutschein guide](/academy/bildungsgutschein/).
+The Agentur für Arbeit can fund further training with a Bildungsgutschein (education voucher). You have no general right to it. The Agentur decides case by case whether you need the training to find work again ([§ 81 SGB III](https://www.gesetze-im-internet.de/sgb_3/__81.html), [Förderung der beruflichen Weiterbildung](https://www.arbeitsagentur.de/karriere-und-weiterbildung/foerderung-berufliche-weiterbildung)). To see how it works, read [Bildungsgutschein in English](/academy/guides/bildungsgutschein-in-english) or the [German Bildungsgutschein guide](/academy/bildungsgutschein).
 
 ## DataTalks.Club Academy in Short
 
-- Two programs: [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/)
+- Two programs: [Agentic Engineering](/academy/agentic-engineering) and [AI Engineering](/academy/ai-engineering)
 - 54 teaching days (5 April – 22 June 2027), full-time, live, in English
 - Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats

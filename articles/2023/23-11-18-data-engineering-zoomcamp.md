@@ -487,7 +487,7 @@ We've collected some testimonials from our students who have completed the Data 
 
 ## Frequently Asked Questions
 
-For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"}. You can also find more information about this course in the [Data Engineering Zoomcamp documentation](/docs/courses/data-engineering-zoomcamp/){:target="_blank"}.
+For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics){:target="_blank"}. You can also find more information about this course in the [Data Engineering Zoomcamp documentation](/docs/courses/data-engineering-zoomcamp){:target="_blank"}.
 
 {% include faq-accordion.html faqs=site.data.faqs.data-engineering-zoomcamp %}
 

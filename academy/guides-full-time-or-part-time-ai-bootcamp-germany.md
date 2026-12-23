@@ -14,19 +14,19 @@ related:
   heading: Read next
   links:
   - label: 'AI Bootcamps in Germany in 2027: Which Ones Are Built for Experienced Developers'
-    href: /academy/guides/ai-bootcamps-germany-experienced-developers/
+    href: /academy/guides/ai-bootcamps-germany-experienced-developers
   - label: 'Le Wagon, Ironhack, Spiced Academy or WBS Coding School: Which Bootcamp Fits an Experienced Developer'
-    href: /academy/guides/bootcamps-for-experienced-developers-germany/
+    href: /academy/guides/bootcamps-for-experienced-developers-germany
   - label: 'Free Zoomcamps or the Full-Time Academy: Which DataTalks.Club Course Fits You'
-    href: /academy/guides/zoomcamps-vs-academy/
+    href: /academy/guides/zoomcamps-vs-academy
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-DataTalks.Club Academy is full-time and live: 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online. Read about the [AI bootcamp in Berlin for experienced developers](/academy/) or [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=full-time-or-part-time-ai-bootcamp-germany&utm_content=top#signup-hero).
+DataTalks.Club Academy is full-time and live: 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online. Read about the [AI bootcamp in Berlin for experienced developers](/academy) or [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=full-time-or-part-time-ai-bootcamp-germany&utm_content=top#signup-hero).
 
 ## What Full-Time Means in Practice
 
@@ -95,7 +95,7 @@ Ask any provider about these four things before you sign. If the answer to the f
 
 If you can't do full days or fixed evenings, take a self-paced course. The free [DataTalks.Club Zoomcamps](/courses) are online courses that anyone can join. They have recorded modules, live office hours, homework and a final project, and you go at whatever pace you can manage. [LLM Zoomcamp](/courses/llm-zoomcamp) and [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp) are the closest to the Academy programs.
 
-A self-paced course works if you're good at keeping your own deadlines. If you've tried before and given up halfway, a live format with a group may suit you better. To compare the two, read [Free Zoomcamps or the Full-Time Academy](/academy/guides/zoomcamps-vs-academy/).
+A self-paced course works if you're good at keeping your own deadlines. If you've tried before and given up halfway, a live format with a group may suit you better. To compare the two, read [Free Zoomcamps or the Full-Time Academy](/academy/guides/zoomcamps-vs-academy).
 
 ## Planning for Full-Time Study Without a Salary
 
@@ -107,7 +107,7 @@ If you choose a full-time program, answer these questions before it starts:
 - Do you have a quiet place to study all day, at home or in Berlin?
 - Are the people around you OK with you being busy every weekday?
 
-Funding rules are a separate topic. The [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains them in German.
+Funding rules are a separate topic. The [German Bildungsgutschein guide](/academy/bildungsgutschein) explains them in German.
 
 ## The Format of DataTalks.Club Academy
 
@@ -122,9 +122,9 @@ DataTalks.Club Academy has only one format:
 - Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
-There are two programs, the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/), both for developers with 2+ years of experience. There's no part-time format. Alexey Grigorev teaches both programs, and he has taught more than 200,000 students in DataTalks.Club courses.
+There are two programs, the [Agentic Engineering program](/academy/agentic-engineering) and the [AI Engineering program](/academy/ai-engineering), both for developers with 2+ years of experience. There's no part-time format. Alexey Grigorev teaches both programs, and he has taught more than 200,000 students in DataTalks.Club courses.
 
-To see which programs exist for experienced developers, read [AI Bootcamps in Germany for Experienced Developers](/academy/guides/ai-bootcamps-germany-experienced-developers/). To compare the big bootcamp names, read [Le Wagon, Ironhack, Spiced Academy or WBS Coding School](/academy/guides/bootcamps-for-experienced-developers-germany/).
+To see which programs exist for experienced developers, read [AI Bootcamps in Germany for Experienced Developers](/academy/guides/ai-bootcamps-germany-experienced-developers). To compare the big bootcamp names, read [Le Wagon, Ironhack, Spiced Academy or WBS Coding School](/academy/guides/bootcamps-for-experienced-developers-germany).
 
 ## FAQ
 

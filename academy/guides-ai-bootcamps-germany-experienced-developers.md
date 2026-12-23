@@ -14,21 +14,21 @@ related:
   heading: Read next
   links:
   - label: 'Le Wagon, Ironhack, Spiced Academy or WBS Coding School: Which Bootcamp Fits an Experienced Developer'
-    href: /academy/guides/bootcamps-for-experienced-developers-germany/
+    href: /academy/guides/bootcamps-for-experienced-developers-germany
   - label: 'Full-Time or Part-Time, Berlin or Online: How to Choose an AI Bootcamp Format'
-    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany/
+    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-Read about the [AI bootcamp in Berlin for experienced developers](/academy/) or [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamps-germany-experienced-developers&utm_content=top#signup-hero).
+Read about the [AI bootcamp in Berlin for experienced developers](/academy) or [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=ai-bootcamps-germany-experienced-developers&utm_content=top#signup-hero).
 
 We took all facts about other providers from their own websites in November 2026. Programs and dates change, so check the provider's page before you apply.
 
@@ -56,7 +56,7 @@ The entry levels below are quoted from each provider's own page, as of November 
 - Turing College, AI Engineering. Entry level: At least 1 year of Python or JavaScript. Length: 3 to 4 months, self-paced, 10+ hours a week. Language: English or German. Where: Online.
 - DataTalks.Club Academy, Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 54 teaching days (5 April – 22 June 2027) full-time, live. Language: English. Where: Berlin or live online.
 
-Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains the voucher in German.
+Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein) explains the voucher in German.
 
 ## AI Bootcamps for Career Starters
 
@@ -101,11 +101,11 @@ It mostly depends on how long you've worked as a developer:
 - 2+ years as a developer: look for a program that skips the basics and focuses on building with LLMs or coding agents. Ask who else is in the group.
 - Team leads: you may not need a full program. A short workshop for the overview, plus time to build one project yourself, can be enough. If you want to get hands-on again, an 11-week program makes sense.
 
-If you're unsure about full-time, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
+If you're unsure about full-time, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany).
 
 ## AI Bootcamps in Berlin
 
-Le Wagon teaches in person in Berlin as well as online. Spiced Academy and neue fische offer AI Engineering in Berlin or online. Ironhack, WBS Coding School, Digitale Leute School and Turing College teach online. DataTalks.Club Academy, an [AI bootcamp in Berlin for experienced developers](/academy/), runs in Berlin or live online.
+Le Wagon teaches in person in Berlin as well as online. Spiced Academy and neue fische offer AI Engineering in Berlin or online. Ironhack, WBS Coding School, Digitale Leute School and Turing College teach online. DataTalks.Club Academy, an [AI bootcamp in Berlin for experienced developers](/academy), runs in Berlin or live online.
 
 ## Where DataTalks.Club Academy Fits
 
@@ -120,7 +120,7 @@ DataTalks.Club Academy is a full-time live program in English for experienced de
 - Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
-There are two programs. In the [Agentic Engineering program](/academy/agentic-engineering/) you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. In the [AI Engineering program](/academy/ai-engineering/) you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.
+There are two programs. In the [Agentic Engineering program](/academy/agentic-engineering) you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. In the [AI Engineering program](/academy/ai-engineering) you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents.
 
 Alexey Grigorev teaches both programs. He has taught more than 200,000 students in DataTalks.Club courses. Neither program starts with basics like installing Git or Docker. There's no part-time format.
 
@@ -132,7 +132,7 @@ Alexey Grigorev teaches both programs. He has taught more than 200,000 students 
 - What do you build? Ask to see projects from earlier participants.
 - Is it live or self-paced? Recorded videos with office hours aren't the same as live teaching every day.
 
-To compare Le Wagon, Ironhack, Spiced Academy and WBS Coding School one by one, read [Which Bootcamp Fits an Experienced Developer in Germany](/academy/guides/bootcamps-for-experienced-developers-germany/).
+To compare Le Wagon, Ironhack, Spiced Academy and WBS Coding School one by one, read [Which Bootcamp Fits an Experienced Developer in Germany](/academy/guides/bootcamps-for-experienced-developers-germany).
 
 ## FAQ
 

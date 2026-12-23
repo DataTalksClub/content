@@ -38,13 +38,13 @@ archive:
   - name: Arjun
     text: thank you Maria Vechtomova
   - name: Au-Tomator
-    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions)'
 - name: Maria Vechtomova
   text: if the rest of your infrastructure you need to connect to is on Kubernetes, and latency matters
     - I would seriously consider Kubernetes as well
   replies:
   - name: Au-Tomator
-    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions)'
 - name: Maria Vechtomova
   text: Arjun can you explain the reasoning behind introduction of Databricks for ML and GenAI? is there
     anything already running on Databricks? are you planning to have Databricks on GCP?
@@ -59,7 +59,7 @@ archive:
       adds value for ML/GenAI and how you would architect it alongside an existing GCP data platform without
       unnecessarily duplicating capabilities.'
   - name: Au-Tomator
-    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions)'
   - name: Maria Vechtomova
     text: Arjun it is quite tricky. For agents, I would probably stay on kubernetes - gives you more flexibility,
       especially when everything is moving so fast. For ML workflows and simple LLM-based workflows, Databricks
@@ -121,7 +121,7 @@ archive:
     Philip Diessner'
   replies:
   - name: Au-Tomator
-    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions/)'
+    text: 'Please use threads to keep the discussion more organized: [https://datatalks.club/docs/general/guidelines/discussions/](https://datatalks.club/docs/general/guidelines/discussions)'
   - name: Philip Diessner
     text: 'Thanks for the insights:smile:'
 - name: Alex

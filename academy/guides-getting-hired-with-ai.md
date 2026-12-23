@@ -14,15 +14,15 @@ related:
   heading: Read next
   links:
   - label: 'Session 1 recap: AI Engineering vs Agentic Engineering'
-    href: /academy/sessions/ai-engineering-vs-agentic-engineering/
+    href: /academy/sessions/ai-engineering-vs-agentic-engineering
   - label: 'Guide: AI Engineering vs Agentic Engineering, Which One to Learn'
-    href: /academy/guides/ai-engineering-vs-agentic-engineering/
+    href: /academy/guides/ai-engineering-vs-agentic-engineering
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
@@ -102,7 +102,7 @@ After each interview, write down every question you were asked. If you feel you 
 
 ## Job Search in the Academy Programs
 
-In [Agentic Engineering](/academy/agentic-engineering/) and [AI Engineering](/academy/ai-engineering/), we spend 2 to 3 weeks on networking, finding projects to solve and building your portfolio. We also run mock interviews in both. You can learn AI engineering or agentic engineering, but you also need a network and projects to show.
+In [Agentic Engineering](/academy/agentic-engineering) and [AI Engineering](/academy/ai-engineering), we spend 2 to 3 weeks on networking, finding projects to solve and building your portfolio. We also run mock interviews in both. You can learn AI engineering or agentic engineering, but you also need a network and projects to show.
 
 ## To Learn More
 
@@ -110,4 +110,4 @@ I wrote about this in more detail in two posts, and the session recap has the fu
 
 - [Getting an AI Engineering Job](https://aishippingblog.com/p/getting-an-ai-engineering-job): every step. Replace "AI engineering" with backend, data engineering or any other technical role and the advice still works.
 - [Choosing a Portfolio Project](https://aishippingblog.com/p/choosing-a-portfolio-project-the): start from a domain, find the companies in it, analyze their job descriptions and engineering blogs, and build projects for the problems you find.
-- [Session 1 recap and answers](/academy/sessions/ai-engineering-vs-agentic-engineering/): the questions and answers this guide is based on.
+- [Session 1 recap and answers](/academy/sessions/ai-engineering-vs-agentic-engineering): the questions and answers this guide is based on.

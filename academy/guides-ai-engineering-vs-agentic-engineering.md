@@ -14,15 +14,15 @@ related:
   heading: Read next
   links:
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: 'Session 1 recap: AI Engineering vs Agentic Engineering'
-    href: /academy/sessions/ai-engineering-vs-agentic-engineering/
+    href: /academy/sessions/ai-engineering-vs-agentic-engineering
   - label: 'Guide: How to Get Hired as an Experienced Developer in an AI Job Market'
-    href: /academy/guides/getting-hired-with-ai/
+    href: /academy/guides/getting-hired-with-ai
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
@@ -30,7 +30,7 @@ join:
 
 Job ads now mention "AI", "agents", "LLM" and "Claude Code" side by side. Below I explain what each term means, what companies ask for under each one, and how to choose based on the work you already do.
 
-[DataTalks.Club Academy](/academy/) teaches both as full-time live programs in English for experienced developers in Germany. Join the waitlist for the [AI Engineering program](/academy/ai-engineering/?utm_source=article&utm_medium=article&utm_campaign=ai-engineering-vs-agentic-engineering&utm_content=top#signup-hero) or the [Agentic Engineering program](/academy/agentic-engineering/?utm_source=article&utm_medium=article&utm_campaign=ai-engineering-vs-agentic-engineering&utm_content=top#signup-hero).
+[DataTalks.Club Academy](/academy) teaches both as full-time live programs in English for experienced developers in Germany. Join the waitlist for the [AI Engineering program](/academy/ai-engineering?utm_source=article&utm_medium=article&utm_campaign=ai-engineering-vs-agentic-engineering&utm_content=top#signup-hero) or the [Agentic Engineering program](/academy/agentic-engineering?utm_source=article&utm_medium=article&utm_campaign=ai-engineering-vs-agentic-engineering&utm_content=top#signup-hero).
 
 ## What AI Engineering Is
 
@@ -92,13 +92,13 @@ In DataTalks.Club Academy each program includes a module on the other one:
 
 Start with the free courses. [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) covers the basics of agentic engineering. [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) covers building applications on top of LLMs.
 
-If you want to go further full-time, DataTalks.Club Academy has two programs. Both are 54 teaching days (5 April – 22 June 2027), full-time and live, Monday to Friday, 08:30 to 16:45 Berlin time. They're in English, in Berlin or live online, with 15 seats, and they start in April 2027. Bildungsgutschein funding is coming soon. To see how the voucher works, read the [Bildungsgutschein guide in English](/academy/guides/bildungsgutschein-in-english/) or the [German Bildungsgutschein guide](/academy/bildungsgutschein/).
+If you want to go further full-time, DataTalks.Club Academy has two programs. Both are 54 teaching days (5 April – 22 June 2027), full-time and live, Monday to Friday, 08:30 to 16:45 Berlin time. They're in English, in Berlin or live online, with 15 seats, and they start in April 2027. Bildungsgutschein funding is coming soon. To see how the voucher works, read the [Bildungsgutschein guide in English](/academy/guides/bildungsgutschein-in-english) or the [German Bildungsgutschein guide](/academy/bildungsgutschein).
 
-I based the [Agentic Engineering program](/academy/agentic-engineering/) on AI Dev Tools Zoomcamp and on my experience running coding agents 24/7 for the last year. At the end, you ship a working web application for a real user task.
+I based the [Agentic Engineering program](/academy/agentic-engineering) on AI Dev Tools Zoomcamp and on my experience running coding agents 24/7 for the last year. At the end, you ship a working web application for a real user task.
 
-I based the [AI Engineering program](/academy/ai-engineering/) on LLM Zoomcamp, AI Engineering Buildcamp and my experience building AI products and putting them into production. At the end, you build and deploy an AI assistant for a concrete company use case.
+I based the [AI Engineering program](/academy/ai-engineering) on LLM Zoomcamp, AI Engineering Buildcamp and my experience building AI products and putting them into production. At the end, you build and deploy an AI assistant for a concrete company use case.
 
-I explained the difference live in the first Hireable With AI session. In the [session 1 recap](/academy/sessions/ai-engineering-vs-agentic-engineering/) you'll find my answers to the questions people asked.
+I explained the difference live in the first Hireable With AI session. In the [session 1 recap](/academy/sessions/ai-engineering-vs-agentic-engineering) you'll find my answers to the questions people asked.
 
 ## FAQ
 

@@ -14,21 +14,21 @@ related:
   heading: Read next
   links:
   - label: 'AI Bootcamps in Germany in 2027: Which Ones Are Built for Experienced Developers'
-    href: /academy/guides/ai-bootcamps-germany-experienced-developers/
+    href: /academy/guides/ai-bootcamps-germany-experienced-developers
   - label: 'Full-Time or Part-Time, Berlin or Online: How to Choose an AI Bootcamp Format'
-    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany/
+    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-Read about [DataTalks.Club Academy](/academy/) or [Join the Waitlist](/academy/?utm_source=article&utm_medium=article&utm_campaign=bootcamps-for-experienced-developers-germany&utm_content=top#signup-hero).
+Read about [DataTalks.Club Academy](/academy) or [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=bootcamps-for-experienced-developers-germany&utm_content=top#signup-hero).
 
 We took all facts about the four schools from their own websites in November 2026. Programs, lengths and dates change, so check the school's page before you apply. We left prices out on purpose.
 
@@ -54,7 +54,7 @@ The entry levels below are in each school's own words, as of November 2026.
 - WBS Coding School. Programs: AI Software Development, Data Science, Data Analytics, AI Agents & Automations and more. Entry level: Most courses are for beginners and career changers. Length: Mostly 12 to 17 weeks full-time, some programs of 10 or 12 months. Language: English or German. Where: Online.
 - DataTalks.Club Academy. Programs: Agentic Engineering, AI Engineering. Entry level: 2+ years as a developer. Length: 54 teaching days (5 April – 22 June 2027) full-time, live. Language: English. Where: Berlin or live online.
 
-Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains the voucher in German.
+Bildungsgutschein funding for DataTalks.Club Academy is coming soon. The [German Bildungsgutschein guide](/academy/bildungsgutschein) explains the voucher in German.
 
 ## Le Wagon for Experienced Developers
 
@@ -120,7 +120,7 @@ If you already code, you have a few other options:
 - The [DataTalks.Club Zoomcamps](/courses) are free online courses that anyone can join, like [LLM Zoomcamp](/courses/llm-zoomcamp) and [AI Dev Tools Zoomcamp](/courses/ai-dev-tools-zoomcamp).
 - DataTalks.Club Academy, described below.
 
-For the full list, sorted by entry level, read [AI Bootcamps in Germany for Experienced Developers](/academy/guides/ai-bootcamps-germany-experienced-developers/).
+For the full list, sorted by entry level, read [AI Bootcamps in Germany for Experienced Developers](/academy/guides/ai-bootcamps-germany-experienced-developers).
 
 ## Where DataTalks.Club Academy Fits and Where It Does Not
 
@@ -135,9 +135,9 @@ DataTalks.Club Academy is a full-time live program in English for experienced de
 - Start: 5 April 2027
 - Funding: Bildungsgutschein (coming soon)
 
-There are two programs, the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/). Neither starts with basics like installing Git or Docker.
+There are two programs, the [Agentic Engineering program](/academy/agentic-engineering) and the [AI Engineering program](/academy/ai-engineering). Neither starts with basics like installing Git or Docker.
 
-If you've never programmed, the Academy isn't for you. Start with one of the four schools above or with the free Zoomcamps instead. It's also not an option if you want to study part-time, because there's no part-time format. To decide on the format, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany/).
+If you've never programmed, the Academy isn't for you. Start with one of the four schools above or with the free Zoomcamps instead. It's also not an option if you want to study part-time, because there's no part-time format. To decide on the format, read [Full-Time or Part-Time, Berlin or Online](/academy/guides/full-time-or-part-time-ai-bootcamp-germany).
 
 ## Who Teaches
 

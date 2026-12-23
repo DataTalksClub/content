@@ -21,11 +21,11 @@ related:
   heading: Weiter lesen
   links:
   - label: Details auf Englisch
-    href: /academy/for-employers/
+    href: /academy/for-employers
   - label: Förderung für Arbeitgeber (Deutsch)
-    href: /academy/guides/arbeitgeber-foerderung/
+    href: /academy/guides/arbeitgeber-foerderung
   - label: Fragen zur Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Kontakt für Teamtraining
   text: 'Schreiben Sie an alexey@datatalks.club mit Ihrer Betriebsgröße, der Zahl der Entwickler und dem Format, das für Ihr Team passt.'
@@ -35,7 +35,7 @@ join:
 
 DataTalks.Club Academy bildet erfahrene Entwickler in Deutschland in AI Engineering aus.
 
-Der Kurs findet auf Englisch statt. Diese Seite ist nur eine kurze Zusammenfassung auf Deutsch. Alle Details stehen auf der englischen Seite: https://datatalks.club/academy/for-employers/
+Der Kurs findet auf Englisch statt. Diese Seite ist nur eine kurze Zusammenfassung auf Deutsch. Alle Details stehen auf der englischen Seite: https://datatalks.club/academy/for-employers
 
 ## AI Engineering for Teams: einmonatiger Teilzeitkurs
 
@@ -61,6 +61,6 @@ Inhalt nach dem AI Dev Tools Zoomcamp: AI-nativer Entwickler-Workflow von der Pr
 
 Förderung über Beschäftigtenqualifizierung (§ 82 SGB III) und Qualifizierungsgeld ist nach der AZAV-Zertifizierung möglich. Die Entscheidung wird im Januar bis Februar 2027 erwartet. Eine Förderung ist nicht garantiert, die Agentur für Arbeit entscheidet jeden Fall einzeln.
 
-Details auf Englisch: https://datatalks.club/academy/for-employers/
+Details auf Englisch: https://datatalks.club/academy/for-employers
 
 Fragen: alexey@datatalks.club

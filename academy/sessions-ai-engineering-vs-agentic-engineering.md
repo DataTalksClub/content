@@ -14,17 +14,17 @@ related:
   heading: Read next
   links:
   - label: 'Guide: AI Engineering vs Agentic Engineering, Which One to Learn'
-    href: /academy/guides/ai-engineering-vs-agentic-engineering/
+    href: /academy/guides/ai-engineering-vs-agentic-engineering
   - label: 'Guide: How to Get Hired as an Experienced Developer in an AI Job Market'
-    href: /academy/guides/getting-hired-with-ai/
+    href: /academy/guides/getting-hired-with-ai
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
   - label: The next free sessions
-    href: /academy/sessions/
+    href: /academy/sessions
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
@@ -42,13 +42,13 @@ Many courses funded through the Bildungsgutschein teach the basics, like install
 
 ## Two Directions: AI Engineering and Agentic Engineering
 
-People often confuse these two. They overlap, but they're two different ways you as a developer can use AI at work. If you're choosing between the two programs, the [comparison guide](/academy/guides/ai-engineering-vs-agentic-engineering/) puts them side by side.
+People often confuse these two. They overlap, but they're two different ways you as a developer can use AI at work. If you're choosing between the two programs, the [comparison guide](/academy/guides/ai-engineering-vs-agentic-engineering) puts them side by side.
 
 AI engineering means you integrate AI into the product. Think of the shopping assistant in an online store or the assistant in your banking app. Another example is a marketplace where you upload a photo of something you want to sell and the system recognizes what it is. AI engineers make calls to OpenAI, Anthropic or other providers and build things around those calls.
 
-For this path you need an engineering background. The [AI Engineering program](/academy/ai-engineering/) is based on [AI Engineering Buildcamp: From RAG to Agents](https://maven.com/alexey-grigorev/from-rag-to-agents), the course I've taught for a year and a half.
+For this path you need an engineering background. The [AI Engineering program](/academy/ai-engineering) is based on [AI Engineering Buildcamp: From RAG to Agents](https://maven.com/alexey-grigorev/from-rag-to-agents), the course I've taught for a year and a half.
 
-Agentic engineering means you use tools like Claude Code to be more effective at your work as a software engineer. I made [the slides for this session](/images/academy/slides/session-1.pdf) with Claude Code. My free [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) teaches the basics of agentic engineering, and I build the [Agentic Engineering program](/academy/agentic-engineering/) on it.
+Agentic engineering means you use tools like Claude Code to be more effective at your work as a software engineer. I made [the slides for this session](/images/academy/slides/session-1.pdf) with Claude Code. My free [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) teaches the basics of agentic engineering, and I build the [Agentic Engineering program](/academy/agentic-engineering) on it.
 
 For AI engineering you need to know how AI works, and for agentic engineering you need to know how to use AI. An AI engineer could build a tool like Claude Code, and a software engineer who works with agents may sometimes integrate AI into the product. Most of the time, though, you have a feature to implement and you want to do it with AI in the most effective way.
 
@@ -78,7 +78,7 @@ In Germany, the Agentur für Arbeit or the Jobcenter can fund training through t
 
 You find a program, go to your adviser and explain why it's useful for your career. The adviser decides, and sometimes the answer is no.
 
-Some advisers tell people to learn German first. German is a good investment of your time. But if the jobs you apply for are in English, you can explain why this program is more useful for you right now. Show the adviser which skills you're missing and how this course teaches them. I explain the details in the Bildungsgutschein guide, [in German](/academy/bildungsgutschein/) and [in English](/academy/guides/bildungsgutschein-in-english/).
+Some advisers tell people to learn German first. German is a good investment of your time. But if the jobs you apply for are in English, you can explain why this program is more useful for you right now. Show the adviser which skills you're missing and how this course teaches them. I explain the details in the Bildungsgutschein guide, [in German](/academy/bildungsgutschein) and [in English](/academy/guides/bildungsgutschein-in-english).
 
 ## You Don't Need a Powerful Computer
 
@@ -100,7 +100,7 @@ It's a tough market, and AI makes it harder. It also makes it easier to build th
 
 Build a portfolio that shows AI experience and also shows that you know the domain of the companies you apply to. I explain how to pick projects from a target company's domain in [Choosing a Portfolio Project](https://aishippingblog.com/p/choosing-a-portfolio-project-the). Then repeat the cycle: network and apply, build projects, interview and look back at what worked.
 
-My post [Getting an AI Engineering Job](https://aishippingblog.com/p/getting-an-ai-engineering-job) covers networking, applying, projects and interviews. I also wrote this up in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai/).
+My post [Getting an AI Engineering Job](https://aishippingblog.com/p/getting-an-ai-engineering-job) covers networking, applying, projects and interviews. I also wrote this up in the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai).
 
 ## Outreach on LinkedIn That Gets Answers
 
@@ -112,7 +112,7 @@ Don't try to turn every conversation into a referral right away. Get to know the
 
 ## Program Length
 
-Someone asked how long the program takes. It's 54 teaching days, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq/), the program runs Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027). Start: 5 April 2027.
+Someone asked how long the program takes. It's 54 teaching days, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq), the program runs Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027). Start: 5 April 2027.
 
 ## A Skill List That Keeps Growing
 
@@ -132,6 +132,6 @@ Someone asked what I use to scrape the job postings. Nothing special: the job si
 
 ## Slides, Summary and Next Sessions
 
-Leave your email on the [materials page](/academy/sessions/materials/) and I'll send you the slides, a summary and the links from this session.
+Leave your email on the [materials page](/academy/sessions/materials) and I'll send you the slides, a summary and the links from this session.
 
-In the next two sessions I go deeper, one only on agentic engineering and one only on AI engineering. You can register on the [sessions page](/academy/sessions/).
+In the next two sessions I go deeper, one only on agentic engineering and one only on AI engineering. You can register on the [sessions page](/academy/sessions).

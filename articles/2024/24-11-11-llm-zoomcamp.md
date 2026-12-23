@@ -334,7 +334,7 @@ When you join a live cohort, you get:
 
 ## Frequently Asked Questions
 
-For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"}. You can also find more information about this course in the [LLM Zoomcamp documentation](/docs/courses/llm-zoomcamp/){:target="_blank"}.
+For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics){:target="_blank"}. You can also find more information about this course in the [LLM Zoomcamp documentation](/docs/courses/llm-zoomcamp){:target="_blank"}.
 {% include faq-accordion.html faqs=site.data.faqs.llm-zoomcamp %}
 
 [Get notified about the next cohort](https://datatalks.club/courses/llm-zoomcamp){.button-primary}

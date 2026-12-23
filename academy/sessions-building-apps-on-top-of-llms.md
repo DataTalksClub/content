@@ -14,7 +14,7 @@ related:
   heading: Read next
   links:
   - label: Hireable With AI sessions
-    href: /academy/sessions/
+    href: /academy/sessions
 join:
   heading: Join the AI Engineering waitlist
   text: The full-time program is planned to start on 5 April 2027.
@@ -33,7 +33,7 @@ In a support app, I'd use the same approach with company documents and questions
 
 I chose AI Engineering for the first full-time cohort. The classes will be live online and in English, for experienced developers in Germany.
 
-We'll use retrieval and tool calls in projects. We'll test the outputs, deploy the applications and monitor them. You'll use coding agents in project work and show what you built each week. We'll work on CVs, networking and job applications during the course. Two weeks are for interview practice. The [Academy home page](/academy/) has the dates and funding status.
+We'll use retrieval and tool calls in projects. We'll test the outputs, deploy the applications and monitor them. You'll use coding agents in project work and show what you built each week. We'll work on CVs, networking and job applications during the course. Two weeks are for interview practice. The [Academy home page](/academy) has the dates and funding status.
 
 ## FAQ
 

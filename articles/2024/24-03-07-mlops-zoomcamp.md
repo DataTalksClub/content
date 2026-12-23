@@ -312,7 +312,7 @@ Even if you join after the official start date, you can still follow along — b
 
 ## Frequently Asked Questions
 
-For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"}.
+For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics){:target="_blank"}.
 
 {% include faq-accordion.html faqs=site.data.faqs.mlops-zoomcamp %}
 

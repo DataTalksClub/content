@@ -19,13 +19,13 @@ related:
   heading: Read next
   links:
   - label: Employer funding guide (English)
-    href: /academy/guides/employer-funding/
+    href: /academy/guides/employer-funding
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Contact for team training
   text: 'Write to alexey@datatalks.club with your company size, the number of developers, and the format that works for your team.'
@@ -145,7 +145,7 @@ Our AZAV certification is not yet in hand. We expect the decision in January to 
 
 Funding is not available for this program today, and no funding is guaranteed. The Agentur für Arbeit decides each case.
 
-We explain both routes, with deadlines and worked examples, in our [funding guide for employers](/academy/guides/employer-funding/).
+We explain both routes, with deadlines and worked examples, in our [funding guide for employers](/academy/guides/employer-funding).
 
 ## FAQ
 

@@ -44,7 +44,7 @@ sessions:
     Then I''ll answer your questions.'
   recap:
     label: Read the recap and answers
-    href: /academy/sessions/ai-engineering-vs-agentic-engineering/
+    href: /academy/sessions/ai-engineering-vs-agentic-engineering
 - id: session-2
   number: 2
   date_label: Mon 30 Nov
@@ -72,7 +72,7 @@ sessions:
     Then I''ll answer your questions.'
   recap:
     label: Read the recap and answers
-    href: /academy/sessions/how-i-build-software-with-coding-agents/
+    href: /academy/sessions/how-i-build-software-with-coding-agents
 - id: session-3
   number: 3
   date_label: Tue 15 Dec
@@ -102,7 +102,7 @@ sessions:
     Then I''ll answer your questions.'
   recap:
     label: Read the recap and answers
-    href: /academy/sessions/building-apps-on-top-of-llms/
+    href: /academy/sessions/building-apps-on-top-of-llms
 audience:
   heading: Who These Sessions Are For
   intro: 'I made these sessions for developers in Berlin who already write code:'
@@ -110,7 +110,7 @@ audience:
   - You're job hunting, laid off or in a notice period.
   - You have a job and want to learn Cursor, Claude Code or LLM APIs.
   outro: Any programming language works for the first two sessions, and Python helps for 15 December. Anyone can join from anywhere, though the job market and Agentur für Arbeit parts focus on Berlin.
-  note: If you've never written code, these sessions will move too fast. My free [Zoomcamps](/courses/) are a better place to start.
+  note: If you've never written code, these sessions will move too fast. My free [Zoomcamps](/courses) are a better place to start.
 schedule:
   heading: Two Mondays at 17:00, a Final Tuesday at 16:30 Berlin Time
   after: After the talk and Q&A I spend about ten minutes on the full-time program starting 5 April 2027 and on how the Bildungsgutschein works. If you're not interested, you can leave before that part.
@@ -138,7 +138,7 @@ faq:
   - question: Do I Need to Know Python?
     answer: It helps for 15 December. Any language is fine for the first two.
   - question: What Happens to My Email?
-    answer: You register on each session's event page and confirm your address with the link I send. Then you get the Zoom link, the reminders and the recording. You can unsubscribe any time. Details are in the [privacy notice](/academy/privacy/).
+    answer: You register on each session's event page and confirm your address with the link I send. Then you get the Zoom link, the reminders and the recording. You can unsubscribe any time. Details are in the [privacy notice](/academy/privacy).
 final:
   heading: Choose Your Sessions
   text: Free and online, Mondays 23 November and 30 November at 17:00, Tuesday 15 December at 16:30 Berlin time. Recordings go to everyone who registers.

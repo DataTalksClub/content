@@ -14,19 +14,19 @@ related:
   heading: Read next
   links:
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: 'Session 1 recap: AI Engineering vs Agentic Engineering'
-    href: /academy/sessions/ai-engineering-vs-agentic-engineering/
+    href: /academy/sessions/ai-engineering-vs-agentic-engineering
   - label: 'Guide: How to Get Hired as an Experienced Developer in an AI Job Market'
-    href: /academy/guides/getting-hired-with-ai/
+    href: /academy/guides/getting-hired-with-ai
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-The [AI Engineering program](/academy/ai-engineering/) of DataTalks.Club Academy is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/ai-engineering/?utm_source=article&utm_medium=article&utm_campaign=backend-developer-to-ai-engineer&utm_content=top#signup-hero).
+The [AI Engineering program](/academy/ai-engineering) of DataTalks.Club Academy is a full-time live program in English for developers in Germany with 2+ years of experience. [Join the Waitlist](/academy/ai-engineering?utm_source=article&utm_medium=article&utm_campaign=backend-developer-to-ai-engineer&utm_content=top#signup-hero).
 
 ## What AI Engineers Build Day to Day
 
@@ -38,7 +38,7 @@ They call models from OpenAI, Anthropic or other providers and build things arou
 - search over company documents that answers with sources
 - an agent that does tasks for users by calling tools and APIs
 
-Every month I collect "AI engineer" job ads, pull out what the companies want, and publish the results in the [AI Engineering Field Guide](https://github.com/alexeygrigorev/ai-engineering-field-guide). The same skills come up again and again: RAG, prompt engineering, LLM evaluation and MCP. In most of these roles you call a model through an API. Usually you don't train or fine-tune a model. You build a system around it. If you're deciding between this and working with coding agents, read [AI Engineering vs Agentic Engineering](/academy/guides/ai-engineering-vs-agentic-engineering/).
+Every month I collect "AI engineer" job ads, pull out what the companies want, and publish the results in the [AI Engineering Field Guide](https://github.com/alexeygrigorev/ai-engineering-field-guide). The same skills come up again and again: RAG, prompt engineering, LLM evaluation and MCP. In most of these roles you call a model through an API. Usually you don't train or fine-tune a model. You build a system around it. If you're deciding between this and working with coding agents, read [AI Engineering vs Agentic Engineering](/academy/guides/ai-engineering-vs-agentic-engineering).
 
 ## What Job Ads Ask For
 
@@ -121,7 +121,7 @@ Tools come and go, but the fundamentals stay the same. RAG works the same way it
 
 Pick a domain you know from work, for example insurance, logistics or e-commerce. Build a small service that answers questions about real documents from that domain. Add sources, a test set and a short write-up of what failed and how you fixed it.
 
-Then, in an interview, you can talk about the decisions you made: how you split the documents, how you measured quality, what each request costs. To pick projects that match the companies you want to work for, read the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai/).
+Then, in an interview, you can talk about the decisions you made: how you split the documents, how you measured quality, what each request costs. To pick projects that match the companies you want to work for, read the [guide on getting hired as an experienced developer](/academy/guides/getting-hired-with-ai).
 
 ## AI Engineer Salary in Germany
 
@@ -138,9 +138,9 @@ Treat both as rough numbers. What you earn depends much more on your experience,
 
 Start with [LLM Zoomcamp](/courses/llm-zoomcamp), my free course on building applications on LLMs. It covers retrieval, agents, evaluation and monitoring, and you can take it at your own pace.
 
-If you want to do this full-time with a group, there's the [AI Engineering program](/academy/ai-engineering/). I based it on LLM Zoomcamp, AI Engineering Buildcamp, and my experience building AI products and putting them into production. You build and evaluate products that use LLMs. The program also covers working with coding agents, which is the focus of the [Agentic Engineering program](/academy/agentic-engineering/).
+If you want to do this full-time with a group, there's the [AI Engineering program](/academy/ai-engineering). I based it on LLM Zoomcamp, AI Engineering Buildcamp, and my experience building AI products and putting them into production. You build and evaluate products that use LLMs. The program also covers working with coding agents, which is the focus of the [Agentic Engineering program](/academy/agentic-engineering).
 
-The program is 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. It starts on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein/) explains how it works.
+The program is 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. It starts on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein) explains how it works.
 
 ## FAQ
 

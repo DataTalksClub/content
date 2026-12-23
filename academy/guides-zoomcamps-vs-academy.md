@@ -14,15 +14,15 @@ related:
   heading: Read next
   links:
   - label: The Agentic Engineering program
-    href: /academy/agentic-engineering/
+    href: /academy/agentic-engineering
   - label: The AI Engineering program
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   - label: 'AI Bootcamps in Germany in 2027: Which Ones Are Built for Experienced Developers'
-    href: /academy/guides/ai-bootcamps-germany-experienced-developers/
+    href: /academy/guides/ai-bootcamps-germany-experienced-developers
   - label: 'Full-Time or Part-Time, Berlin or Online: How to Choose an AI Bootcamp Format'
-    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany/
+    href: /academy/guides/full-time-or-part-time-ai-bootcamp-germany
   - label: Questions about the Academy
-    href: /academy/faq/
+    href: /academy/faq
 join:
   heading: Join the Waitlist
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
@@ -30,7 +30,7 @@ join:
 
 The Zoomcamps and the Academy both come from DataTalks.Club, and the Academy builds on Zoomcamp material, but they're for different people.
 
-Read about the [Agentic Engineering program](/academy/agentic-engineering/) and the [AI Engineering program](/academy/ai-engineering/), or join the waitlist for [Agentic Engineering](/academy/agentic-engineering/?utm_source=article&utm_medium=article&utm_campaign=zoomcamps-vs-academy&utm_content=top#signup-hero) or [AI Engineering](/academy/ai-engineering/?utm_source=article&utm_medium=article&utm_campaign=zoomcamps-vs-academy&utm_content=top#signup-hero).
+Read about the [Agentic Engineering program](/academy/agentic-engineering) and the [AI Engineering program](/academy/ai-engineering), or join the waitlist for [Agentic Engineering](/academy/agentic-engineering?utm_source=article&utm_medium=article&utm_campaign=zoomcamps-vs-academy&utm_content=top#signup-hero) or [AI Engineering](/academy/ai-engineering?utm_source=article&utm_medium=article&utm_campaign=zoomcamps-vs-academy&utm_content=top#signup-hero).
 
 ## What the Zoomcamps Are
 
@@ -42,7 +42,7 @@ You'll find the current list on the [courses page](/courses). The two closest to
 
 ## What the Academy Is
 
-[DataTalks.Club Academy](/academy/) is a full-time live program in English for developers in Germany with 2+ years of experience.
+[DataTalks.Club Academy](/academy) is a full-time live program in English for developers in Germany with 2+ years of experience.
 
 - Start: 5 April 2027
 - Length: 54 teaching days (5 April – 22 June 2027)
@@ -58,9 +58,9 @@ All sessions are live, and there are no recorded lectures. Online participants j
 
 The Academy has two programs.
 
-In [Agentic Engineering](/academy/agentic-engineering/), you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. It's based on AI Dev Tools Zoomcamp and on Alexey Grigorev's experience running coding agents 24/7 for the last year.
+In [Agentic Engineering](/academy/agentic-engineering), you learn to use coding agents like Claude Code or Cursor to write most of the code, while you decide what to build and check the result. It's based on AI Dev Tools Zoomcamp and on Alexey Grigorev's experience running coding agents 24/7 for the last year.
 
-In [AI Engineering](/academy/ai-engineering/), you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents. It's based on LLM Zoomcamp, AI Engineering Buildcamp, and Alexey's experience building AI products and putting them into production.
+In [AI Engineering](/academy/ai-engineering), you learn to build and evaluate products that use LLMs, like chatbots, search over company documents and agents. It's based on LLM Zoomcamp, AI Engineering Buildcamp, and Alexey's experience building AI products and putting them into production.
 
 So the Academy doesn't replace the Zoomcamps. Each Academy program starts from one Zoomcamp and goes further, full-time and live.
 
@@ -92,17 +92,17 @@ Neither program starts with basics like installing Git or Docker. You should alr
 
 ## The Academy and the Bildungsgutschein
 
-Bildungsgutschein funding for the Academy is coming soon. To see how the voucher works, read the [German Bildungsgutschein guide](/academy/bildungsgutschein/).
+Bildungsgutschein funding for the Academy is coming soon. To see how the voucher works, read the [German Bildungsgutschein guide](/academy/bildungsgutschein).
 
 ## Who Teaches
 
 Alexey Grigorev teaches the Academy. He has taught more than 200,000 students in DataTalks.Club courses. He founded DataTalks.Club and created its free Zoomcamps. At the Academy he teaches every session himself and reviews every participant's project every week.
 
-If you want to see how he teaches before you decide, join one of the [free Hireable With AI sessions](/academy/sessions/), short online talks with Q&A. They're separate events, not part of the Academy program.
+If you want to see how he teaches before you decide, join one of the [free Hireable With AI sessions](/academy/sessions), short online talks with Q&A. They're separate events, not part of the Academy program.
 
 ## How to Join the Waitlist
 
-1. Choose a program: [Agentic Engineering](/academy/agentic-engineering/) or [AI Engineering](/academy/ai-engineering/).
+1. Choose a program: [Agentic Engineering](/academy/agentic-engineering) or [AI Engineering](/academy/ai-engineering).
 2. Leave your name and email on the program page. There's no commitment.
 3. When applications open, people on the waitlist hear about it first.
 4. Then you do a short practical task and have a 20-minute call, so you and Alexey can both check that the level is right for you.

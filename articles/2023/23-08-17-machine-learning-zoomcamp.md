@@ -520,7 +520,7 @@ The entire journey takes 4 months from start to certificate, and you'll be part 
 
 ## Frequently Asked Questions
 
-For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"}. You can also find more information about this course in the [ML Zoomcamp documentation](/docs/courses/ml-zoomcamp/){:target="_blank"}.
+For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics){:target="_blank"}. You can also find more information about this course in the [ML Zoomcamp documentation](/docs/courses/ml-zoomcamp){:target="_blank"}.
 
 {% include faq-accordion.html faqs=site.data.faqs.machine-learning-zoomcamp %}
 

@@ -19,7 +19,7 @@ english:
   text: 'For English, check this page:'
   link:
     label: Bildungsgutschein guide in English
-    href: /academy/guides/bildungsgutschein-in-english/
+    href: /academy/guides/bildungsgutschein-in-english
 facts:
   label: Fakten im Überblick
   items:
@@ -79,7 +79,7 @@ join:
   text: 'Start: 5. April 2027. Tragen Sie sich auf der englischen Programmseite in die Warteliste ein. Sie hören zuerst, wenn die Bewerbung öffnet.'
   actions:
   - label: AI Engineering
-    href: /academy/ai-engineering/#signup-hero
+    href: /academy/ai-engineering#signup-hero
   sessions_label: Kostenlose Info-Sessions (Hireable With AI)
 faq:
   heading: Häufige Fragen
@@ -95,5 +95,5 @@ faq:
   - question: 'Was bringe ich zum Beratungsgespräch mit?'
     answer: 'Bringen Sie fünf bis zehn aktuelle, möglichst regionale Stellenanzeigen mit, in denen genau diese Kenntnisse verlangt werden, außerdem Ihren Lebenslauf mit einer kurzen Übersicht Ihrer bisherigen Bewerbungen und eine knappe Begründung, warum dieses Programm für erfahrene Entwickler die Lücke schließt.'
   - question: 'Wo finde ich das Unternehmensleitbild?'
-    answer: 'Unser Unternehmensleitbild, die AZAV-Qualitätserklärung (Version 1.0, unterzeichnet am 30.11.2026), steht auf [Unternehmensleitbild](/academy/leitbild/) auf Deutsch mit englischer Übersetzung; die deutsche Fassung ist verbindlich. Es ist Anlage A zum QM-Handbuch.'
+    answer: 'Unser Unternehmensleitbild, die AZAV-Qualitätserklärung (Version 1.0, unterzeichnet am 30.11.2026), steht auf [Unternehmensleitbild](/academy/leitbild) auf Deutsch mit englischer Übersetzung; die deutsche Fassung ist verbindlich. Es ist Anlage A zum QM-Handbuch.'
 ---

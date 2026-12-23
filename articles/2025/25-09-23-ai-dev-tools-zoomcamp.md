@@ -446,7 +446,7 @@ All materials are freely available in the [AI Dev Tools Zoomcamp GitHub reposito
 
 ## Frequently Asked Questions
 
-For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics/){:target="_blank"} and the [AI Dev Tools Zoomcamp docs](/docs/courses/ai-dev-tools-zoomcamp/){:target="_blank"}.
+For more details about how our courses work, check the [Zoomcamp logistics guide](/docs/courses/zoomcamp-logistics){:target="_blank"} and the [AI Dev Tools Zoomcamp docs](/docs/courses/ai-dev-tools-zoomcamp){:target="_blank"}.
 
 {% include faq-accordion.html faqs=site.data.faqs.ai-dev-tools-zoomcamp %}
 

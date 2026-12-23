@@ -255,7 +255,7 @@ Our wiki has a [data engineer roadmap](/wiki/data-engineer-roadmap) and a page o
 
 [Data Engineering Zoomcamp](/blog/data-engineering-zoomcamp.html) is a free, community‑driven, hands‑on course that teaches how to build production‑grade data pipelines. Learners work through weekly modules, collaborate via Slack and complete a capstone project; the course emphasizes practical skills and portfolio building.
 
-It's a free alternative to a data engineering bootcamp. The [course docs](/docs/courses/data-engineering-zoomcamp/) cover the modules, homework, project rules and certificate.
+It's a free alternative to a data engineering bootcamp. The [course docs](/docs/courses/data-engineering-zoomcamp) cover the modules, homework, project rules and certificate.
 
 > Learn the skills to become a data engineer in 12 weeks and build production-grade data pipelines. [Register for the 2027 cohort](https://datatalks.club/courses/de-zoomcamp#register) to join the course and stay updated.
 

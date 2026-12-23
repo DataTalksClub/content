@@ -14,7 +14,7 @@ related:
   heading: Read next
   links:
   - label: Hireable With AI sessions
-    href: /academy/sessions/
+    href: /academy/sessions
 join:
   heading: Join the AI Engineering waitlist
   text: The full-time program is planned to start on 5 April 2027.
@@ -55,4 +55,4 @@ If you already work in transport, describe the tasks you do there and try them i
 
 ### Could someone join the Academy without a Bildungsgutschein?
 
-We talked about paying for training yourself or asking your employer about a training budget. I was still working out the details. See the [Academy home page](/academy/) for the current program and waitlist information.
+We talked about paying for training yourself or asking your employer about a training budget. I was still working out the details. See the [Academy home page](/academy) for the current program and waitlist information.

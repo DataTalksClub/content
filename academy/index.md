@@ -21,16 +21,16 @@ tracks:
   - 'You''ll start applying for jobs and meeting people in the first week. We''ll spend two weeks practicing interviews, including AI system design.'
   curriculum:
     label: See the AI Engineering curriculum
-    href: /academy/ai-engineering/
+    href: /academy/ai-engineering
   planned:
     heading: Planned programs
     link_label: Join the waitlist
     items:
     - label: Agentic Engineering
-      href: /academy/program-updates/agentic-engineering/
+      href: /academy/program-updates/agentic-engineering
       description: Write specifications, build with coding agents and test the software they produce.
     - label: AI Engineering (Part-Time)
-      href: /academy/program-updates/ai-engineering-part-time/
+      href: /academy/program-updates/ai-engineering-part-time
       description: A part-time course for employed developers who want to add LLM features to software.
 funding:
   heading: Funding
@@ -40,13 +40,13 @@ funding:
   - Talk to your adviser early, so your appointment happens before applications open.
   links:
   - label: Bildungsgutschein guide (English)
-    href: /academy/guides/bildungsgutschein-in-english/
+    href: /academy/guides/bildungsgutschein-in-english
   - label: Bildungsgutschein guide (Deutsch)
-    href: /academy/bildungsgutschein/
+    href: /academy/bildungsgutschein
   - label: Training for employers (English)
-    href: /academy/for-employers/
+    href: /academy/for-employers
   - label: Training für Arbeitgeber (Deutsch)
-    href: /academy/fuer-arbeitgeber/
+    href: /academy/fuer-arbeitgeber
 sessions:
   heading: Hireable With AI session recaps
   text: Three talks for experienced developers, with answers to audience questions.
