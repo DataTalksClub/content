@@ -57,7 +57,7 @@ Inhalt nach dem AI Dev Tools Zoomcamp: AI-nativer Entwickler-Workflow von der Pr
 
 ## Vollzeitprogramm
 
-520 UE, 54 Unterrichtstage, Montag bis Freitag, 08:30 bis 16:45 Uhr, 5. April bis 22. Juni 2027, live online auf Englisch, 10.000 EUR + VAT if applicable.
+520 UE, 56 Unterrichtstage, Montag bis Freitag, 08:30 bis 16:45 Uhr, 5. April bis 24. Juni 2027, live online auf Englisch, 10.000 EUR + VAT if applicable.
 
 Förderung über Beschäftigtenqualifizierung (§ 82 SGB III) und Qualifizierungsgeld ist nach der AZAV-Zertifizierung möglich. Die Entscheidung wird im Januar bis Februar 2027 erwartet. Eine Förderung ist nicht garantiert, die Agentur für Arbeit entscheidet jeden Fall einzeln.
 

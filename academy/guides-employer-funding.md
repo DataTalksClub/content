@@ -41,7 +41,7 @@ Both routes need AZAV approval of the provider and the measure. Our DataTalksClu
 
 Funding is not available for our program today. No funding is guaranteed, and the Agentur für Arbeit decides each case.
 
-Our program facts, for the examples below: EUR 10,000 + VAT if applicable, 520 UE, 54 teaching days, Monday to Friday 08:30 to 16:45 Europe/Berlin, 5 April to 22 June 2027, live online, English, 15 seats, for experienced developers, two tracks Agentic Engineering and AI Engineering. It is full-time, so your employee is absent full-time for 54 teaching days.
+Our program facts, for the examples below: EUR 10,000 + VAT if applicable, 520 UE, 56 teaching days, Monday to Friday 08:30 to 16:45 Europe/Berlin, 5 April to 24 June 2027, live online, English, 15 seats, for experienced developers, two tracks Agentic Engineering and AI Engineering. It is full-time, so your employee is absent full-time for 56 teaching days.
 
 ## Beschäftigtenqualifizierung, § 82 SGB III
 
@@ -90,7 +90,7 @@ Course price: EUR 10,000 + VAT if applicable.
 
 Course costs covered: up to 100%, so up to EUR 10,000 of the course price.
 
-Wage subsidy: up to 75% while your developer trains full-time for 54 teaching days.
+Wage subsidy: up to 75% while your developer trains full-time for 56 teaching days.
 
 Your remaining cost is the VAT if applicable, any course cost share the Agentur für Arbeit does not grant, and the part of wages the subsidy does not cover.
 
@@ -104,7 +104,7 @@ Course price: EUR 10,000 + VAT if applicable.
 
 Course costs covered: up to 50%, so up to EUR 5,000 of the course price. Your company pays at least EUR 5,000 plus VAT if applicable.
 
-Wage subsidy: up to 50% while your developer trains full-time for 54 teaching days.
+Wage subsidy: up to 50% while your developer trains full-time for 56 teaching days.
 
 This example assumes AZAV approval and a positive decision. Neither is guaranteed.
 
@@ -114,7 +114,7 @@ For § 82 SGB III, the employer applies through the Arbeitgeber-Service, before 
 
 For Qualifizierungsgeld, the employer applies at least three months before the start, with a works agreement or collective agreement in place.
 
-For our first cohort, 5 April to 22 June 2027, a Qualifizierungsgeld application would need to go in by early January 2027. Our AZAV decision is expected in January to February 2027, so talk to the Arbeitgeber-Service early and do not plan on funding until the certificate and the decision are both in hand.
+For our first cohort, 5 April to 24 June 2027, a Qualifizierungsgeld application would need to go in by early January 2027. Our AZAV decision is expected in January to February 2027, so talk to the Arbeitgeber-Service early and do not plan on funding until the certificate and the decision are both in hand.
 
 ## What we do not promise
 

@@ -26,16 +26,16 @@ join:
   text: 'Start: 5 April 2027. Join the waitlist and you hear first when applications open.'
 ---
 
-DataTalks.Club Academy is full-time and live: 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online. Read about the [AI bootcamp in Berlin for experienced developers](/academy) or [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=full-time-or-part-time-ai-bootcamp-germany&utm_content=top#signup-hero).
+DataTalks.Club Academy is full-time and live: 56 teaching days (5 April – 24 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online. Read about the [AI bootcamp in Berlin for experienced developers](/academy) or [Join the Waitlist](/academy?utm_source=article&utm_medium=article&utm_campaign=full-time-or-part-time-ai-bootcamp-germany&utm_content=top#signup-hero).
 
 ## What Full-Time Means in Practice
 
-Full-time means the program is your job for as long as it runs. At the Academy that's Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027). Every session is live, and there are no recorded lectures to catch up on later.
+Full-time means the program is your job for as long as it runs. At the Academy that's Monday to Friday, 08:30 to 16:45 Berlin time, for 56 teaching days (5 April – 24 June 2027). Every session is live, and there are no recorded lectures to catch up on later.
 
 In practice, this means three things:
 
 - Your working day: you can't have a full-time job at the same time. After a full day of live teaching you have a few hours in the evening for your own work, but not enough for another job.
-- Your attention for 54 teaching days: you learn in a group that moves at the same pace, so if you miss a week, it's harder to catch up than in a self-paced course.
+- Your attention for 56 teaching days: you learn in a group that moves at the same pace, so if you miss a week, it's harder to catch up than in a self-paced course.
 - A plan for afterwards: in a short, intense program you build a portfolio and get to interviews quickly. In both Academy programs, you spend 2 to 3 weeks on networking, finding projects to work on, building your portfolio and doing mock interviews.
 
 In return, you move fast. In thirteen weeks of full days you put in as many hours as in many months of evening study. And you finish with projects that a teacher reviewed with you every week.
@@ -101,7 +101,7 @@ A self-paced course works if you're good at keeping your own deadlines. If you'v
 
 If you choose a full-time program, answer these questions before it starts:
 
-- How will you pay rent and living costs during the program, from 5 April to 22 June 2027, plus the time until you find a new job?
+- How will you pay rent and living costs during the program, from 5 April to 24 June 2027, plus the time until you find a new job?
 - When does your notice period end, and does the start date fit?
 - If you're already registered with the Agentur für Arbeit, does your adviser know your plan?
 - Do you have a quiet place to study all day, at home or in Berlin?
@@ -114,7 +114,7 @@ Funding rules are a separate topic. The [German Bildungsgutschein guide](/academ
 DataTalks.Club Academy has only one format:
 
 - Format: full-time, live
-- Length: 54 teaching days (5 April – 22 June 2027)
+- Length: 56 teaching days (5 April – 24 June 2027)
 - Schedule: Monday to Friday, 08:30 to 16:45 Berlin time
 - Where: Berlin or live online
 - Language: English
@@ -134,7 +134,7 @@ A full-time AI bootcamp takes up your whole working day for a few months, so it 
 
 ### Can I Take DataTalks.Club Academy Part-Time?
 
-No. It's full-time: Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027).
+No. It's full-time: Monday to Friday, 08:30 to 16:45 Berlin time, for 56 teaching days (5 April – 24 June 2027).
 
 ### Is the Live Online Format of DataTalks.Club Academy Different From the Berlin Classroom?
 

@@ -41,7 +41,7 @@ Beide Wege brauchen eine AZAV-Zulassung für Träger und Maßnahme. Die AZAV-Zer
 
 Eine Förderung ist für unser Programm heute noch nicht verfügbar. Eine Förderung ist nie garantiert, und die Agentur für Arbeit entscheidet jeden Fall einzeln.
 
-Die Fakten unseres Programms für die Beispiele unten: EUR 10,000 + VAT if applicable, 520 UE, 54 Unterrichtstage, Montag bis Freitag 08:30 bis 16:45 Uhr Europe/Berlin, 5. April bis 22. Juni 2027, live online, Englisch, 15 Plätze, für erfahrene Entwickler, zwei Schwerpunkte Agentic Engineering und AI Engineering. Die Weiterbildung ist Vollzeit, Ihre Mitarbeiterin oder Ihr Mitarbeiter ist also 54 Unterrichtstage in Vollzeit abwesend.
+Die Fakten unseres Programms für die Beispiele unten: EUR 10,000 + VAT if applicable, 520 UE, 56 Unterrichtstage, Montag bis Freitag 08:30 bis 16:45 Uhr Europe/Berlin, 5. April bis 24. Juni 2027, live online, Englisch, 15 Plätze, für erfahrene Entwickler, zwei Schwerpunkte Agentic Engineering und AI Engineering. Die Weiterbildung ist Vollzeit, Ihre Mitarbeiterin oder Ihr Mitarbeiter ist also 56 Unterrichtstage in Vollzeit abwesend.
 
 ## Beschäftigtenqualifizierung, § 82 SGB III
 
@@ -90,7 +90,7 @@ Kurspreis: EUR 10,000 + VAT if applicable.
 
 Übernahme der Kurskosten: bis zu 100%, also bis zu EUR 10,000 des Kurspreises.
 
-Lohnzuschuss: bis zu 75%, während sich Ihre Entwicklerin oder Ihr Entwickler 54 Unterrichtstage in Vollzeit weiterbildet.
+Lohnzuschuss: bis zu 75%, während sich Ihre Entwicklerin oder Ihr Entwickler 56 Unterrichtstage in Vollzeit weiterbildet.
 
 Ihre Restkosten sind die Umsatzsteuer, falls sie anfällt, jeder nicht bewilligte Anteil der Kurskosten und der Teil des Lohns, den der Zuschuss nicht abdeckt.
 
@@ -104,7 +104,7 @@ Kurspreis: EUR 10,000 + VAT if applicable.
 
 Übernahme der Kurskosten: bis zu 50%, also bis zu EUR 5,000 des Kurspreises. Ihr Betrieb zahlt mindestens EUR 5,000 plus Umsatzsteuer, falls sie anfällt.
 
-Lohnzuschuss: bis zu 50%, während sich Ihre Entwicklerin oder Ihr Entwickler 54 Unterrichtstage in Vollzeit weiterbildet.
+Lohnzuschuss: bis zu 50%, während sich Ihre Entwicklerin oder Ihr Entwickler 56 Unterrichtstage in Vollzeit weiterbildet.
 
 Dieses Beispiel setzt die AZAV-Zulassung und eine positive Entscheidung voraus. Beides ist nicht garantiert.
 
@@ -114,7 +114,7 @@ Bei § 82 SGB III beantragt der Arbeitgeber die Förderung über den Arbeitgeber
 
 Beim Qualifizierungsgeld beantragt der Arbeitgeber die Förderung mindestens drei Monate vor Beginn, mit Betriebsvereinbarung oder Tarifvertrag.
 
-Für unsere erste Kohorte, 5. April bis 22. Juni 2027, müsste ein Antrag auf Qualifizierungsgeld bis Anfang Januar 2027 eingehen. Unsere AZAV-Entscheidung erwarten wir im Januar bis Februar 2027. Sprechen Sie also früh mit dem Arbeitgeber-Service und planen Sie keine Förderung ein, solange Zertifikat und Bewilligung nicht vorliegen.
+Für unsere erste Kohorte, 5. April bis 24. Juni 2027, müsste ein Antrag auf Qualifizierungsgeld bis Anfang Januar 2027 eingehen. Unsere AZAV-Entscheidung erwarten wir im Januar bis Februar 2027. Sprechen Sie also früh mit dem Arbeitgeber-Service und planen Sie keine Förderung ein, solange Zertifikat und Bewilligung nicht vorliegen.
 
 ## Was wir nicht versprechen
 

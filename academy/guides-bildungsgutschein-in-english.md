@@ -119,7 +119,7 @@ You'll find courses you can pay for with a voucher in [mein NOW](https://mein-no
 
 ## DataTalks.Club Academy and the Bildungsgutschein
 
-[AI Engineering](/academy/ai-engineering) is the Academy's full-time course for experienced developers in Germany. Alexey Grigorev teaches it live online in English. There are 15 seats. The first course runs Monday to Friday from 08:30 to 16:45 Berlin time, with 54 teaching days from 5 April to 22 June 2027.
+[AI Engineering](/academy/ai-engineering) is the Academy's full-time course for experienced developers in Germany. Alexey Grigorev teaches it live online in English. There are 15 seats. The first course runs Monday to Friday from 08:30 to 16:45 Berlin time, with 56 teaching days from 5 April to 24 June 2027.
 
 The course is designed for Bildungsgutschein funding (AZAV), and certification is coming soon.
 

@@ -140,7 +140,7 @@ Start with [LLM Zoomcamp](/courses/llm-zoomcamp), my free course on building app
 
 If you want to do this full-time with a group, there's the [AI Engineering program](/academy/ai-engineering). I based it on LLM Zoomcamp, AI Engineering Buildcamp, and my experience building AI products and putting them into production. You build and evaluate products that use LLMs. The program also covers working with coding agents, which is the focus of the [Agentic Engineering program](/academy/agentic-engineering).
 
-The program is 54 teaching days (5 April – 22 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. It starts on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein) explains how it works.
+The program is 56 teaching days (5 April – 24 June 2027), Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online, with 15 seats. It starts on 5 April 2027. Bildungsgutschein funding is coming soon, and the [German Bildungsgutschein guide](/academy/bildungsgutschein) explains how it works.
 
 ## FAQ
 

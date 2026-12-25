@@ -109,7 +109,7 @@ For transitions, sabbaticals and funded qualification after AZAV, we run a full-
 
 It has two tracks, Agentic Engineering and AI Engineering, and it is not a beginner course.
 
-Your employee is out of work full-time for 54 teaching days. Classes run Monday to Friday, 08:30 to 16:45 Europe/Berlin, live online, in English.
+Your employee is out of work full-time for 56 teaching days. Classes run Monday to Friday, 08:30 to 16:45 Europe/Berlin, live online, in English.
 
 It fits employees between roles, on sabbatical, or in a restructuring, where the employer pays for training as a retention or transition measure.
 
@@ -119,7 +119,7 @@ It fits employees between roles, on sabbatical, or in a restructuring, where the
 |---|---|
 | Program | DataTalks.Club Academy |
 | Tracks | Agentic Engineering and AI Engineering |
-| Dates | 5 April to 22 June 2027 |
+| Dates | 5 April to 24 June 2027 |
 | Teaching days | 54 |
 | Teaching units | 520 UE |
 | Hours | Monday to Friday, 08:30 to 16:45 Europe/Berlin |
@@ -179,7 +179,7 @@ The short courses have no AZAV or Bildungsgutschein claim. For the full-time pro
 
 When does the next cohort start?
 
-Monthly cohorts start in February 2027, then March 2027. The full-time program runs 5 April to 22 June 2027.
+Monthly cohorts start in February 2027, then March 2027. The full-time program runs 5 April to 24 June 2027.
 
 ## Contact
 

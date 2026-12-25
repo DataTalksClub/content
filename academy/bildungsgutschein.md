@@ -28,7 +28,7 @@ facts:
   - label: Format
     value: Vollzeit, live online
   - label: Dauer
-    value: 54 Unterrichtstage
+    value: 56 Unterrichtstage
   - label: Sprache
     value: Englisch
   - label: Plätze
@@ -49,7 +49,7 @@ fit:
   - Sie noch keine Berufserfahrung im Entwickeln haben oder einen Quereinstieg von Null suchen.
 programs:
   heading: AI Engineering
-  intro: Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit live online statt. Der erste Kurs läuft vom 5. April bis zum 22. Juni 2027 und umfasst 54 Unterrichtstage. Alexey Grigorev unterrichtet auf Englisch.
+  intro: Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit live online statt. Der erste Kurs läuft vom 5. April bis zum 24. Juni 2027 und umfasst 56 Unterrichtstage. Alexey Grigorev unterrichtet auf Englisch.
   items:
   - slug: ai-engineering
     name: AI Engineering
@@ -85,7 +85,7 @@ faq:
   heading: Häufige Fragen
   items:
   - question: 'Wann startet das Programm, und wo findet es statt?'
-    answer: 'Das Programm startet am 5. April 2027 und dauert 54 Unterrichtstage (5. April – 22. Juni 2027). Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit live online statt. Es gibt 15 Plätze.'
+    answer: 'Das Programm startet am 5. April 2027 und dauert 56 Unterrichtstage (5. April – 24. Juni 2027). Der Unterricht findet montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit live online statt. Es gibt 15 Plätze.'
   - question: 'In welcher Sprache wird unterrichtet?'
     answer: 'Der Unterricht ist auf Englisch. Wenn Sie den Unterricht auf Deutsch haben möchten, ist eine andere Schule besser geeignet.'
   - question: 'Für wen ist das Programm gedacht?'

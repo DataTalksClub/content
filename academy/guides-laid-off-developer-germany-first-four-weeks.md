@@ -109,7 +109,7 @@ The Agentur für Arbeit can fund further training with a Bildungsgutschein (educ
 ## DataTalks.Club Academy in Short
 
 - Two programs: [Agentic Engineering](/academy/agentic-engineering) and [AI Engineering](/academy/ai-engineering)
-- 54 teaching days (5 April – 22 June 2027), full-time, live, in English
+- 56 teaching days (5 April – 24 June 2027), full-time, live, in English
 - Monday to Friday, 08:30 to 16:45 Berlin time, in Berlin or live online
 - 15 seats
 - Start: 5 April 2027

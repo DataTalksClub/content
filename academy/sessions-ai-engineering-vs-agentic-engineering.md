@@ -112,7 +112,7 @@ Don't try to turn every conversation into a referral right away. Get to know the
 
 ## Program Length
 
-Someone asked how long the program takes. It's 54 teaching days, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq), the program runs Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days (5 April – 22 June 2027). Start: 5 April 2027.
+Someone asked how long the program takes. It's 56 teaching days, full-time, and every day you show up and build things, and I help you. On the [published schedule](/academy/faq), the program runs Monday to Friday, 08:30 to 16:45 Berlin time, for 56 teaching days (5 April – 24 June 2027). Start: 5 April 2027.
 
 ## A Skill List That Keeps Growing
 

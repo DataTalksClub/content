@@ -33,13 +33,13 @@ facts:
   - label: Format
     value: Full-time, live online
   - label: End
-    value: 22 June 2027
+    value: 24 June 2027
   - label: Language
     value: English
   - label: Seats
     value: '15'
   - label: Duration
-    value: 54 teaching days (520 UE)
+    value: 56 teaching days (520 UE)
 hero:
   instructor_line: I'm Alexey Grigorev. I have taught more than 200,000 students in DataTalks.Club courses.
 instructor:
@@ -66,7 +66,7 @@ interviews:
 schedule:
   heading: Schedule
   paragraphs:
-  - Monday to Friday, 08:30 to 16:45 Berlin time, for 54 teaching days from 5 April to 22 June 2027 (520 UE, live online).
+  - Monday to Friday, 08:30 to 16:45 Berlin time, for 56 teaching days from 5 April to 24 June 2027 (520 UE, live online).
   - The first cohort meets live online. Each week ends with something you ship and I review.
 fit:
   heading: Who This Is For
@@ -105,7 +105,7 @@ faq:
   - question: When Does the Next Cohort Start?
     answer: '5 April 2027. Join the waitlist and you hear first when applications open.'
   - question: How Much Time Does It Take?
-    answer: 'Full-time: Monday to Friday, 08:30 to 16:45 Berlin time, live, for 54 teaching days (5 April – 22 June 2027). You need to be available for the full schedule.'
+    answer: 'Full-time: Monday to Friday, 08:30 to 16:45 Berlin time, live, for 56 teaching days (5 April – 24 June 2027). You need to be available for the full schedule.'
   - question: Is It Online or in Berlin?
     answer: The first cohort meets live online on a Monday to Friday schedule.
   - question: Can the Agentur für Arbeit or the Jobcenter Pay for It?
@@ -171,7 +171,7 @@ signup:
       - value: native
         label: Native
     - key: full_day_availability
-      question: Can you study full days, Monday to Friday, 08:30 to 16:45, for 54 teaching days (5 April – 22 June 2027)?
+      question: Can you study full days, Monday to Friday, 08:30 to 16:45, for 56 teaching days (5 April – 24 June 2027)?
       options:
       - value: 'yes'
         label: 'Yes'
@@ -299,8 +299,8 @@ syllabus_pdf:
     en: 'DataTalks.Club Academy: Syllabus'
     de: 'DataTalks.Club Academy: Lehrplan'
   facts:
-    en: 520 UE, 54 teaching days, full-time, live online in English, 15 seats, 5 April – 22 June 2027
-    de: '520 UE, 54 Unterrichtstage, Vollzeit, live online auf Englisch, 15 Plätze, 5. April – 22. Juni 2027.'
+    en: 520 UE, 56 teaching days, full-time, live online in English, 15 seats, 5 April – 24 June 2027
+    de: '520 UE, 56 Unterrichtstage, Vollzeit, live online auf Englisch, 15 Plätze, 5. April – 24. Juni 2027.'
   hours:
     en: Class Monday to Friday, 08:30 to 16:45 Berlin time.
     de: Unterricht montags bis freitags von 08:30 bis 16:45 Uhr Berliner Zeit.
