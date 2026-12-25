@@ -13,7 +13,7 @@ tags:
 - course
 title: 'Best Free Machine Learning Courses Online: 20+ Compared'
 h1: 'Best Free Machine Learning Courses Online: 20+ Compared'
-date: 2025-10-21
+date: 2026-12-25
 datepublished: '2025-08-16'
 faq:
 - question: Do I need to know programming before taking these courses?
@@ -21,7 +21,7 @@ faq:
 - question: Which course is best for someone with no math background?
   answer: Start with Google Machine Learning Crash Course, Microsoft ML for Beginners, or Fast.ai Practical Deep Learning for Coders. These courses teach ML concepts with minimal math prerequisites. Once you're comfortable, you can take the Mathematics for ML Specialization to deepen your understanding.
 - question: Can I really learn ML for free, or do I need to pay for certificates?
-  answer: Absolutely! All courses listed offer free access to materials. Certificates are optional and mainly useful for LinkedIn/resume credentials. Your portfolio projects (especially from ML Zoomcamp or FreeCodeCamp) will be more valuable to employers than certificates.
+  answer: Mostly, yes. Most courses listed offer free access to materials, and we mark the few that have moved to paid enrollment in the comparison table. Certificates are optional and mainly useful for LinkedIn/resume credentials. Your portfolio projects (especially from ML Zoomcamp or FreeCodeCamp) will be more valuable to employers than certificates.
 - question: How long does it take to learn machine learning?
   answer: 'For basic competency: 2-3 months with consistent study. For job readiness: 4-6 months including projects. For advanced expertise: 1-2 years of continuous learning and practice. Start with one course (like ML Zoomcamp or DeepLearning.AI Specialization) and build from there.'
 - question: Should I take multiple courses simultaneously?
@@ -35,7 +35,9 @@ faq:
 
 ---
 
-Traditional machine learning education costs thousands of dollars and takes years to complete. This curated collection of 20+ free machine learning courses from Stanford, MIT, Coursera, edX, and specialized ML platforms delivers the same foundational knowledge and practical skills without the financial barrier.
+Traditional machine learning education costs thousands of dollars and takes years to complete. This curated collection of 20+ machine learning courses from Stanford, MIT, Coursera, edX, and specialized ML platforms, almost all of them free, delivers the same foundational knowledge and practical skills without the financial barrier.
+
+**Last updated:** 25 December 2026. We re-checked every course on this page against its official course page and updated what had changed: prices, certificates, course names, platforms and cohort dates.
 
 <figure>
 <img src="/images/posts/2025-08-16-ultimate-list-of-20-free-online-courses-on-machine-learning/cover-v2.png" alt="A learner climbing a staircase of course cards toward a board with a neural network and a scatter plot, with a certificate at the top" title="20+ Best Free Machine Learning Courses: Learn from Stanford, MIT and Google Without Paying Tuition" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -48,7 +50,7 @@ These carefully selected free ML courses cover everything from fundamental conce
 | Goal | Recommended course | Format |
 | --- | --- | --- |
 | Practical ML engineering and deployment | [Machine Learning Zoomcamp](/blog/machine-learning-zoomcamp.html) (free alternative to a machine learning bootcamp) | Free, project-based |
-| Math and core ML foundations | Andrew Ng's Machine Learning Specialization | Audit free |
+| Math and core ML foundations | Andrew Ng's Machine Learning Specialization | Paid, financial aid available |
 | Deep learning and coding first | Fast.ai Practical Deep Learning for Coders | Free, code-first |
 | Fast intro without heavy math | Google Machine Learning Crash Course | Free, self-paced |
 
@@ -83,7 +85,7 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#ml-zoomcamp">ML Zoomcamp</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DataTalks.Club</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Beginner-Intermediate</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">4 months</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">16 weeks</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Free (cohort only)</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DataTalks.Club</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Fully Free</td>
@@ -111,18 +113,18 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;">IBM</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">2 weeks</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid certificate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coursera</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid</td>
 </tr>
 <tr>
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#deeplearning-ai-ml-specialization">ML Specialization</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DeepLearning.AI</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Beginner</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">2 months</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">10 weeks</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid certificate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coursera</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid, financial aid available</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#stanford-statistical-learning">Statistical Learning with Python</a></td>
@@ -139,15 +141,15 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate-Advanced</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">15 weeks</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">edX</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">MIT Learn</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
-<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#harvard-data-science-ml">Data Science: Machine Learning</a></td>
+<td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#harvard-data-science-ml">Data Science: Building Machine Learning Models</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Harvard</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Introductory</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">8 weeks</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid certificate ($149)</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">edX</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
 </tr>
@@ -155,7 +157,7 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#stanford-cs229">CS229 Machine Learning</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Stanford</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate-Advanced</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Summer 2025</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">University term</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">No</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Stanford</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">University OCW</td>
@@ -201,9 +203,9 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;">Imperial College</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Foundational-Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">12-18 weeks</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid certificate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coursera</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid, financial aid available</td>
 </tr>
 <tr>
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#freecodecamp-ml">ML with Python</a></td>
@@ -246,18 +248,18 @@ Free courses provide access to educational content without upfront payment, thou
 <td style="padding: 12px; border: 1px solid #dee2e6;">AWS</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Beginner</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">1 hour</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">No</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coursera</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Fully Free</td>
 </tr>
 <tr style="background-color: #f8f9fa;">
 <td style="padding: 12px; border: 1px solid #dee2e6;"><a href="#duke-intro-ml">Introduction to Machine Learning</a></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Duke</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Intermediate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">3 weeks</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit free, paid certificate</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid certificate</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Coursera</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">Audit-Only</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">Paid</td>
 </tr>
 </tbody>
 </table>
@@ -314,7 +316,7 @@ We describe each scenario in the table below:
 <td style="padding: 12px; border: 1px solid #dee2e6;"><strong>Specialize in deep learning</strong></td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">Fast.ai Practical Deep Learning for Coders</td>
 <td style="padding: 12px; border: 1px solid #dee2e6;">DeepLearning.AI ML Specialization</td>
-<td style="padding: 12px; border: 1px solid #dee2e6;">FreeCodeCamp ML with Python for PyTorch</td>
+<td style="padding: 12px; border: 1px solid #dee2e6;">FreeCodeCamp ML with Python for TensorFlow</td>
 </tr>
 </tbody>
 </table>
@@ -329,8 +331,8 @@ We describe each scenario in the table below:
 1. **Platform:** DataTalks.Club ([ML Zoomcamp](https://datatalks.club/courses/ml-zoomcamp))
 2. **Provider:** DataTalks.Club (instructor: Alexey Grigorev)
 3. **Difficulty Level:** Beginner-Intermediate (coding experience required; no prior ML needed)
-4. **Format:** Free course offered in two modes—self-paced (full materials) or a 4-month live cohort with weekly assignments, project reviews, and Slack community
-5. **Duration:** ~4 months (live cohort starting September 2025) or self-paced
+4. **Format:** Free course offered in two modes—self-paced (full materials) or a 16-week live cohort with weekly assignments, project reviews, and Slack community
+5. **Duration:** 16 weeks (2026 cohort: 14 September 2026 – 25 January 2027) or self-paced
 6. **Certificate:** Available for free upon completion for the live cohort; not issued for the self-paced track
 
 [Machine Learning Zoomcamp](/blog/machine-learning-zoomcamp.html){:target="_blank"} is a practical, end-to-end ML engineering course that takes learners from core foundations to production deployment. You'll cover regression and classification, evaluation and cross-validation, trees and gradient boosting, and deep learning (CNNs, transfer learning). A deployment track focuses on packaging and serving models (FastAPI APIs, Docker, cloud, serverless, ONNX Runtime, Kubernetes, optional KServe) plus monitoring and CI/CD. The program centers on building: a midterm end-to-end project and a capstone production system, emphasizing reproducible code, system design, and documentation, supported by a structured homework cadence and an active community.
@@ -373,7 +375,7 @@ Examples of the final projects:
 
 ["Machine Learning for Beginners" by Microsoft](https://github.com/microsoft/ML-For-Beginners){:target="_blank"} is a project-based, introductory curriculum that teaches classical ML with Python and scikit-learn—deliberately avoiding deep learning. Organized as 26 lessons over 12 weeks, it blends short readings, knowledge checks, and coding assignments with end-to-end mini-projects (including a simple web app) to reinforce practice. Datasets and examples span global contexts, and many lessons have R equivalents. You’ll progress from fundamentals and regression to classification, clustering, NLP, time series, and reinforcement learning, with frequent quizzes and structured challenges to solidify concepts. The repository includes solutions, a quiz app, translation support, and guidance for both self-learners and instructors.
 
-<h2 id="ibm-ml-with-python">4. Machine Learning with Python by IBM</h2>
+<h2 id="ibm-ml-with-python">4. Machine Learning with Python: Build Real-World ML Models by IBM</h2>
 
 <figure>
 <img src="/images/posts/2025-08-16-ultimate-list-of-20-free-online-courses-on-machine-learning/ibm-ml-python.png" alt="IBM Machine Learning with Python - free Coursera course covering regression, classification, clustering, and scikit-learn with hands-on labs" title="IBM Machine Learning with Python - Free Coursera Course" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -385,9 +387,9 @@ Examples of the final projects:
 3. **Difficulty Level:** Intermediate (recommended experience)
 4. **Format:** Self-paced online course
 5. **Duration:** ~2 weeks at ~10 hours/week
-6. **Certificate:** Audit free; optional certificate available (paid)
+6. **Certificate:** Certificate available (paid); the course page no longer lists a free audit option
 
-[“Machine Learning with Python” by IBM](https://www.coursera.org/learn/machine-learning-with-python){:target="_blank"} gives a practical introduction to machine learning with Python and scikit-learn. You’ll cover core concepts and roles in ML; implement regression (linear, multiple linear, polynomial, logistic), supervised methods (decision trees, k-nearest neighbors, SVM), and unsupervised techniques (clustering; dimensionality reduction with PCA, t-SNE, UMAP). Labs emphasize model evaluation (metrics, cross-validation, regularization) and pipeline optimization. A rainfall-prediction project and a course-wide exam consolidate skills. Instructors: Joseph Santarcangelo and Jeff Grossman (IBM).
+[“Machine Learning with Python” by IBM](https://www.coursera.org/learn/machine-learning-with-python){:target="_blank"} gives a practical introduction to machine learning with Python and scikit-learn. You’ll cover core concepts and roles in ML; implement regression (linear, multiple linear, polynomial, logistic), supervised methods (decision trees, k-nearest neighbors, SVM), and unsupervised techniques (clustering; dimensionality reduction with PCA, t-SNE, UMAP). Labs emphasize model evaluation (metrics, cross-validation, regularization) and pipeline optimization. A rainfall-prediction project and a course-wide exam consolidate skills. Instructors: Joseph Santarcangelo and Saeed Aghabozorgi (IBM).
 
 <h2 id="deeplearning-ai-ml-specialization">5. Machine Learning Specialization by DeepLearning.AI</h2>
 
@@ -400,10 +402,10 @@ Examples of the final projects:
 2. **Provider:** DeepLearning.AI & Stanford Online (offered by Stanford University and DeepLearning.AI)
 3. **Difficulty Level:** Beginner (recommended experience)
 4. **Format:** Self-paced Specialization; 3 courses
-5. **Duration:** ~2 months at ~10 hours/week (≈94 hours total)
-6. **Certificate:** Audit free; optional certificate available (paid)
+5. **Duration:** 10 weeks at ~5 hours/week (3, 4 and 3 weeks for the three courses)
+6. **Certificate:** Paid (subscription, $49/month); financial aid is available
 
-["Machine Learning Specialization" by DeepLearning.AI](https://www.coursera.org/specializations/machine-learning-introduction){:target="_blank"} is a beginner-friendly, three-course program (taught by Andrew Ng) covers the fundamentals of modern machine learning and how to apply them in practice. You'll build models in Python with NumPy and scikit-learn; implement supervised learning for regression and classification (linear/logistic regression, neural networks with PyTorch, decision trees and tree ensembles); apply best practices for evaluation and data-centric improvement; and use unsupervised methods such as clustering and anomaly detection. The final course adds recommender systems (collaborative filtering, content-based deep learning) and an introduction to deep reinforcement learning.
+["Machine Learning Specialization" by DeepLearning.AI](https://www.coursera.org/specializations/machine-learning-introduction){:target="_blank"} is a beginner-friendly, three-course program (taught by Andrew Ng) covers the fundamentals of modern machine learning and how to apply them in practice. You'll build models in Python with NumPy and scikit-learn; implement supervised learning for regression and classification (linear/logistic regression, neural networks with TensorFlow, decision trees and tree ensembles); apply best practices for evaluation and data-centric improvement; and use unsupervised methods such as clustering and anomaly detection. The final course adds recommender systems (collaborative filtering, content-based deep learning) and an introduction to deep reinforcement learning.
 
 <h2 id="stanford-statistical-learning">6. StanfordOnline: Statistical Learning with Python</h2>
 
@@ -428,16 +430,16 @@ Examples of the final projects:
 <figcaption><p>In-depth MIT course covering ML theory and implementation from linear models to deep learning</p></figcaption>
 </figure>
 
-1. **Platform:** edX
+1. **Platform:** MIT Learn (MIT Open Learning)
 2. **Provider:** MITx (Massachusetts Institute of Technology)
 3. **Difficulty Level:** Intermediate-Advanced (requires Python, probability, calculus, and linear algebra)
 4. **Format:** Instructor-paced online course
-5. **Duration:** ~15 weeks at 10-14 hours/week
-6. **Certificate:** Audit free; optional certificate available (paid)
+5. **Duration:** ~15 weeks; next run 26 January – 16 May 2027
+6. **Certificate:** Audit free; verified certificate available (paid, $300)
 
-["Machine Learning with Python: from Linear Models to Deep Learning" by MIT](https://www.edx.org/learn/machine-learning/massachusetts-institute-of-technology-machine-learning-with-python-from-linear-models-to-deep-learning){:target="_blank"} is an in-depth, instructor-led course that teaches how to turn training data into effective predictive systems. It develops the theory of representation, overfitting, regularization, and generalization (including VC dimension), and applies it to classification, regression, clustering, recommender problems, probabilistic modeling, and reinforcement learning. You’ll implement linear models, kernel methods and SVMs, neural networks (including deep and recurrent nets), and EM-based generative models, while practicing end-to-end project organization from training/validation and hyperparameter tuning to feature engineering. Projects include an automatic review analyzer, digit recognition with neural networks, and a reinforcement-learning task. Instructors include Regina Barzilay, Tommi Jaakkola, and Karene Chu.
+["Machine Learning with Python: from Linear Models to Deep Learning" by MIT](https://learn.mit.edu/courses/course-v1:MITxT+6.86x){:target="_blank"} is an in-depth, instructor-led course that teaches how to turn training data into effective predictive systems. It develops the theory of representation, overfitting, regularization, and generalization (including VC dimension), and applies it to classification, regression, clustering, recommender problems, probabilistic modeling, and reinforcement learning. You’ll implement linear models, kernel methods and SVMs, neural networks (including deep and recurrent nets), and EM-based generative models, while practicing end-to-end project organization from training/validation and hyperparameter tuning to feature engineering. Projects include an automatic review analyzer, digit recognition with neural networks, and a reinforcement-learning task. Instructors include Regina Barzilay, Tommi Jaakkola, and Karene Chu.
 
-<h2 id="harvard-data-science-ml">8. Data Science: Machine Learning by Harvard</h2>
+<h2 id="harvard-data-science-ml">8. Data Science: Building Machine Learning Models by Harvard</h2>
 
 <figure>
 <img src="/images/posts/2025-08-16-ultimate-list-of-20-free-online-courses-on-machine-learning/data-science-machine-learning-by-harvard.png" alt="Harvard Data Science Machine Learning - free edX course teaching ML through building a movie recommendation system with cross-validation and PCA" title="Harvard Data Science Machine Learning - Free edX Course" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
@@ -449,9 +451,9 @@ Examples of the final projects:
 3. **Difficulty Level:** Introductory
 4. **Format:** Self-paced online course
 5. **Duration:** ~8 weeks at 2-4 hours/week
-6. **Certificate:** Audit free; optional certificate available (paid)
+6. **Certificate:** Verified certificate available (paid, $149)
 
-["Data Science: Machine Learning" by Harvard](https://www.edx.org/learn/machine-learning/harvard-university-data-science-machine-learning){:target="_blank"} teaches core machine learning skills by guiding you through building a movie recommendation system end to end. You’ll work with training data to uncover predictive relationships, practice cross-validation to avoid overfitting, and implement several common algorithms with an emphasis on when and why they work. Along the way, you’ll learn about regularization and principal component analysis and apply them in a practical pipeline. Designed for learners in the HarvardX Professional Certificate in Data Science, it balances fundamentals with hands-on implementation to develop sound intuition for ML model development and evaluation.
+["Data Science: Building Machine Learning Models" by Harvard](https://www.edx.org/learn/machine-learning/harvard-university-data-science-machine-learning){:target="_blank"} teaches core machine learning skills by guiding you through building a movie recommendation system end to end. You’ll work with training data to uncover predictive relationships, practice cross-validation to avoid overfitting, and implement several common algorithms with an emphasis on when and why they work. Along the way, you’ll learn about regularization and principal component analysis and apply them in a practical pipeline. Designed for learners in the HarvardX Professional Certificate in Data Science, it balances fundamentals with hands-on implementation to develop sound intuition for ML model development and evaluation.
 
 <h2 id="stanford-cs229">9. Stanford CS229</h2>
 
@@ -464,10 +466,10 @@ Examples of the final projects:
 2. **Provider:** Stanford University (CS)
 3. **Difficulty Level:** Intermediate-Advanced (requires Python/NumPy, probability, multivariable calculus, and linear algebra)
 4. **Format:** Instructor-led university course
-5. **Duration:** Summer 2025 (June 24-August 16, 2025)
+5. **Duration:** One university quarter; see the course site for the current offering
 6. **Certificate:** Not available
 
-[CS229 "Machine Learning"](https://cs229.stanford.edu/syllabus-autumn2018.html){:target="_blank"} is a broad, rigorous introduction to machine learning and statistical pattern recognition. The course covers:
+[CS229 "Machine Learning"](https://cs229.stanford.edu/){:target="_blank"} is a broad, rigorous introduction to machine learning and statistical pattern recognition. The course covers:
 
 - Supervised learning (generative vs. discriminative models; parametric and non-parametric methods; logistic/linear regression; neural networks; support vector machines)
 - Unsupervised learning (clustering, dimensionality reduction, kernel methods)
@@ -554,15 +556,15 @@ Recorded from a live Caltech broadcast, [Yaser S. Abu-Mostafa’s Machine Learni
 3. **Difficulty Level:** Foundational to Intermediate (math-focused)
 4. **Format:** Self-paced Specialization; 3 courses (Linear Algebra, Multivariate Calculus, Principal Component Analysis); video lectures, quizzes, and exercises
 5. **Duration:** ~4-6 weeks per course (≈12-18 weeks total), learn at your own pace
-6. **Certificate:** Audit free; optional certificate available (paid)
+6. **Certificate:** Paid. The specialization's FAQ states it cannot be taken for free; financial aid is available
 
 ["Mathematics for Machine Learning" by Imperial College London](https://www.coursera.org/specializations/mathematics-machine-learning){:target="_blank"} is a three-course sequence that builds the core math needed to understand and implement ML algorithms. The Linear Algebra course covers vectors, matrices, dot products, basis changes, and eigenvalues/eigenvectors. Multivariate Calculus covers single- and multivariable differentiation, the chain rule, Jacobians, Hessians, Lagrange multipliers, and Taylor series. The PCA course connects linear algebra and calculus to statistics and geometry—orthogonality, projections, and dimensionality reduction—culminating in practical PCA applications. Courses are taught by Imperial College London faculty.
 
 <h2 id="freecodecamp-ml">15. Machine Learning with Python by FreeCodeCamp</h2>
 
 <figure>
-<img src="/images/posts/2025-08-16-ultimate-list-of-20-free-online-courses-on-machine-learning/machine-learning-with-python-by-freecodecamp.png" alt="FreeCodeCamp Machine Learning with Python - free certification covering neural networks, CNNs, RNNs, NLP, and PyTorch with hands-on projects" title="FreeCodeCamp ML with Python - Free Certification" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
-<figcaption><p>Practical ML certification with PyTorch covering computer vision, NLP, and recommendation systems</p></figcaption>
+<img src="/images/posts/2025-08-16-ultimate-list-of-20-free-online-courses-on-machine-learning/machine-learning-with-python-by-freecodecamp.png" alt="FreeCodeCamp Machine Learning with Python - free certification covering neural networks, CNNs, RNNs, NLP, and TensorFlow with hands-on projects" title="FreeCodeCamp ML with Python - Free Certification" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+<figcaption><p>Practical ML certification with TensorFlow covering computer vision, NLP, and recommendation systems</p></figcaption>
 </figure>
 
 1. **Platform:** freeCodeCamp
@@ -572,7 +574,7 @@ Recorded from a live Caltech broadcast, [Yaser S. Abu-Mostafa’s Machine Learni
 5. **Duration:** Self-paced (project-based; varies by learner)
 6. **Certificate:** freeCodeCamp "Machine Learning with Python" Certification (upon completing required projects)
 
-["Machine Learning with Python" by FreeCodeCamp](https://www.freecodecamp.org/learn/machine-learning-with-python/#how-neural-networks-work){:target="_blank"} teaches practical machine learning with Python and PyTorch. You'll build several neural networks and explore core and advanced topics including how neural networks work, CNNs, RNNs/LSTMs, natural language processing, and an introduction to reinforcement learning. Instruction combines a PyTorch course by Tim Ruscica ("Tech With Tim") with conceptual videos by Brandon Rohrer. To earn the certificate, you complete hands-on projects such as Rock-Paper-Scissors, a Cat/Dog image classifier, a KNN book recommender, a linear-regression health-costs calculator, and an SMS text classifier, demonstrating applied skills across computer vision, NLP, recommendation, and regression.
+["Machine Learning with Python" by FreeCodeCamp](https://www.freecodecamp.org/learn/machine-learning-with-python/#how-neural-networks-work){:target="_blank"} teaches practical machine learning with Python and TensorFlow. You'll build several neural networks and explore core and advanced topics including how neural networks work, CNNs, RNNs/LSTMs, natural language processing, and an introduction to reinforcement learning. Note: freeCodeCamp has archived this certification. The content is no longer updated, but it stays available and free. To earn the certificate, you complete hands-on projects such as Rock-Paper-Scissors, a Cat/Dog image classifier, a KNN book recommender, a linear-regression health-costs calculator, and an SMS text classifier, demonstrating applied skills across computer vision, NLP, recommendation, and regression.
 
 <h2 id="fastai-deep-learning">16. Practical Deep Learning for Coders by Fast.ai</h2>
 
@@ -609,6 +611,8 @@ Kaggle has multiple [short courses](https://www.kaggle.com/learn) that you can t
 - [Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning): Builds production-minded skills: handling missing values, working with categorical variables, building ML pipelines, applying cross-validation, training XGBoost models, and preventing data leakage.
 - [Feature Engineering](https://www.kaggle.com/learn/feature-engineering): Focuses on improving signal: using mutual information to assess feature relevance, creating features, and applying unsupervised feature methods (k-means clustering, PCA) plus target encoding.
 
+Note: as of December 2026, Kaggle marks Intermediate Machine Learning and Feature Engineering as legacy courses that are no longer maintained, so some of their code may be outdated. Intro to Machine Learning is current.
+
 Recommendation: take them in the order listed to ensure prerequisites are covered.
 
 <h2 id="inria-scikit-learn">18. Machine learning in Python with scikit-learn by Inria</h2>
@@ -639,7 +643,7 @@ Recommendation: take them in the order listed to ensure prerequisites are covere
 3. **Difficulty Level:** Beginner / Foundational
 4. **Format:** Self-paced online course; 1 module; 1 assignment; taught in English; flexible schedule
 5. **Duration:** ~1 hour
-6. **Certificate:** Audit free; optional certificate available (paid)
+6. **Certificate:** None. The course is fully free, and AWS awards no certificate for it
 
 [“Fundamentals of Machine Learning and Artificial Intelligence” by AWS](https://www.coursera.org/learn/fundamentals-of-machine-learning-and-artificial-intelligence){:target="_blank"} explains the foundations of AI and ML, the relationships between AI, machine learning, deep learning, and generative AI, and where these techniques are applied. You’ll learn core terminology and survey common machine learning algorithms and neural networks at a high level. The course also highlights selected AWS services that provide AI/ML capabilities and shows how they can be used to solve practical problems across industries. Skills covered include AI/ML fundamentals, generative AI, artificial neural networks, data analysis, and machine learning algorithms. Instruction is delivered by an AWS instructor.
 
@@ -653,15 +657,15 @@ Recommendation: take them in the order listed to ensure prerequisites are covere
 1. **Platform:** Coursera
 2. **Provider:** Duke University
 3. **Difficulty Level:** Intermediate (some related experience required)
-4. **Format:** Self-paced online course; 6 modules; 24 assignments; hands-on practice in PyTorch; taught in English; flexible schedule
+4. **Format:** Self-paced online course; 6 modules; hands-on practice in PyTorch; taught in English; flexible schedule
 5. **Duration:** ~3 weeks (≈10 hours/week)
-6. **Certificate:** Audit free; optional certificate available (paid)
+6. **Certificate:** Certificate available (paid); the course page no longer lists a free audit option
 
 ["Introduction to Machine Learning" by Duke University](https://www.coursera.org/learn/machine-learning-duke){:target="_blank"} introduces core machine learning models and where they are useful, covering logistic regression, multilayer perceptrons, convolutional neural networks, and basic natural language processing. Learners practice implementing models on real datasets with PyTorch, with applications spanning medical diagnostics, image recognition, and text prediction. Skills developed include supervised learning, neural networks, reinforcement learning fundamentals, computer vision, data validation, and applied ML. Instructors are Lawrence Carin, David Carlson, and Timothy Dunn from Duke University.
 
 ## Conclusion
 
-Learning machine learning doesn’t have to be expensive. With so many high-quality courses available for free or free-to-audit, you can build a solid foundation without spending a cent.
+Learning machine learning doesn’t have to be expensive. Most of the courses above are free or free to audit, and the paid ones offer financial aid, so you can build a solid foundation without spending much.
 
 The key to free online learning is consistency and practice. Pick one course that matches your current level, stick with it, and apply what you learn through projects. Over time, you’ll gain the understanding of the core machine learning concepts and develop the practical skills. For all DataTalks.Club tracks, see the [guide to free online courses at DataTalks.Club](/blog/guide-to-free-online-courses-at-datatalks-club.html), or browse our [free data engineering courses](/blog/free-data-engineering-courses.html) list.
 
