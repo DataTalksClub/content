@@ -3,12 +3,18 @@ definition: DataTalksClub Consulting, the AI consulting practice of Alexey Grigo
 delivery: Alexey Grigorev, founder of DataTalks.Club, leads and delivers the work personally.
 availability: I'm opening a small number of AI consulting slots for companies in 2027.
 problems_heading: What can I help with?
-problems:
-  - You have an idea and you want to see what it will look like
-  - You have a prototype that you need to get into production
-  - You want to add an AI feature to an existing product
-  - You already have an AI system but you want to make it more reliable
-  - You want your team to get real results from coding agents
+services:
+  - heading: AI prototype → production
+    examples:
+      - You have an idea and you want to see what it will look like
+      - You have a prototype that you need to get into production
+      - You want to add an AI feature to an existing product
+  - heading: Evals and reliability of LLM systems
+    examples:
+      - You already have an AI system but you want to make it more reliable
+  - heading: Coding agents for dev teams
+    examples:
+      - You want your team to get real results from coding agents
 process_heading: How do we work together?
 process: First we agree on the key metrics. Then I work hands-on with your team until you get the result you need.
 limits_heading: What are the limits?
