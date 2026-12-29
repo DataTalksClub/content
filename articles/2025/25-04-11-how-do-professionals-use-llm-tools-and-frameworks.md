@@ -15,7 +15,7 @@ tags:
 title: How Do Professionals Use LLM Tools and Frameworks?
 charts: true
 datepublished: '2025-04-11'
-date: '2025-04-11'
+date: '2026-12-29'
 ---
 
 We [surveyed](https://docs.google.com/forms/d/e/1FAIpQLScdx1FAIp2GDGgiMf7xu-I1PfhsQBJDvFstGmWmWbpP4S69Zg/viewform){:target="_blank"} over 200 professionals working with large language models (LLMs) to capture insights on adopting managed services, self-hosting options, customization practices, infrastructure choices, and integration strategies.
@@ -23,6 +23,24 @@ We [surveyed](https://docs.google.com/forms/d/e/1FAIpQLScdx1FAIp2GDGgiMf7xu-I1Pf
 In this article, we present key findings on managed LLM services, customization, fine-tuning practices, infrastructure choices, and current use cases among technical professionals.
 
 Let's explore the data.
+
+## LLM Tools by Category
+
+Pages that rank for "llm tools" usually organise the field into categories and name the leading tool in each one. Our survey of 200+ professionals lets us do the same with adoption data instead of opinion. These are the categories, with the tools respondents said they use and the share who named each one.
+
+| Category | Leading tools in the survey | Share of respondents |
+| --- | --- | --- |
+| Managed model APIs | OpenAI, Anthropic, Groq, AWS Bedrock | 73.4%, 24.5%, 12.4%, 10.8% |
+| Integration frameworks | LangChain, LlamaIndex, AutoGen, Haystack | 34.1%, 16.8%, smaller shares |
+| Vector databases | Elasticsearch, Chroma, Pinecone, pgvector, Qdrant, Weaviate, Milvus | 21%, 15.6%, 11.6%, 8%, 6.3%, 2.7%, 1.3% |
+| Observability | Weights & Biases, LangSmith | 12.1%, 9.8% |
+| Self-hosting | Most respondents don't self-host | 74.1% use no self-hosted open-source LLM |
+
+Adoption concentrates at the model layer and spreads out everywhere else. One provider, OpenAI, serves almost three quarters of respondents, while no vector database reaches a quarter. And two categories are defined by how many people skip them. About a fifth of respondents use no managed service at all, three quarters don't self-host, and 58.9% use no vector database.
+
+If you're choosing tools for a product rather than comparing adoption, use the companion wiki guide [LLM Tools for Real Products](https://datatalks.club/podwiki/wiki/llm-tools/). It walks through the decision by control, privacy and cost.
+
+We updated this page in December 2026 to add the category view. The underlying survey results are unchanged.
 
 ## Managed LLM Services
 
