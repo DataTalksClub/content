@@ -12,7 +12,7 @@ tags:
 - job
 - analytics
 datepublished: '2021-02-01'
-date: '2021-02-01'
+date: '2026-12-29'
 ---
 
 ## Background
@@ -79,6 +79,33 @@ There could be one or more back-to-back interviews with your prospective team. T
 * **Product Mindset-** Some questions to gauge your understanding of how a product works. How would you, as an analyst, define the KPIs? Which KPIs did you measure in your last role? In one of the interviews, they suggested me an A/B test with regard to their product and asked my views on it- does the test make sense? Will it be successful? What are its assumptions? Which one is the control group? How would I measure its success? Which KPIs? How to decide on a KPI? Which statistical test? What is the importance of measuring product performance?
 * **Data Proficiency-** What are the technical challenges you’ve solved with data? Have some real examples to share. Formulate your experiences in the form of a story. This may entail some live coding as well. Initially, live coding used to give me the heebie-jeebies. But if you practice well-enough (try codility and hacker-rank), you should be good. Remember, it’s okay to use google even in live-coding sessions. Maybe ask your interviewer before you do.
 * **Team Fit-** Consider how you partner with business or product leaders. What’s important to share with business partners? How do you approach this? Have you worked in collaboration with other teams? How did you communicate? Did you ever have a situation when you disagreed with your team? Can you explain technical stuff to non-technical people? Here’s my favorite one- Explain A/B testing as if telling it to your mom!
+
+## Product Analyst Job Description Template
+
+Most readers who land on this page are hiring, not applying. Below is a copy-ready template in the structure the current job descriptions for this role use. Replace the parts in brackets with your own.
+
+**Product Analyst at [Company]**
+
+We're looking for a Product Analyst to base our product decisions on data. You'll study how people use [product] and turn what you find into recommendations the product team can act on.
+
+**Responsibilities**
+
+- Translate product questions into clear analytical questions, with the decision each answer should support.
+- Define metrics, populations, time windows and calculation logic with the stakeholders who use them.
+- Analyse adoption, engagement, retention and conversion. Break the results down by user group and by funnel step.
+- Investigate changes in the results and test other explanations before you report a cause.
+- Check data quality before you draw conclusions, and flag missing, duplicated or inconsistent event data.
+- Design and interpret experiments, and state the limits of what an experiment shows.
+- Write and review queries, so the analysis can be reproduced by someone else.
+
+**Requirements**
+
+- Experience analysing digital product behaviour or closely related customer data.
+- Strong SQL. Python is a plus.
+- A working understanding of cohorts, funnels, retention and metric definitions.
+- Knowledge of experimentation principles: hypothesis testing, A/B test design and the uncertainty in the results.
+- Experience with a product analytics or business intelligence tool.
+- A quantitative degree, or equivalent analytical work experience.
 
 ## Summary
 
