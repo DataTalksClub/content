@@ -15,7 +15,7 @@ tags:
 title: How Do Data Professionals Use MLOps Tools and Frameworks?
 charts: true
 datepublished: '2025-04-28'
-date: '2025-04-28'
+date: '2026-12-29'
 ---
 
 See the [MLOps Zoomcamp course page](https://datatalks.club/courses/mlops-zoomcamp).
@@ -26,6 +26,24 @@ We [surveyed](https://docs.google.com/forms/d/e/1FAIpQLScdx1FAIp2GDGgiMf7xu-I1Pf
 In this article, we highlight key trends, from model deployment and monitoring to CI/CD practices and team structures, revealing how organizations are operationalizing their ML models in production.
 
 Let's explore the data.
+
+## MLOps Tools by Category
+
+Most pages about MLOps tools list tools the author picked. We surveyed more than 200 data professionals instead. The table groups the tools they said they use by category, with the share of respondents who named each one. You can read the full results for each category in the sections after the table.
+
+| Category | Tools professionals use most | Share of respondents |
+| --- | --- | --- |
+| Experiment tracking | MLflow, Weights & Biases, TensorBoard | 34.3%, 13.4%, 10% |
+| Model versioning | MLflow, Weights & Biases, DVC | 32.3%, 11.1%, 10.6% |
+| Data versioning | DVC | 16.5% |
+| Workflow orchestration | Apache Airflow, AWS Step Functions, Kubeflow, Prefect | 34%, 7.7%, 7.2%, 6.2% |
+| Deployment and serving | Kubernetes, AWS SageMaker, Google AI Platform, Azure Machine Learning | 27.1%, 27.1%, 21.6%, 18.3% |
+| Monitoring | Prometheus and Grafana, custom scripts, ELK Stack, Evidently AI | 20.8%, 11.2%, 9.1%, 5.6% |
+| CI/CD for ML | GitLab CI/CD, Jenkins | 26.6%, 14.5% |
+
+MLflow leads three categories at the same time: experiment tracking, model versioning and CI/CD. The missing pieces are as informative as the leaders. In this survey 38.5% of respondents don't deploy models at all, and 57.9% don't monitor models in production. For many teams the first MLOps tool to adopt is the one that covers the step they skip today. The top of a list is the wrong place to start.
+
+The survey data is from the DataTalks.Club community survey of 200+ data professionals. We updated this page in December 2026 to add the category view above. The underlying survey results are unchanged.
 
 ## Model Deployment Tools
 
