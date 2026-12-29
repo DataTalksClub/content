@@ -13,13 +13,15 @@ tags:
 - engineering
 title: What is DataOps exactly?
 datepublished: '2022-06-11'
-date: '2022-06-11'
+date: '2026-12-29'
 ---
 
 <figure>
 <img src="/images/posts/2022-06-11-what-dataops-exactly/image3.jpg" alt="DataOps concept: unifying data engineering, quality, and deployment with DevOps principles" title="DataOps: DevOps Principles Applied to Data Lifecycle" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 <figcaption><p>DataOps aligns teams and automation across the data lifecycle (<a href="https://unsplash.com/@fabioha?utm_source=medium&amp;utm_medium=referral" target="_blank">photo</a> via <a href="https://unsplash.com?utm_source=medium&amp;utm_medium=referral" target="_blank">Unsplash</a>).</p></figcaption>
 </figure>
+
+DataOps applies DevOps ideas to data work. Testing, version control, automation and monitoring run on data pipelines instead of applications. Teams deliver data and analytics faster this way, with fewer errors. Every change to a pipeline is treated like a software change: tested, versioned, deployed through an automated process and monitored in production.
 
 It’s hard to overstate the importance of data in modern enterprises. As a new practice, DataOps is aimed at helping organizations overcome obstacles in their data analytics processes. **But what exactly is this emerging practice, and how can it help businesses better leverage their data?** In this article, we’ll explore how important DataOps has become by looking at its various aspects and examining the ways it complements other DevOps and MLOps practices.
 
@@ -28,6 +30,10 @@ The article is organized as follows:
 -   What is DataOps
 
 -   The seven steps of DataOps
+
+-   DataOps vs DevOps
+
+-   The DataOps Manifesto and Adoption
 
 -   DataOps vs MLOps
 
@@ -56,6 +62,17 @@ All the previously defined processes are measurable, and you should measure them
 -   How fast are you getting new things into production?
 
 Those are really important metrics. It’s not so much about data science or data engineering. You always optimize the whole and not just the part. The idea is to show your work to people, get feedback from them, and then iterate on this feedback.
+
+## DataOps vs DevOpsDevOps and DataOps share the same roots. Both come from the idea that development and operations should work as one process, with automated tests and automated deployment. DevOps works on software applications. DataOps works on data: the pipelines that move it, the transformations that build datasets from it and the analytics on top.
+
+MLOps sits next to both. It applies the same thinking to machine learning models in production, where the artefact is a model together with its training data and code.
+
+|  | DevOps | DataOps | MLOps |
+| --- | --- | --- | --- |
+| Focus | Software applications | Data pipelines and analytics | ML models in production |
+| Main artefact | Application code | Data and pipeline code | Models, data and code |
+| Core practices | Continuous integration and deployment of code | Tests, version control and automation for data changes | Model training, deployment and monitoring |
+| Typical failure it prevents | Broken releases | Broken or untrusted data | Models that decay or behave differently in production |
 
 ## 2 The seven steps of DataOps
 
@@ -95,6 +112,18 @@ So the whole idea is that those tests:
 -   are run during development.
 
 In practice, about 10% of your work should be developing automated tests.
+
+## The DataOps Manifesto and AdoptionThe DataOps Manifesto, first published by DataKitchen in 2017, sets out 18 principles for data teams. The principles cover the same ground as the seven steps above. They put the value of analytics first. They ask teams to test everything, keep code and data under version control, automate deployment and monitor in production.
+
+The manifesto states the intent, and the seven steps are how a team starts putting it into practice.
+
+A practical adoption order for a team that does data work today:
+
+1. Pick one pipeline that matters and add automated data tests to it.
+2. Move the pipeline code into version control, with branching and review.
+3. Separate development and production environments, so changes are tested before they reach production data.
+4. Containerize and parameterize the pipeline, so the same code runs in both environments.
+5. Monitor the pipeline in production and measure the metrics from the first section: how much work the team ships, how often things break and how fast changes reach production.
 
 ## 3 DataOps vs MLOps
 
@@ -140,6 +169,15 @@ There are four types of DataOps tools:
 -   **Case-Specific Tools**, which focus on specific domains.
 
 Some popular tools for DataOps include [Great Expectations](https://greatexpectations.io/){:target="_blank"}, [Dataform assertions](https://dataform.co/blog/data-assertions){:target="_blank"}, [Monte Carlo](https://www.montecarlodata.com/){:target="_blank"}, and [dbt tests](https://docs.getdbt.com/docs/building-a-dbt-project/tests){:target="_blank"}.
+
+The same tools, grouped by category:
+
+| Category | What it does | Tools named in this article |
+| --- | --- | --- |
+| Orchestration | Schedules and runs the pipeline steps | Apache Airflow |
+| Transformation | Builds datasets from raw data | dbt, Dataform |
+| Testing | Checks data and code against expectations | Great Expectations, dbt tests, Dataform assertions |
+| Observability | Watches data quality in production | Monte Carlo |
 
 ## Summary
 
