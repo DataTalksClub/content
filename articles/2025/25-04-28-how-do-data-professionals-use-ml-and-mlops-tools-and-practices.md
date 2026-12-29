@@ -41,7 +41,7 @@ Most pages about MLOps tools list tools the author picked. We surveyed more than
 | Monitoring | Prometheus and Grafana, custom scripts, ELK Stack, Evidently AI | 20.8%, 11.2%, 9.1%, 5.6% |
 | CI/CD for ML | GitLab CI/CD, Jenkins | 26.6%, 14.5% |
 
-MLflow leads three categories at the same time: experiment tracking, model versioning and CI/CD. The missing pieces are as informative as the leaders. In this survey 38.5% of respondents don't deploy models at all, and 57.9% don't monitor models in production. For many teams the first MLOps tool to adopt is the one that covers the step they skip today. The top of a list is the wrong place to start.
+MLflow leads two categories at the same time: experiment tracking and model versioning. The missing pieces are as informative as the leaders. In this survey 38.5% of respondents don't deploy models at all, and 57.9% don't monitor models in production. For many teams the first MLOps tool to adopt is the one that covers the step they skip today. The top of a list is the wrong place to start.
 
 The survey data is from the DataTalks.Club community survey of 200+ data professionals. We updated this page in December 2026 to add the category view above. The underlying survey results are unchanged.
 
