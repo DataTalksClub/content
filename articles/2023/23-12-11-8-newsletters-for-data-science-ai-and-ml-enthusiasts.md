@@ -10,7 +10,7 @@ tags:
 - datatalksclub
 title: 8 Newsletters for Data Science, AI, and ML Enthusiasts
 datepublished: '2023-12-11'
-date: '2023-12-11'
+date: '2026-12-29'
 ---
 
 In the landscape of modern technology, there is a surge of interest in data science. Before 2023, one could count on one hand the number of newsletters that tackled this niche. Now, they cascade into inboxes, each promising the key to unlocking the mysteries of AI, ML, and data science.
@@ -21,6 +21,21 @@ To help you, we decided to curate a list of eight newsletters that excel in disc
 <img src="/images/posts/2023-12-11-8-newsletters-for-data-science-ai-and-ml-enthusiasts/image6.png"  />
 <figcaption></figcaption>
 </figure>
+
+## The List at a Glance
+
+All eight newsletters below still publish. We re-checked the list in December 2026 against current newsletter roundups and the newsletters' own pages. The table adds what readers ask for first: who each newsletter is for, how often it arrives and what it costs.
+
+| Newsletter | For whom | Frequency | Price |
+| --- | --- | --- | --- |
+| DataTalks.Club Weekly | Data practitioners who learn in a community | Weekly, on Mondays | Free |
+| Ahead of AI | ML researchers and practitioners who read papers | Monthly deep dives, research roundups in between | Free to subscribe, paid tier for extras |
+| Data Elixir | Data scientists who want the week's best links | Weekly, on Tuesdays | Free |
+| TheSequence | Readers who follow ML research and tools closely | Three issues a week: Tuesday, Thursday, Sunday | Free to subscribe, paid tier for extras |
+| Turing Post | AI readers, from beginners to professionals | Weekly digest | Free to subscribe, paid tier for extras |
+| Interconnects | Readers of AI research, open models and policy | Roughly weekly | Free, with bonus posts for paid subscribers |
+| Palindrome | Readers who want the math behind machine learning | Irregular | Free to subscribe |
+| Data Science Weekly | Data scientists who want curated reading and jobs | Weekly, on Thursdays | Free |
 
 ## 1. DataTalks.Club
 
