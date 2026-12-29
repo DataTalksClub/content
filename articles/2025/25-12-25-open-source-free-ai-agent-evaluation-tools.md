@@ -1,12 +1,12 @@
 ---
 title: 'Open Source and Free AI Agent Evaluation Tools'
-subtitle: '7 free and open-source AI agent evaluation tools compared: Arize Phoenix, LangSmith, DeepEval, Ragas, Promptfoo, OpenAI Evals, and Comet Opik for LLM agent testing'
+subtitle: 'AI agent evaluation tools compared: Arize Phoenix, LangSmith, DeepEval, Ragas, Promptfoo, OpenAI Evals, Comet Opik, Langfuse, MLflow, Inspect AI, Pydantic Evals, and Braintrust'
 authors:
 - haziqasajid
 description: "Compare 7 free and open-source AI agent evaluation tools including Arize Phoenix, LangSmith, DeepEval, Ragas, and Promptfoo. Learn how to test, monitor, and evaluate LLM agents with custom metrics, multi-step tracing, and observability frameworks."
 image: images/posts/2025-12-25-open-source-free-ai-agent-evaluation-tools/agentic-application-architecture.png
 layout: post
-date: 2025-12-25
+date: 2026-12-29
 tags:
 - ai-agents
 datepublished: '2025-12-25'
@@ -39,6 +39,22 @@ Evaluating LLM-based agents is essential for building reliable AI applications. 
 variant: info
 body: "**Short on time?** Tick your criteria and get a shortlist in the [Agent Evaluation Tool Finder](/tools/agent-evaluation-tool-finder)."
 ```
+
+## What to Evaluate: A Checklist
+
+Before you pick a tool, decide what you will check.
+
+A useful agent evaluation covers seven things:
+
+1. **Task completion.** Did the agent finish the task it was given, end to end?
+2. **Tool selection.** Did it call the right tool at each step?
+3. **Tool arguments.** Were the arguments it passed correct and complete?
+4. **Trajectory.** Did it take a sensible path, without loops, dead ends or wasted steps?
+5. **Response quality.** Is the final answer correct, grounded in the retrieved context and free of hallucinations?
+6. **Cost and latency.** What did the run cost in tokens and time?
+7. **Safety.** Does the agent stay within its instructions on adversarial or out-of-scope inputs?
+
+Every tool below covers some of these checks well and others weakly. The comparison table shows which is which, and the [Agent Evaluation Tool Finder](/tools/agent-evaluation-tool-finder) turns your criteria into a shortlist.
 
 For example, OpenAI’s internal [frontier evals](https://openai.com/index/evals-drive-next-chapter-of-ai) combine automated scoring and human grading to benchmark models across safety, factuality, and alignment. Their [Safety Evaluations Hub](https://openai.com/safety/evaluations-hub) also shares public insights into model reliability and alignment. But that’s one part of the story.
 
@@ -97,6 +113,28 @@ The selection criteria above provide teams with a solid starting point. When req
 ## Comparison
 
 Below, we compare the top open-source and free evaluation tools. 
+
+## Platforms and Libraries
+
+Libraries and frameworks run inside your own code and test setup. DeepEval, Ragas, Promptfoo and OpenAI Evals work this way, and so do Inspect AI and Pydantic Evals. You write the checks and store the results yourself. Nothing leaves your environment unless you send it somewhere.
+
+Platforms add tracing, dashboards and stored results on top of the checks. LangSmith, Arize AX and Braintrust are hosted services with a free tier. Langfuse, MLflow and Opik are open source, so you can self-host them instead. If your search is for an evaluation platform rather than a library, the platform rows in the table are the ones to compare first.
+
+| Tool | Type | Open source | Cost to start | Best for |
+| --- | --- | --- | --- | --- |
+| Arize Phoenix | Platform (self-hosted) | Yes | Free | Tracing and evaluation with OpenTelemetry |
+| Arize AX | Hosted platform | No | Free tier | Managed monitoring and no-code evals |
+| LangSmith | Hosted platform | No | Free Developer plan, 5k traces per month | LangChain agents, tracing and evals in one place |
+| OpenAI Evals | Framework | Yes | Free | Benchmark tasks and custom evals in YAML |
+| DeepEval | Framework | Yes | Free | Pytest-style tests with 30+ built-in metrics |
+| Ragas | Library | Yes | Free | RAG and agent metrics, experiments-first workflow |
+| Promptfoo | CLI framework | Yes | Free | Local prompt testing and red teaming |
+| Comet Opik | Platform (self-hosted) | Yes | Free | Tracing, evaluation and guardrails |
+| Langfuse | Platform (self-hosted) | Yes | Free | Self-hosted tracing with evals and prompt management |
+| MLflow | Platform (self-hosted) | Yes | Free | Teams already tracking experiments in MLflow |
+| Inspect AI | Framework | Yes | Free | Agent evals in sandboxes, with error bars |
+| Pydantic Evals | Framework | Yes | Free | Typed Python evals with deterministic tool-call checks |
+| Braintrust | Hosted platform | No | Free tier | Experiment comparison and release gates |
 
 #### Arize Phoenix
 
@@ -369,6 +407,28 @@ evaluation = evaluate(
 Moreover, Opik supports LLM [unit testing with pytest](https://www.comet.com/docs/opik/testing/pytest_integration). Its CI integration is built around pytest. You can write tests that compare an agent’s output to criteria, and Opik will mark builds as failed if any test fails. This lets you include model evaluation as part of your normal software tests.
 
 Opik also provides [guardrails](https://www.comet.com/docs/opik/production/guardrails) and [optimization tools](https://www.comet.com/docs/opik/agent_optimization/algorithms/tool_optimization). For privacy, it can automatically redact PII or other sensitive content in logs. For performance, it has an optimizer that can tune your prompts or agent parameters to improve evaluation scores. In the dashboard, you can see interactive dashboards and [alerts](https://www.comet.com/docs/opik/production/alerts) for evaluation metrics. For example, trending graphs of accuracy or real-time alerts if something drops sharply.
+
+#### Langfuse
+
+Langfuse is an open-source platform for LLM tracing, evaluation and prompt management. You can self-host it for free, or use the hosted version. It records traces from your agent, and you attach scores to those traces, from LLM judges, code checks or human labels. Trajectory checks are code you write yourself rather than ready-made evaluators.
+
+#### MLflow
+
+MLflow is an open-source platform for experiment tracking that now covers LLM and agent evaluation as well. It ships GenAI scorers for agent runs, including tool-call checks, and stores evaluation results next to the experiments and models your team already tracks. It fits teams that already run MLflow or Databricks and want agent evals in the same place.
+
+#### Inspect AI
+
+Inspect AI is an open-source evaluation framework from the UK AI Security Institute. It runs agents inside sandboxes, in a real environment that resets between runs. It reports results with standard errors, so you can see whether a difference between two runs is real. It suits benchmark-style agent evaluation where the agent acts on files, code or tools.
+
+#### Pydantic Evals
+
+Pydantic Evals is an open-source Python framework for code-first evaluation, built for typed, deterministic checks. It includes ready-made checks for tool correctness, trajectory match, argument correctness and limits on tool calls. It fits Python teams, and Pydantic AI agents in particular, that want their evals as typed code inside their own test pipeline.
+
+#### Braintrust
+
+Braintrust is a hosted evaluation and observability platform. It turns production traces into test cases and scores runs with code scorers and LLM judges. Through its GitHub Action it can block a release when scores drop. It has a free tier. The Pro plan costs $249 per month.
+
+It fits teams that want eval scores to decide releases and are happy with a commercial platform rather than a self-hosted one.
 
 ## Takeaways
 
