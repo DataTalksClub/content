@@ -11,7 +11,7 @@ tags:
 - data-engineering
 title: How to Setup a Lightweight Local Version for Airflow
 datepublished: '2022-09-17'
-date: '2022-09-17'
+date: '2026-12-29'
 ---
 
 <figure>
@@ -30,6 +30,18 @@ What we’ll cover in this article:
 This is not a tutorial about Airflow or Docker but an explanation on how to set up a less demanding version of Docker environment to run Airflow locally.
 
 The “full” proposed version to run Airflow inside a Docker container is highly resource-intensive, and hence pushes a lot of one computer/laptop (the cooling fan of my laptop was always ON). For more information about the full version, I advise you to see the Data Engineering Zoomcamp mentioned above and this [article](https://www.linkedin.com/pulse/airflow-o-que-%C3%A9-o-faz-hands-on-leandro-bueno/){:target="_blank"} (in Portuguese) by Leandro Bueno.
+
+## Update for Airflow 3 (December 2026)
+
+We wrote this article in 2022 for Airflow 2.2.3. The current release line is Airflow 3, and three things changed for this setup.
+
+First, the services have different names. Airflow 3 replaced the webserver with an API server, which also serves the web UI on port 8080. DAG parsing moved into its own dag-processor service. A trimmed Compose file in Airflow 3 keeps the api-server, the scheduler and the dag-processor, and can drop the rest.
+
+Second, the commands changed: Docker Compose V1 stopped receiving updates in July 2023, so the command is now `docker compose`, without the hyphen.
+
+The Airflow project versions the official Compose file with each release. You fetch it from the docs of the version you want, for example `https://airflow.apache.org/docs/apache-airflow/3.3.1/docker-compose.yaml`. The Airflow docs ask for at least 4 GB of memory for Docker, ideally 8 GB. On Linux you set `AIRFLOW_UID` in a `.env` file, so the files the containers create belong to your user.
+
+Third, the lightweight idea in this article still works, with one adjustment. The official file runs the CeleryExecutor, which is why it needs Redis and a separate worker. For a single laptop, switching the executor to LocalExecutor removes both. Tasks run next to the scheduler, and the Compose file gets lighter in the same spirit as the 2022 version in this article. Read the rest of the article for the reasoning. The service names and the base image version are the parts that have aged.
 
 ## 1. Introduction to Airflow and Docker
 
