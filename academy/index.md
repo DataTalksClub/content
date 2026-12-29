@@ -62,6 +62,17 @@ faq:
   - 8
   - 9
   link_label: All questions
+extra_sections:
+  - id: bildungsgutschein-application
+    heading: How does a Bildungsgutschein application work, step by step?
+    body: >-
+      First, join the waitlist for the Academy. Then book an appointment with your
+      adviser at the Agentur für Arbeit or the Jobcenter, and tell them about your
+      plan early. Your adviser decides whether you get a Bildungsgutschein, and
+      that decision is separate from getting a seat. A voucher can pay for this
+      program only after its AZAV certification is complete. The funding decision
+      is expected in January-February 2027, so today the funding is coming soon,
+      not yet available.
 schema:
   organization:
     name: DataTalks.Club
