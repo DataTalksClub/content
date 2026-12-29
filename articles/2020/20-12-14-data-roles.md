@@ -291,6 +291,29 @@ Despite having this knowledge, MLOps Engineers are still focused more on operati
 
 Even though everyone in the team has a different focus, they all work together on achieving the same goal: solve the problems of the users.  
 
+## Data Team Structures: Centralised, Embedded, Hub-and-Spoke
+
+The roles above can sit in one team or spread across the company. Three structures cover most of what companies actually run.
+
+A **centralised** team puts every data specialist in one group that serves the whole company. Standards stay consistent and the infrastructure is shared, but the team can become a bottleneck when every unit queues for the same people.
+
+An **embedded** structure places data people inside product or business teams. They learn the domain and ship faster for that unit. The cost is duplication: two units can build the same pipeline twice and define the same metric in two ways.
+
+A **hub-and-spoke** structure mixes the two. A central platform group owns the infrastructure and the standards, and embedded analysts and analytics engineers sit with the business units. It balances consistency against speed, and it costs coordination between the hub and the spokes.
+
+## Data Teams by Size
+
+The structure follows the size. A first data hire is usually a data engineer when the problem is infrastructure. When the problem is reliable reporting, the first hire is an analyst or an analytics engineer. Hire a data scientist only once the data is clean and accessible.
+
+| Team | A common shape |
+| --- | --- |
+| First hire | One data engineer, or one analyst or analytics engineer, depending on the problem |
+| Team of 3 | One data engineer, one analytics engineer, one data analyst |
+| Team of 5 | Two data engineers, one analytics engineer, two data analysts |
+| Team of 7 to 10 | Specialised groups form: data engineering, analytics engineering and analytics, with a data scientist where a real ML use case exists |
+
+For the hiring side of the same question, see [Building a Data Science Team](/blog/building-data-science-team.html). It covers who to hire first and how the first hires work together.
+
 ## Summary
 
 To summarize, the roles in the data team and their responsibilities are:
