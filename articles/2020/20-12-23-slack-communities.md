@@ -14,7 +14,7 @@ authors:
 tags:
 - misc
 - list
-date: 2025-10-19
+date: 2026-12-29
 datepublished: '2020-12-23'
 faq:
 - question: How do I join these Slack communities?
@@ -140,7 +140,7 @@ We reviewed and updated this list of active communities in December 2026. Every 
 <img src="/images/posts/2020-12-23-slack-communities/datatalksclub-optimized.png" alt="DataTalks.Club Slack community" title="DataTalks.Club Slack Community" loading="lazy" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
 </figure>
 
-One of the largest Slack communities dedicated to all things data, from analytics and visualization to machine learning and data engineering. Among its 80,000+ members, you'll find data scientists, ML engineers, and enthusiasts who use the space to share knowledge, ask career questions, and join in discussions. You'll find channels ranging from `#career` and `#datascience` to `#book-of-the-week`.
+One of the largest Slack communities dedicated to all things data, from analytics and visualization to machine learning and data engineering. Among its 100,000+ members, you'll find data scientists, ML engineers, and enthusiasts who use the space to share knowledge, ask career questions, and join in discussions. You'll find channels ranging from `#career` and `#datascience` to `#book-of-the-week`.
 
 [Join here](/slack){.button}
 
