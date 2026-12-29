@@ -100,6 +100,12 @@ At the beginning, you need people who can work on the prototype, who will write 
 
 Of course, every team is different, and you may find that you need to hire a different combination of roles depending on your unique circumstances. So you really need to understand, at which stage you are. And what kind of roles do you need now to solve this problem.
 
+## Centralised or Embedded Teams
+
+The first hires also need a place in the company. A small team usually starts centralised: everyone sits in one data team and serves the whole company, which keeps standards in one place. As the company grows, analysts and data scientists often move into product teams, where they sit next to the people who use their work. The platform and the data engineers usually stay central, because the infrastructure is shared.
+
+Neither model is right on its own. A centralised team can turn into a queue. An embedded team can drift apart and define the same metric in different ways. The role-by-role view of the same choice, with team shapes by size, is in [Data Roles in a Data Team](/blog/data-roles.html).
+
 ## What is a strong product team
 
 To build a strong product team, it is important to first understand what a product team is. **A product team is responsible for the development and management of a company’s products.** This includes everything from the initial idea and conception of the product, to its design, production, and eventual distribution.
