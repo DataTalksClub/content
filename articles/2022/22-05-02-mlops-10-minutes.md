@@ -13,7 +13,7 @@ tags:
 - team
 - process
 datepublished: '2022-05-02'
-date: '2022-05-02'
+date: '2026-12-29'
 ---
 
 <figure>
@@ -258,6 +258,18 @@ In this article, we only scratched the surface. There are more concepts that I d
 
 And possibly much more. You can read more about them and see which problems they solve and which stage they belong to (hint: some can belong to multiple).
 
+
+## One Model, End to End
+
+The three stages are easier to follow on one example. Take a model that predicts whether a customer will cancel a subscription.
+
+In the **design** stage, you write down what the model is for and how you will know it works. You decide which customers to contact before they cancel. The metric is how many of the customers the model flags actually cancel. The design also says where the prediction will be used: a weekly list for the retention team.
+
+In the **train** stage, the experiment work happens with tracking on. You try a few algorithms and parameter sets, and you record each run, so the winning model can be reproduced later. The training code becomes a pipeline: the same commands retrain the model on new data and produce the same artefact every time.
+
+In the **operate** stage, the model is deployed in batch mode. Once a week it scores every customer and writes the list the retention team works from. Monitoring watches the inputs and the scores. If the share of high-risk customers jumps or the input data changes shape, that's the signal to look, and possibly to retrain.
+
+That's the whole loop at the smallest useful size. The [MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp) course page runs the same loop as a full hands-on project, with experiment tracking, orchestration, deployment and monitoring on a real dataset.
 
 ## Summary
 
