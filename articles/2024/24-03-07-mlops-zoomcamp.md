@@ -105,6 +105,11 @@ If you're an ML engineer, data scientist, or software developer working with ML 
 > - **Format and availability:** Currently self-paced with no live cohort scheduled. All materials are free on [GitHub](https://github.com/DataTalksClub/mlops-zoomcamp) and YouTube so you can start anytime.
 > - **Certificate:** Available only during an active live cohort. Because no live cohort is scheduled right now, certificates aren't currently available, though you can still build the full portfolio project.
 
+```newsletter-offer
+slug: dead-invitation-sweep-2027-01
+placement: in-text
+```
+
 ## Table of Contents
 
 - [What is MLOps Zoomcamp?](#what-is-mlops-zoomcamp)
@@ -309,6 +314,11 @@ Even if you join after the official start date, you can still follow along — b
 > To earn a [certificate](#can-i-get-a-certificate), you'll need enough time to complete one [final project](#project-phase) and the required peer reviews. Details are in the Projects and Certificate sections.
 
 [Start the self-paced course](https://github.com/DataTalksClub/mlops-zoomcamp){.button-primary}
+
+```newsletter-offer
+slug: dead-invitation-sweep-2027-01
+placement: mid-page
+```
 
 ## Frequently Asked Questions
 

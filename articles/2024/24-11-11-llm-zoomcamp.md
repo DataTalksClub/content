@@ -110,6 +110,11 @@ LLM Zoomcamp is designed to close this gap. This free course covers the fundamen
 > - **Format and availability:** All materials are free and open for [self-paced study on GitHub](https://github.com/DataTalksClub/llm-zoomcamp) anytime. The 2026 live cohort has ended, and no live cohort is currently open.
 > - **Certificate:** Available only during an active live cohort after you submit a passing capstone project and complete 3 peer reviews by the deadline. Self-paced study doesn't include a certificate.
 
+```newsletter-offer
+slug: dead-invitation-sweep-2027-01
+placement: in-text
+```
+
 ## Table of Contents
 
 - [Why Learning to Build LLM Applications is Important](#why-learning-to-build-llm-applications-is-important)
@@ -320,6 +325,11 @@ When you join a live cohort, you get:
 > Even if you join after the official start date, you can still follow along. Note that some homework forms may already be closed. All active deadlines are listed on the [course platform](https://courses.datatalks.club).
 
 [Get notified about the next cohort](https://datatalks.club/courses/llm-zoomcamp){.button-primary}
+
+```newsletter-offer
+slug: dead-invitation-sweep-2027-01
+placement: mid-page
+```
 
 ## Testimonials
 > This course gave me hands-on experience in building LLM-powered applications, including prompt engineering, retrieval-augmented generation (RAG), pipeline orchestration, and vector search optimization.
