@@ -16,7 +16,7 @@ datepublished: '2026-12-06'
 
 I'm running a series of free live sessions called [Modern Data Engineering](https://datatalks.club/events/series/modern-data-engineering).
 
-The first one is on Monday, December 14, 2026. You can sign up once for the whole series, or register for individual sessions below.
+The first one was on Monday, December 14, 2026. You can sign up once for the whole series, or register for individual sessions below.
 
 This page lists all the sessions. After each one, I'll add the recording here.
 
@@ -87,7 +87,7 @@ Build a Data Engineering Portfolio Project
 
 ## Recordings
 
-I'll add the recording of each session to this page after it ends.
+[What Does a Data Engineer Do? (December 14, 2026 recording)](https://datatalks.club/events/481/what-does-a-data-engineer-do)
 
 Later, I plan to turn this page into a full article with the content of the sessions.
 
