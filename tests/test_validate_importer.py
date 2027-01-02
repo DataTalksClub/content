@@ -1,11 +1,26 @@
 from __future__ import annotations
 
+from io import BytesIO
+
 import pytest
 
 from scripts import validate_importer
 from scripts.validate_importer import ImporterCheckError
 
 COMMIT = "a" * 40
+
+
+def test_readiness_request_identifies_the_validator(monkeypatch) -> None:
+    def open_request(request, *, timeout):
+        assert request.full_url == validate_importer.PRODUCTION_READY_URL
+        assert request.get_header("User-agent").startswith("DataTalksClub-Content-Validator/")
+        assert request.get_header("Accept") == "application/json"
+        return BytesIO(b'{"status": "ready"}')
+
+    monkeypatch.setattr(validate_importer.urllib.request, "urlopen", open_request)
+
+    state = validate_importer._fetch_json(validate_importer.PRODUCTION_READY_URL)
+    assert state == {"status": "ready"}
 
 
 def test_production_commit_is_the_commit_production_serves(monkeypatch) -> None:

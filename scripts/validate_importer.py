@@ -47,7 +47,17 @@ class ImporterCheckError(RuntimeError):
 
 
 def _fetch_json(url: str) -> dict[str, Any]:
-    with urllib.request.urlopen(url, timeout=30) as response:
+    # The production edge rejects the default Python-urllib user agent.
+    request = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/json",
+            "User-Agent": (
+                "DataTalksClub-Content-Validator/1.0 (+https://github.com/DataTalksClub/content)"
+            ),
+        },
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
         state = json.load(response)
     if not isinstance(state, dict):
         raise ValueError(f"{url} did not answer an object")
